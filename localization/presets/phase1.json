@@ -1,0 +1,100 @@
+{
+  "TarCola": {
+    "templateId": "57514643245977207f2c2d09",
+    "names": {
+      "kr": "TarCola 타르콜라 ",
+      "SPT-Korean": "TarCola 탄산음료 캔",
+      "en": "Can of TarCola soda",
+      "ru": "Банка газировки TarCola"
+    },
+    "targets": [
+      "item_tarcola_LOD0_diff"
+    ]
+  },
+  "RatCola": {
+    "templateId": "60b0f93284c20f0feb453da7",
+    "names": {
+      "kr": "RatCola 탄산음료 ",
+      "SPT-Korean": "RatCola 탄산음료 캔",
+      "en": "Can of RatCola soda",
+      "ru": "Банка газировки RatCola"
+    },
+    "targets": [
+      "item_ratcola_LOD0_diff"
+    ]
+  },
+  "Condensed milk": {
+    "templateId": "5734773724597737fd047c14",
+    "names": {
+      "kr": "Condensed milk 연유 ",
+      "SPT-Korean": "연유 통조림",
+      "en": "Can of condensed milk",
+      "ru": "Банка сгущенного молока"
+    },
+    "targets": [
+      "item_food_condensed_milk_LOD0_diff"
+    ]
+  },
+  "Alyonka": {
+    "templateId": "57505f6224597709a92585a9",
+    "names": {
+      "kr": "Alyonka 알룐카 초콜릿 바  ",
+      "SPT-Korean": "Alyonka 초콜릿 바",
+      "en": "Alyonka chocolate bar",
+      "ru": "Шоколад \"Аленка\""
+    },
+    "targets": [
+      "item_alyonka_LOD0_diff"
+    ]
+  },
+  "Milk": {
+    "templateId": "575146b724597720a27126d5",
+    "names": {
+      "kr": "Milk 우유 팩  ",
+      "SPT-Korean": "우유 팩",
+      "en": "Pack of milk",
+      "ru": "Пакет молока"
+    },
+    "targets": [
+      "item_milk_LOD0_diff"
+    ]
+  },
+  "Analgin": {
+    "templateId": "544fb37f4bdc2dee738b4567",
+    "names": {
+      "kr": "Analgin painkillers 아날긴 진통제 ",
+      "SPT-Korean": "Analgin 진통제",
+      "en": "Analgin painkillers",
+      "ru": "Таблетки Анальгин"
+    },
+    "targets": [
+      "item_analgin_LOD0_diff"
+    ]
+  },
+  "Sprats": {
+    "templateId": "5bc9c29cd4351e003562b8a3",
+    "names": {
+      "kr": "Sprats 스프랫 통조림 ",
+      "SPT-Korean": "스프랫 통조림",
+      "en": "Can of sprats",
+      "ru": "Банка шпрот"
+    },
+    "targets": [
+      "item_food_sprats_D",
+      "item_food_sprats_LOD0_diff",
+      "item_food_sprats_LOD1_diff"
+    ]
+  },
+  "SJ6": {
+    "templateId": "5c0e531d86f7747fa23f4d42",
+    "names": {
+      "kr": "SJ6 TGLabs 전투 자극제 주사기 ",
+      "SPT-Korean": "SJ6 TGLabs 전투 자극제 주사기",
+      "en": "SJ6 TGLabs combat stimulant injector",
+      "ru": "Боевой стимулятор SJ6 TGLabs"
+    },
+    "targets": [
+      "stimulator_SJ6"
+    ]
+  }
+}

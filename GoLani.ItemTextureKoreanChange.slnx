@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/GoLani.TextureCore/GoLani.TextureCore.csproj" />
+  <Project Path="src/GoLani.ItemTextureKoreanChange/GoLani.ItemTextureKoreanChange.csproj" />
+  <Project Path="tests/GoLani.TextureCore.Tests/GoLani.TextureCore.Tests.csproj" />
+</Solution>

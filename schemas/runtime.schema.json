@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GoLani runtime texture replacements",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "mode", "textures"],
+  "properties": {
+    "version": {"const": 1},
+    "mode": {"enum": ["passthrough", "testpattern", "localized"]},
+    "textures": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/texture"}}
+  },
+  "$defs": {
+    "hash": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "text": {"type": "string", "minLength": 1},
+    "texture": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "cab", "pathId", "width", "height", "format", "mipCount", "sRGB",
+                   "file", "originalSha256", "payloadSha256", "bindings"],
+      "properties": {
+        "name": {"$ref": "#/$defs/text"},
+        "cab": {"type": "string", "pattern": "^CAB-[a-fA-F0-9]{32}$"},
+        "pathId": {"type": "string", "pattern": "^-?[1-9][0-9]*$"},
+        "width": {"type": "integer", "minimum": 1},
+        "height": {"type": "integer", "minimum": 1},
+        "format": {"enum": ["DXT1", "DXT5"]},
+        "mipCount": {"type": "integer", "minimum": 1},
+        "sRGB": {"type": "boolean"},
+        "file": {"type": "string", "pattern": "^(passthrough|testpattern|localized)/[A-Za-z0-9_-]+\\.dds$"},
+        "originalSha256": {"$ref": "#/$defs/hash"},
+        "payloadSha256": {"$ref": "#/$defs/hash"},
+        "bindings": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/binding"}}
+      }
+    },
+    "binding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["templateId", "role", "rendererPath", "materialSlot", "materialName", "shader", "property"],
+      "properties": {
+        "templateId": {"type": "string", "pattern": "^[a-f0-9]{24}$"},
+        "role": {"enum": ["Prefab", "UsePrefab"]},
+        "rendererPath": {"$ref": "#/$defs/text"},
+        "materialSlot": {"type": "integer", "minimum": 0},
+        "materialName": {"$ref": "#/$defs/text"},
+        "shader": {"$ref": "#/$defs/text"},
+        "property": {"enum": ["_MainTex", "_BumpMap", "_SpecMap"]}
+      }
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "ui_source": "localization/presets/phase1.json / names.SPT-Korean (verbatim, UI only)",
+  "packaging": "Use packaging_brand on the artwork and the full region copy in phase1_specs.json. Preserve repetition, substrate, perspective, surface wear, and trademark styling.",
+  "keep": [
+    "All barcodes and digits, QR codes, serial and lot numbers, dates, certification marks and pictograms",
+    "Keep 1L, 2.5%, 33ml. e, SJ6, U-100, and these unit forms where specified: ml, mg, g, kg, kcal, °C, %. Preserve numeric values in region copy.",
+    "Leave logos designated keep, portraits, food photography, UV borders, metal and all specular alpha unchanged."
+  ],
+  "items": {
+    "TarCola": {
+      "templateId": "57514643245977207f2c2d09",
+      "ui_name": "TarCola 탄산음료 캔",
+      "packaging_brand": "타르콜라"
+    },
+    "RatCola": {
+      "templateId": "60b0f93284c20f0feb453da7",
+      "ui_name": "RatCola 탄산음료 캔",
+      "packaging_brand": "랫콜라"
+    },
+    "Condensed milk": {
+      "templateId": "5734773724597737fd047c14",
+      "ui_name": "연유 통조림",
+      "packaging_brand": "연유"
+    },
+    "Alyonka": {
+      "templateId": "57505f6224597709a92585a9",
+      "ui_name": "Alyonka 초콜릿 바",
+      "packaging_brand": "알룐카®"
+    },
+    "Milk": {
+      "templateId": "575146b724597720a27126d5",
+      "ui_name": "우유 팩",
+      "packaging_brand": "우유"
+    },
+    "Analgin": {
+      "templateId": "544fb37f4bdc2dee738b4567",
+      "ui_name": "Analgin 진통제",
+      "packaging_brand": "아날긴"
+    },
+    "Sprats": {
+      "templateId": "5bc9c29cd4351e003562b8a3",
+      "ui_name": "스프랫 통조림",
+      "packaging_brand": "알코나프터 훈제 스프랫"
+    },
+    "SJ6": {
+      "templateId": "5c0e531d86f7747fa23f4d42",
+      "ui_name": "SJ6 TGLabs 전투 자극제 주사기",
+      "packaging_brand": "SJ6 TGLABS"
+    }
+  }
+}

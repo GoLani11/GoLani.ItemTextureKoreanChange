@@ -1,0 +1,793 @@
+{
+  "coordinates": "Atlas pixels, top-left origin, exclusive ends. Typesetting and rules use native upright crop coordinates. Typesetting rows correspond to target_text in order and end in ink, face.",
+  "regions": [
+    {
+      "crop_id": "stimulator_SJ1",
+      "source_texture": "stimulator_SJ1",
+      "box": [448, 588, 844, 740],
+      "rotate_to_upright_deg": -90,
+      "track": "track_b_typography",
+      "edit_boxes": [
+        [803, 597, 833, 734],
+        [735, 596, 790, 736],
+        [692, 656, 712, 712],
+        [654, 598, 673, 700],
+        [526, 594, 613, 728]
+      ],
+      "keep_regions": [
+        [448, 588, 524, 740],
+        [616, 588, 650, 740],
+        [712, 620, 732, 712],
+        [692, 620, 712, 656],
+        [676, 592, 688, 736],
+        [576, 764, 752, 928]
+      ],
+      "rules": [
+        [9, 259, 126, 274, "red"]
+      ],
+      "target_text": [
+        "중요: 동봉된 설명서의 경고문 참조",
+        "최초 사용 전 냉장 보관. 동결 금지.",
+        "사용 전 동봉된 설명서 참조",
+        "각 ml당 유효성분 함유",
+        "주사용수 및 pH 조절제 포함",
+        "테라그룹 랩스",
+        "3 ml 카트리지",
+        "전투 관절 자극제",
+        "참조번호: 62189852",
+        "1인 1회 사용 전용",
+        "전문의약품 / U-100",
+        "사내 전용. 테라그룹",
+        "월드와이드 자산."
+      ],
+      "typesetting": [
+        [11, 14, 144, 24, "red", "body"],
+        [10, 28, 145, 38, "black", "body"],
+        [14, 57, 141, 68, "black", "body"],
+        [21, 75, 134, 85, "black", "body"],
+        [13, 92, 142, 102, "black", "body"],
+        [69, 134, 121, 144, "black", "body"],
+        [16, 173, 99, 186, "black", "bold"],
+        [10, 232, 129, 245, "black", "bold"],
+        [10, 247, 108, 257, "blue", "bold"],
+        [13, 262, 122, 272, "red", "bold"],
+        [10, 278, 110, 288, "black", "bold"],
+        [10, 293, 100, 303, "black", "body"],
+        [10, 306, 88, 316, "black", "body"]
+      ]
+    },
+    {
+      "crop_id": "stimulator_eTG-change",
+      "source_texture": "stimulator_eTG-change",
+      "box": [448, 588, 844, 740],
+      "rotate_to_upright_deg": -90,
+      "track": "track_b_typography",
+      "edit_boxes": [
+        [803, 597, 833, 734],
+        [735, 596, 790, 736],
+        [692, 656, 712, 712],
+        [654, 598, 673, 700],
+        [526, 594, 613, 728]
+      ],
+      "keep_regions": [
+        [448, 588, 524, 740],
+        [616, 588, 650, 740],
+        [712, 620, 732, 712],
+        [692, 620, 712, 656],
+        [676, 592, 688, 736],
+        [576, 764, 752, 928]
+      ],
+      "rules": [
+        [9, 259, 126, 274, "red"]
+      ],
+      "target_text": [
+        "중요: 동봉된 설명서의 경고문 참조",
+        "최초 사용 전 냉장 보관. 동결 금지.",
+        "사용 전 동봉된 설명서 참조",
+        "각 ml당 유효성분 함유",
+        "주사용수 및 pH 조절제 포함",
+        "테라그룹 랩스",
+        "3 ml 카트리지",
+        "재생 자극제",
+        "참조번호: 없음",
+        "1인 1회 사용 전용",
+        "전문의약품 / U-100",
+        "사내 전용. 테라그룹",
+        "월드와이드 자산."
+      ],
+      "typesetting": [
+        [11, 14, 144, 24, "red", "body"],
+        [10, 28, 145, 38, "black", "body"],
+        [14, 57, 141, 68, "black", "body"],
+        [21, 75, 134, 85, "black", "body"],
+        [13, 92, 142, 102, "black", "body"],
+        [69, 134, 121, 144, "black", "body"],
+        [16, 173, 99, 186, "black", "bold"],
+        [10, 232, 88, 245, "black", "bold"],
+        [10, 247, 86, 257, "blue", "bold"],
+        [13, 262, 122, 272, "red", "bold"],
+        [10, 278, 110, 288, "black", "bold"],
+        [10, 293, 100, 303, "black", "body"],
+        [10, 306, 88, 316, "black", "body"]
+      ]
+    },
+    {
+      "crop_id": "stimulator_propital",
+      "source_texture": "stimulator_propital",
+      "box": [448, 588, 844, 740],
+      "rotate_to_upright_deg": -90,
+      "track": "track_b_typography",
+      "edit_boxes": [
+        [628, 606, 650, 722],
+        [597, 596, 620, 732],
+        [570, 596, 590, 708]
+      ],
+      "keep_regions": [
+        [651, 588, 844, 740]
+      ],
+      "target_text": [
+        "프로피탈",
+        "연구원:",
+        "롬켁스키",
+        "일자:",
+        "08.07.14"
+      ],
+      "typesetting": [
+        [28, 196, 124, 213, "black", "body"],
+        [11, 231, 51, 242, "black", "body"],
+        [56, 226, 137, 245, "pen", "pen"],
+        [11, 258, 40, 269, "black", "body"],
+        [45, 255, 114, 271, "pen", "pen"]
+      ]
+    },
+    {
+      "crop_id": "stimulator_zagustin",
+      "source_texture": "stimulator_zagustin",
+      "box": [448, 588, 844, 740],
+      "rotate_to_upright_deg": -90,
+      "track": "track_b_typography",
+      "edit_boxes": [
+        [628, 606, 650, 722],
+        [597, 596, 620, 732],
+        [570, 596, 590, 708]
+      ],
+      "keep_regions": [
+        [651, 588, 844, 740]
+      ],
+      "target_text": [
+        "자구스틴",
+        "연구원:",
+        "롬켁스키",
+        "일자:",
+        "02.07.14"
+      ],
+      "typesetting": [
+        [28, 196, 124, 213, "black", "body"],
+        [11, 231, 51, 242, "black", "body"],
+        [56, 226, 137, 245, "pen", "pen"],
+        [11, 258, 40, 269, "black", "body"],
+        [45, 255, 114, 271, "pen", "pen"]
+      ]
+    },
+    {
+      "crop_id": "propital_body",
+      "source_texture": "stimulator_propital",
+      "box": [680, 760, 736, 920],
+      "rotate_to_upright_deg": -90,
+      "track": "track_b_typography",
+      "edit_boxes": [
+        [685, 766, 732, 914]
+      ],
+      "keep_regions": [],
+      "plate": "ink",
+      "target_text": [
+        "프로피탈"
+      ],
+      "typesetting": [
+        [11, 9, 149, 40, "pen", "pen"]
+      ]
+    },
+    {
+      "crop_id": "stimulator_adrenaline",
+      "source_texture": "stimulator_adrenaline",
+      "box": [408, 584, 895, 778],
+      "rotate_to_upright_deg": 0,
+      "track": "track_b_typography",
+      "edit_boxes": [
+        [420, 666, 872, 738],
+        [560, 740, 668, 759]
+      ],
+      "keep_regions": [
+        [692, 740, 732, 759]
+      ],
+      "plate": "barrel",
+      "target_text": [
+        "아드레날린",
+        "주사용"
+      ],
+      "typesetting": [
+        [57, 86, 418, 150, "ivory", "heavy"],
+        [186, 158, 232, 171, "ivory", "bold"]
+      ]
+    },
+    {
+      "crop_id": "stimulator_adrenaline+2A2-(b-TG)_D",
+      "source_texture": "stimulator_adrenaline+2A2-(b-TG)_D",
+      "box": [408, 584, 895, 778],
+      "rotate_to_upright_deg": 0,
+      "track": "track_b_typography",
+      "edit_boxes": [
+        [561, 742, 666, 759]
+      ],
+      "keep_regions": [
+        [444, 588, 848, 740],
+        [692, 740, 732, 759]
+      ],
+      "plate": "barrel",
+      "target_text": [
+        "주사용"
+      ],
+      "typesetting": [
+        [186, 159, 232, 171, "ivory", "bold"]
+      ]
+    },
+    {
+      "crop_id": "item_stimulator_L1_d",
+      "source_texture": "item_stimulator_L1_d",
+      "box": [408, 584, 895, 778],
+      "rotate_to_upright_deg": 0,
+      "track": "track_b_typography",
+      "edit_boxes": [
+        [552, 635, 843, 686],
+        [560, 687, 668, 704]
+      ],
+      "keep_regions": [
+        [449, 596, 532, 680],
+        [692, 686, 732, 705]
+      ],
+      "plate": "barrel",
+      "target_text": [
+        "(노르아드레날린)",
+        "주사용"
+      ],
+      "typesetting": [
+        [149, 55, 429, 99, "ivory", "bold"],
+        [186, 105, 232, 118, "ivory", "bold"]
+      ]
+    },
+    {
+      "crop_id": "item_morphine_LOD0_diff",
+      "source_texture": "item_morphine_LOD0_diff",
+      "box": [600, 598, 694, 771],
+      "rotate_to_upright_deg": -90,
+      "track": "track_b_typography",
+      "edit_boxes": [
+        [623, 627, 672, 738]
+      ],
+      "keep_regions": [
+        [676, 598, 694, 771],
+        [600, 598, 618, 771]
+      ],
+      "plate": "aged",
+      "target_text": [
+        "모르핀",
+        "주사용"
+      ],
+      "typesetting": [
+        [38, 24, 132, 48, "navy", "serif"],
+        [60, 54, 109, 67, "navy", "bold"]
+      ]
+    },
+    {
+      "crop_id": "item_stimulator_AHF1-M_d",
+      "source_texture": "item_stimulator_AHF1-M_d",
+      "box": [408, 584, 895, 778],
+      "rotate_to_upright_deg": 0,
+      "track": "track_b_typography",
+      "edit_boxes": [
+        [459, 601, 553, 666],
+        [459, 690, 553, 730],
+        [559, 658, 647, 673],
+        [563, 677, 637, 691],
+        [559, 695, 628, 730]
+      ],
+      "keep_regions": [
+        [664, 620, 837, 732],
+        [560, 601, 628, 613],
+        [556, 625, 658, 654]
+      ],
+      "plate": "dark",
+      "plate_overrides": {
+        "3": "gold"
+      },
+      "target_text": [
+        "100 mg 함유",
+        "조제 전 설명서 참조",
+        "변색 시 폐기",
+        "제조: 테라그룹",
+        "랩스",
+        "정맥주사용, USP",
+        "바이알당 10 mg",
+        "정맥 점적 전용",
+        "1회용 바이알"
+      ],
+      "typesetting": [
+        [54, 21, 121, 32, "white", "bold"],
+        [54, 40, 141, 51, "white", "body"],
+        [54, 59, 111, 70, "white", "body"],
+        [54, 113, 126, 124, "white", "body"],
+        [54, 131, 77, 142, "white", "body"],
+        [154, 76, 234, 87, "white", "bold"],
+        [156, 94, 228, 105, "black", "bold"],
+        [153, 113, 217, 124, "white", "body"],
+        [153, 132, 216, 143, "white", "body"]
+      ]
+    },
+    {
+      "crop_id": "item_stimulator_MULE_d",
+      "source_texture": "item_stimulator_MULE_d",
+      "box": [408, 584, 895, 778],
+      "rotate_to_upright_deg": 0,
+      "track": "track_b_typography",
+      "edit_boxes": [
+        [460, 601, 554, 650],
+        [460, 650, 537, 669],
+        [460, 693, 519, 703],
+        [595, 634, 706, 735],
+        [740, 601, 801, 639]
+      ],
+      "keep_regions": [
+        [503, 704, 593, 732],
+        [519, 685, 583, 704],
+        [537, 669, 570, 685],
+        [547, 652, 558, 669],
+        [753, 700, 841, 735],
+        [803, 602, 839, 696],
+        [564, 596, 735, 633],
+        [736, 669, 798, 700]
+      ],
+      "plate": "scarlet",
+      "target_text": [
+        "전문 처방 전용",
+        "사용 전 설명서",
+        "참조",
+        "제조사",
+        "근력 초강화",
+        "대용량 흥분제",
+        "(50 mg/mL)",
+        "1회용 바이알",
+        "어린이 손이",
+        "닿지 않는",
+        "곳에 보관"
+      ],
+      "typesetting": [
+        [56, 21, 133, 33, "black", "bold"],
+        [56, 41, 128, 52, "black", "body"],
+        [56, 60, 78, 71, "black", "body"],
+        [55, 109, 89, 119, "black", "body"],
+        [193, 54, 284, 72, "black", "heavy"],
+        [190, 82, 288, 101, "black", "heavy"],
+        [209, 113, 273, 124, "black", "bold"],
+        [201, 132, 272, 145, "black", "bold"],
+        [333, 19, 390, 29, "black", "body"],
+        [333, 31, 383, 41, "black", "body"],
+        [333, 43, 382, 53, "black", "body"]
+      ]
+    },
+    {
+      "crop_id": "item_stimulator_mildronate_d",
+      "source_texture": "item_stimulator_mildronate_d",
+      "box": [408, 584, 895, 778],
+      "rotate_to_upright_deg": 0,
+      "track": "track_b_typography",
+      "edit_boxes": [
+        [476, 599, 612, 627],
+        [462, 631, 602, 649],
+        [462, 649, 592, 668],
+        [452, 670, 569, 708],
+        [452, 712, 563, 730],
+        [678, 600, 827, 700],
+        [695, 707, 800, 734]
+      ],
+      "keep_regions": [
+        [453, 598, 476, 627],
+        [609, 594, 618, 603],
+        [594, 652, 640, 666],
+        [613, 616, 658, 630],
+        [639, 630, 661, 652],
+        [646, 652, 666, 696]
+      ],
+      "rules": [
+        [45, 89, 155, 103, "red"]
+      ],
+      "target_text": [
+        "멜도닌",
+        "멜도늄",
+        "정맥·안구주사용액",
+        "1인 1회 사용 전용",
+        "전문의약품 / U-100",
+        "사용 전 설명서 참조",
+        "중요: 동봉된 설명서의 경고문 참조",
+        "최초 사용 전 냉장 보관.",
+        "동결 금지.",
+        "사용 전 설명서 참조",
+        "제조: 테라그룹"
+      ],
+      "typesetting": [
+        [104, 17, 200, 41, "pink", "heavy"],
+        [135, 48, 188, 60, "black", "bold"],
+        [65, 67, 178, 80, "black", "bold"],
+        [49, 91, 151, 101, "red", "bold"],
+        [47, 108, 150, 120, "black", "bold"],
+        [47, 133, 145, 143, "black", "body"],
+        [274, 20, 415, 31, "red", "bold"],
+        [282, 46, 407, 58, "black", "body"],
+        [315, 65, 373, 77, "red", "bold"],
+        [291, 91, 399, 103, "black", "body"],
+        [306, 130, 385, 142, "black", "body"]
+      ]
+    },
+    {
+      "crop_id": "stimulator_perfotoran_d",
+      "source_texture": "stimulator_perfotoran_d",
+      "box": [408, 584, 895, 778],
+      "rotate_to_upright_deg": 0,
+      "track": "track_b_typography",
+      "edit_boxes": [
+        [472, 606, 609, 635],
+        [456, 639, 609, 667],
+        [458, 671, 555, 695],
+        [562, 683, 621, 698],
+        [456, 701, 562, 729],
+        [617, 660, 663, 681],
+        [676, 596, 798, 716],
+        [676, 718, 693, 726],
+        [744, 718, 769, 726]
+      ],
+      "keep_regions": [
+        [800, 594, 838, 686],
+        [696, 719, 742, 734],
+        [770, 719, 828, 734],
+        [799, 686, 834, 716],
+        [621, 703, 662, 720]
+      ],
+      "rules": [
+        [273, 46, 382, 47, "ocean"],
+        [273, 89, 382, 90, "ocean"]
+      ],
+      "plate_overrides": {
+        "0": "teal",
+        "2": "ocean",
+        "5": "ocean"
+      },
+      "target_text": [
+        "페르포토란",
+        "주사액",
+        "멸균 · 정맥주사용 · 무발열원",
+        "10 mg/ 2ml",
+        "(5 mg/ ml)",
+        "정맥주사 전용",
+        "차광 보관",
+        "정맥주사 전용",
+        "보관: 냉장 보관",
+        "제조: 테라그룹"
+      ],
+      "typesetting": [
+        [68, 24, 196, 48, "white", "heavy"],
+        [51, 56, 114, 69, "ocean", "bold"],
+        [51, 71, 199, 82, "ocean", "bold"],
+        [56, 90, 144, 107, "white", "bold"],
+        [156, 101, 211, 112, "ocean", "bold"],
+        [53, 124, 136, 136, "ocean", "body"],
+        [211, 81, 253, 91, "white", "body"],
+        [277, 23, 369, 37, "ocean", "bold"],
+        [277, 56, 375, 69, "ocean", "body"],
+        [277, 99, 373, 112, "ocean", "body"]
+      ]
+    },
+    {
+      "crop_id": "simulator_PNB_d",
+      "source_texture": "simulator_PNB_d",
+      "box": [408, 584, 895, 778],
+      "rotate_to_upright_deg": 0,
+      "track": "track_b_typography",
+      "edit_boxes": [
+        [482, 594, 559, 608],
+        [482, 613, 723, 646],
+        [484, 648, 692, 686],
+        [522, 688, 718, 719],
+        [526, 726, 742, 739],
+        [758, 677, 833, 729]
+      ],
+      "keep_regions": [
+        [756, 594, 838, 675],
+        [728, 598, 752, 640],
+        [696, 647, 744, 686],
+        [745, 674, 756, 738],
+        [484, 687, 518, 723],
+        [563, 595, 624, 606]
+      ],
+      "plate": "purple",
+      "plate_overrides": {
+        "2": "coral",
+        "4": "coral"
+      },
+      "target_text": [
+        "테라그룹 랩스",
+        "1회용 근육주사 자동주사기",
+        "PNB (제제 16) 주사제,",
+        "0.7mL 중 10mg",
+        "1. 안전캡을 제거하십시오",
+        "2. 허벅지 바깥쪽에 대고 강하게 누르십시오",
+        "1회용 근육주사 자동주사기",
+        "안전캡을",
+        "제거한 후",
+        "사용하십시오"
+      ],
+      "typesetting": [
+        [77, 12, 146, 23, "white", "bold"],
+        [77, 38, 221, 50, "white", "body"],
+        [80, 65, 265, 82, "white", "bold"],
+        [81, 86, 202, 100, "white", "bold"],
+        [116, 105, 251, 118, "white", "bold"],
+        [116, 121, 307, 133, "white", "bold"],
+        [146, 142, 310, 154, "white", "bold"],
+        [352, 98, 398, 109, "white", "body"],
+        [352, 113, 401, 124, "white", "body"],
+        [352, 128, 418, 139, "white", "body"]
+      ]
+    },
+    {
+      "crop_id": "stimulator_SJ12_TGLabs_d",
+      "source_texture": "stimulator_SJ12_TGLabs_d",
+      "box": [408, 584, 895, 778],
+      "rotate_to_upright_deg": 0,
+      "track": "track_b_typography",
+      "edit_boxes": [
+        [462, 692, 611, 725],
+        [620, 603, 785, 680],
+        [621, 682, 692, 727],
+        [709, 682, 773, 692],
+        [708, 713, 775, 725]
+      ],
+      "keep_regions": [
+        [456, 597, 613, 616],
+        [458, 620, 618, 690],
+        [712, 692, 773, 712],
+        [786, 593, 837, 732]
+      ],
+      "target_text": [
+        "정맥 또는 근육주사용*",
+        "5 mL 다회용 바이알",
+        "열에 민감 - 고압멸균 금지.",
+        "차광 보관.",
+        "20°~25°C 실온 보관.",
+        "추가 경로는 동봉된 설명서 참조.",
+        "제조:",
+        "테라그룹 랩스"
+      ],
+      "typesetting": [
+        [60, 110, 195, 123, "navy", "bold"],
+        [75, 129, 180, 140, "navy", "body"],
+        [216, 22, 358, 34, "navy", "body"],
+        [216, 41, 272, 52, "navy", "body"],
+        [216, 58, 327, 70, "navy", "body"],
+        [216, 80, 375, 92, "navy", "body"],
+        [216, 102, 244, 112, "navy", "bold"],
+        [216, 118, 281, 129, "navy", "bold"]
+      ]
+    },
+    {
+      "crop_id": "item_stimulator_SJ9_TGLabs",
+      "source_texture": "item_stimulator_SJ9_TGLabs",
+      "box": [408, 584, 895, 778],
+      "rotate_to_upright_deg": 0,
+      "track": "track_b_typography",
+      "edit_boxes": [
+        [462, 692, 611, 725],
+        [620, 603, 785, 680],
+        [621, 682, 692, 727],
+        [709, 682, 773, 692],
+        [708, 713, 775, 725]
+      ],
+      "keep_regions": [
+        [456, 597, 613, 616],
+        [458, 620, 618, 690],
+        [712, 692, 773, 712],
+        [786, 593, 837, 732]
+      ],
+      "target_text": [
+        "정맥 또는 근육주사용*",
+        "5 mL 다회용 바이알",
+        "열에 민감 - 고압멸균 금지.",
+        "차광 보관.",
+        "20°~25°C 실온 보관.",
+        "추가 경로는 동봉된 설명서 참조.",
+        "제조:",
+        "테라그룹 랩스"
+      ],
+      "typesetting": [
+        [60, 110, 195, 123, "navy", "bold"],
+        [75, 129, 180, 140, "navy", "body"],
+        [216, 22, 358, 34, "navy", "body"],
+        [216, 41, 272, 52, "navy", "body"],
+        [216, 58, 327, 70, "navy", "body"],
+        [216, 80, 375, 92, "navy", "body"],
+        [216, 102, 244, 112, "navy", "bold"],
+        [216, 118, 281, 129, "navy", "bold"]
+      ]
+    },
+    {
+      "crop_id": "stimulator_trimadol_d",
+      "source_texture": "stimulator_trimadol_d",
+      "box": [408, 584, 895, 778],
+      "rotate_to_upright_deg": 0,
+      "track": "track_b_typography",
+      "edit_boxes": [
+        [475, 610, 574, 646],
+        [465, 646, 575, 658],
+        [497, 659, 543, 672],
+        [496, 691, 571, 707],
+        [461, 714, 568, 731],
+        [579, 603, 691, 729]
+      ],
+      "keep_regions": [
+        [461, 597, 522, 608],
+        [460, 688, 489, 712],
+        [693, 617, 821, 732],
+        [473, 676, 570, 688]
+      ],
+      "rules": [
+        [54, 145, 158, 146, "orange"]
+      ],
+      "target_text": [
+        "트리마돌",
+        "염산염 주사제, USP",
+        "10 mg",
+        "전문의약품",
+        "알티오 메디컬",
+        "각 mL당 트리마돌",
+        "염산염 10 mg 함유",
+        "20°~25°C 보관",
+        "차광 보관",
+        "사용 전 설명서 참조"
+      ],
+      "typesetting": [
+        [74, 31, 161, 52, "orange", "heavy"],
+        [61, 62, 163, 73, "orange", "bold"],
+        [95, 76, 130, 87, "orange", "bold"],
+        [96, 109, 158, 121, "orange", "bold"],
+        [58, 131, 153, 144, "orange", "bold"],
+        [174, 26, 266, 38, "orange", "bold"],
+        [174, 43, 276, 55, "orange", "bold"],
+        [174, 69, 253, 81, "orange", "body"],
+        [174, 88, 225, 100, "orange", "body"],
+        [174, 119, 279, 131, "orange", "body"]
+      ]
+    },
+    {
+      "crop_id": "item_stimulator_x-TG-12_antidote",
+      "source_texture": "item_stimulator_x-TG-12_antidote",
+      "box": [408, 584, 895, 778],
+      "rotate_to_upright_deg": 0,
+      "track": "track_b_typography",
+      "edit_boxes": [
+        [488, 611, 537, 624],
+        [487, 644, 565, 664],
+        [484, 688, 554, 729],
+        [569, 605, 669, 728]
+      ],
+      "keep_regions": [
+        [486, 599, 552, 608],
+        [483, 626, 564, 642],
+        [484, 667, 513, 686],
+        [680, 614, 755, 706],
+        [758, 598, 838, 731]
+      ],
+      "target_text": [
+        "해독제",
+        "정맥·근육주사용",
+        "전문의약품",
+        "해독 제제",
+        "정맥·근육주사용",
+        "20°~25°C 보관",
+        "전문의약품"
+      ],
+      "typesetting": [
+        [82, 61, 149, 78, "green", "heavy"],
+        [79, 107, 144, 118, "black", "bold"],
+        [79, 129, 139, 141, "black", "body"],
+        [166, 29, 232, 43, "green", "bold"],
+        [166, 57, 252, 69, "black", "body"],
+        [166, 84, 245, 96, "black", "body"],
+        [166, 119, 228, 131, "black", "bold"]
+      ]
+    },
+    {
+      "crop_id": "item_stimulator_3bTG_d",
+      "source_texture": "item_stimulator_3bTG_d",
+      "box": [408, 584, 895, 778],
+      "rotate_to_upright_deg": -90,
+      "track": "track_b_typography",
+      "edit_boxes": [
+        [647, 595, 840, 705],
+        [579, 594, 602, 681],
+        [548, 595, 579, 723],
+        [515, 633, 527, 732],
+        [451, 637, 462, 689]
+      ],
+      "keep_regions": [
+        [650, 708, 832, 736],
+        [604, 592, 644, 735],
+        [581, 682, 601, 735],
+        [463, 594, 514, 732]
+      ],
+      "rules": [
+        [18, 67, 111, 108, "red"],
+        [18, 122, 110, 123, "black"],
+        [18, 172, 110, 173, "black"]
+      ],
+      "target_text": [
+        "1회용",
+        "차광 보관",
+        "설명서 참조",
+        "주사용",
+        "정맥주사 전용",
+        "*10 mL 조제 시 1 mg/mL",
+        "전문의약품",
+        "원산지: 인도"
+      ],
+      "typesetting": [
+        [29, 77, 97, 99, "red", "bold"],
+        [29, 135, 97, 151, "black", "bold"],
+        [25, 191, 103, 207, "black", "bold"],
+        [15, 295, 82, 312, "black", "heavy"],
+        [13, 317, 93, 328, "black", "bold"],
+        [13, 333, 134, 344, "black", "body"],
+        [80, 369, 144, 379, "black", "bold"],
+        [54, 435, 104, 444, "black", "body"]
+      ]
+    },
+    {
+      "crop_id": "item_stimulator_P22_d",
+      "source_texture": "item_stimulator_P22_d",
+      "box": [408, 584, 895, 778],
+      "rotate_to_upright_deg": -90,
+      "track": "track_b_typography",
+      "edit_boxes": [
+        [701, 601, 830, 712],
+        [615, 598, 629, 670],
+        [532, 603, 573, 713]
+      ],
+      "keep_regions": [
+        [594, 713, 839, 736],
+        [631, 598, 677, 691],
+        [573, 595, 614, 698],
+        [452, 596, 530, 728]
+      ],
+      "rules": [
+        [20, 119, 119, 120, "black"]
+      ],
+      "target_text": [
+        "각 mL당 유효성분",
+        "10 mg 함유",
+        "차광 보관",
+        "설명서 참조",
+        "제제 22",
+        "근육 또는 피하주사용",
+        "정맥주사 금지",
+        "30 mL 다회용 바이알"
+      ],
+      "typesetting": [
+        [21, 76, 119, 89, "black", "bold"],
+        [21, 95, 88, 108, "black", "bold"],
+        [21, 132, 85, 145, "black", "body"],
+        [21, 162, 96, 175, "black", "body"],
+        [17, 267, 73, 279, "black", "bold"],
+        [22, 324, 126, 335, "black", "bold"],
+        [22, 338, 107, 349, "red", "bold"],
+        [22, 352, 125, 362, "black", "body"]
+      ]
+    }
+  ]
+}

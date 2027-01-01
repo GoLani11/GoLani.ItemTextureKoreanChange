@@ -1,5 +1,8 @@
 work/
 workspace/
+dist/
+*.dds
+workspace/**/*.png
 tools/map.json
 __pycache__/
 *.py[cod]

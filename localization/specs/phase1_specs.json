@@ -1,0 +1,803 @@
+{
+  "version": 1,
+  "coordinates": "Pixel edges [left, top, right, bottom), origin upper-left of original RGB PNG. Positive rotation clockwise. Only edit_boxes minus keep_regions can change. Shared pieces map corresponding source edit_boxes to destination boxes in order.",
+  "textures": {
+    "TarCola": [
+      "item_tarcola_LOD0_diff"
+    ],
+    "RatCola": [
+      "item_ratcola_LOD0_diff"
+    ],
+    "Condensed milk": [
+      "item_food_condensed_milk_LOD0_diff"
+    ],
+    "Alyonka": [
+      "item_alyonka_LOD0_diff"
+    ],
+    "Milk": [
+      "item_milk_LOD0_diff"
+    ],
+    "Analgin": [
+      "item_analgin_LOD0_diff"
+    ],
+    "Sprats": [
+      "item_food_sprats_D",
+      "item_food_sprats_LOD0_diff",
+      "item_food_sprats_LOD1_diff"
+    ],
+    "SJ6": [
+      "stimulator_SJ6"
+    ]
+  },
+  "regions": [
+    {
+      "crop_id": "tarcola_brand",
+      "source_texture": "item_tarcola_LOD0_diff",
+      "box": [0, 0, 715, 564],
+      "rotate_to_upright_deg": 90,
+      "track": "track_a_ai",
+      "source_text": [
+        "TarCola",
+        "RECYCLE & WIN",
+        "120 CALORIES PER CAN"
+      ],
+      "target_text": [
+        "타르콜라",
+        "재활용 & 경품",
+        "120 칼로리 / 1캔"
+      ],
+      "policy": "Replace BOTH white script wordmarks and preserve the sweeping stripe. Keep 33ml. e, 901234 123457 and recycle symbol. Small badges read sideways in this upright crop. Retain their orientation and fit all letters inside the crop.",
+      "edit_boxes": [
+        [192, 80, 352, 564],
+        [508, 80, 664, 564],
+        [20, 188, 112, 236],
+        [460, 496, 516, 564]
+      ],
+      "keep_regions": [
+        [0, 300, 128, 564],
+        [452, 28, 610, 68],
+        [0, 564, 1024, 1024]
+      ]
+    },
+    {
+      "crop_id": "tarcola_nutrition",
+      "source_texture": "item_tarcola_LOD0_diff",
+      "box": [728, 108, 1016, 516],
+      "rotate_to_upright_deg": 0,
+      "track": "track_b_typography",
+      "source_text": [
+        "Nutrition Facts / Serving Size 1 Can (8 fl oz) / Amount per serving / Calories 120 / % Daily Value / Total Fat / Sodium / Total Carbohydrate / Sugars / Protein / Vitamin C / footnotes"
+      ],
+      "target_text": [
+        "영양성분표",
+        "1회 제공량 1캔 (240ml)",
+        "1회 제공량당 함량",
+        "열량 120kcal   지방 열량 0",
+        "% 1일 영양성분 기준치*",
+        "총 지방 0g",
+        "0%",
+        "나트륨 5mg",
+        "0%",
+        "총 탄수화물 30g",
+        "10%",
+        "당류 29g",
+        "단백질 0g",
+        "0%",
+        "비타민C 100%",
+        "포화지방, 트랜스지방, 콜레스테롤, 식이섬유, 비타민A, 칼슘, 철분의 주요 공급원이 아님.",
+        "*1일 영양성분 기준치(%)는 2,000kcal 기준임."
+      ],
+      "policy": "Off-white rules and type on weathered red metal. Right align percentages.",
+      "edit_boxes": [
+        [738, 114, 1008, 508]
+      ],
+      "keep_regions": [
+        [0, 564, 1024, 1024]
+      ]
+    },
+    {
+      "crop_id": "ratcola_brand",
+      "source_texture": "item_ratcola_LOD0_diff",
+      "box": [0, 0, 744, 564],
+      "rotate_to_upright_deg": 90,
+      "track": "track_a_ai",
+      "source_text": [
+        "General Sam's",
+        "RATCOLA",
+        "RECYCLE & WIN",
+        "120 CALORIES PER CAN"
+      ],
+      "target_text": [
+        "제너럴 샘의",
+        "랫콜라",
+        "재활용 & 경품",
+        "120 칼로리 / 1캔"
+      ],
+      "policy": "Replace BOTH slime-green dripping wordmarks and yellow bylines. Preserve the illustrated man, arms and tail. Keep 33ml. e, 901234 123457 and recycle symbol. Small badges read sideways in this upright crop. Retain their orientation and fit all letters inside the crop.",
+      "edit_boxes": [
+        [234, 78, 395, 556],
+        [598, 78, 744, 556],
+        [20, 188, 112, 236],
+        [460, 496, 516, 564]
+      ],
+      "keep_regions": [
+        [0, 300, 128, 564],
+        [452, 28, 610, 68],
+        [0, 564, 1024, 1024],
+        [472, 212, 598, 388]
+      ]
+    },
+    {
+      "crop_id": "ratcola_nutrition",
+      "source_texture": "item_ratcola_LOD0_diff",
+      "box": [728, 108, 1016, 516],
+      "rotate_to_upright_deg": 0,
+      "track": "track_a_ai",
+      "source_text": [
+        "Nutrition Facts / Serving Size 1 Can (8 fl oz) / Amount per serving / Calories 120 / % Daily Value / Total Fat / Sodium / Total Carbohydrate / Sugars / Protein / Vitamin C / footnotes"
+      ],
+      "target_text": [
+        "영양성분표",
+        "1회 제공량 1캔 (240ml)",
+        "1회 제공량당 함량",
+        "열량 120kcal   지방 열량 0",
+        "% 1일 영양성분 기준치*",
+        "총 지방 0g",
+        "0%",
+        "나트륨 5mg",
+        "0%",
+        "총 탄수화물 30g",
+        "10%",
+        "당류 29g",
+        "단백질 0g",
+        "0%",
+        "비타민C 100%",
+        "포화지방, 트랜스지방, 콜레스테롤, 식이섬유, 비타민A, 칼슘, 철분의 주요 공급원이 아님.",
+        "*1일 영양성분 기준치(%)는 2,000kcal 기준임."
+      ],
+      "policy": "Match the translucent purple table, rules and percentages. Preserve underlying illustrated arm, sleeve and tail. Keep the green logo at left.",
+      "edit_boxes": [
+        [738, 114, 1008, 508]
+      ],
+      "keep_regions": [
+        [0, 564, 1024, 1024]
+      ]
+    },
+    {
+      "crop_id": "condensed_milk_main",
+      "source_texture": "item_food_condensed_milk_LOD0_diff",
+      "box": [28, 525, 1000, 932],
+      "rotate_to_upright_deg": 180,
+      "track": "track_a_ai",
+      "source_text": [
+        "МОЛОКО ЦЕЛЬНОЕ СГУЩЕННОЕ С САХАРОМ",
+        "400 г / ГОСТ 2903-78",
+        "ВЫРАБАТЫВАЕТСЯ ИЗ СВЕЖЕГО МОЛОКА / СОСТАВ В %",
+        "ЦЕНА 55 КОП.",
+        "ДЛЯ ОТДАЛЕННЫХ СЕВЕРНЫХ РАЙОНОВ... 62 КОП.",
+        "РЕЗЕКНЕНСКИЙ МОЛОЧНОКОНСЕРВНЫЙ КОМБИНАТ",
+        "PIENS / IEBIEZINĀTS / AR CUKURU",
+        "ХРАНИТЬ В СУХОМ ПРОХЛАДНОМ МЕСТЕ"
+      ],
+      "target_text": [
+        "연유",
+        "가당 전지 연유",
+        "400g / 규격 2903-78",
+        "신선한 원유와 설탕을 농축하여 제조",
+        "음용법: 끓는 물 한 컵에 4~5티스푼",
+        "성분(%): 지방 8.5% 이상, 당류 43.5% 이상, 수분 26.5% 이하",
+        "가격 55코페이카",
+        "극동 및 북부 도서지역 가격 62코페이카",
+        "레제크네 유가공 통조림 공장 • 유제품 산업부",
+        "가당 연유",
+        "서늘한 곳에 보관"
+      ],
+      "policy": "Large white title and small subtitle centered. Match light/dark blue diamond print, border strip and rust. In the clipped Latvian panel place the second word only, following the first word on the seam. Preserve certification mark.",
+      "edit_boxes": [
+        [505, 744, 752, 862],
+        [565, 631, 690, 695],
+        [134, 745, 414, 892],
+        [158, 610, 393, 730],
+        [90, 906, 1000, 928],
+        [850, 744, 1000, 858],
+        [889, 625, 1000, 700]
+      ],
+      "keep_regions": [
+        [766, 811, 842, 893],
+        [236, 0, 1024, 524],
+        [0, 392, 236, 524]
+      ]
+    },
+    {
+      "crop_id": "condensed_milk_seam",
+      "source_texture": "item_food_condensed_milk_LOD0_diff",
+      "box": [14, 4, 235, 386],
+      "rotate_to_upright_deg": 180,
+      "track": "track_a_ai",
+      "source_text": [
+        "PILN / IEBIE / AR C",
+        "г. РЕЗЕКНЕ ЛАТВИЙСКОЙ ССР",
+        "ХРАНИТЬ В ПРОХЛАДНОМ МЕСТЕ",
+        "LATVIJAS PSR"
+      ],
+      "target_text": [
+        "가당",
+        "라트비아 레제크네 시",
+        "서늘한 곳에 보관",
+        "유제품 산업부"
+      ],
+      "policy": "First word of the wrapped product name. Match main panel title baseline, blue diamonds, side stripe and rust.",
+      "edit_boxes": [
+        [14, 198, 136, 312],
+        [196, 62, 224, 348],
+        [14, 94, 84, 150],
+        [14, 363, 196, 382]
+      ],
+      "keep_regions": [
+        [236, 0, 1024, 400]
+      ]
+    },
+    {
+      "crop_id": "alyonka_front_text",
+      "source_texture": "item_alyonka_LOD0_diff",
+      "box": [115, 365, 465, 645],
+      "rotate_to_upright_deg": 0,
+      "track": "track_a_ai",
+      "source_text": [
+        "Алёнка®",
+        "Красный Октябрь",
+        "Молочный шоколад с Миндалем"
+      ],
+      "target_text": [
+        "알룐카®",
+        "크라스니 옥탸브르",
+        "아몬드 밀크 초콜릿"
+      ],
+      "policy": "Match black calligraphy, red oval seal and curved ribbon. Preserve scarf, child, chocolate and almond.",
+      "edit_boxes": [
+        [194, 382, 414, 493],
+        [322, 384, 422, 444],
+        [180, 490, 384, 560]
+      ],
+      "print_polygons": [
+        [[82, 98], [96, 63], [121, 41], [138, 20], [160, 18], [158, 51], [151, 55], [162, 57], [167, 67], [207, 65], [210, 77], [297, 77], [297, 126], [82, 128]],
+        [[208, 42], [222, 28], [245, 19], [283, 22], [303, 35], [306, 60], [284, 76], [245, 79], [218, 69], [208, 57]],
+        [[67, 154], [82, 145], [126, 145], [208, 126], [262, 126], [267, 148], [258, 173], [208, 170], [166, 183], [124, 194], [74, 194]]
+      ],
+      "keep_regions": [
+        [0, 0, 512, 365],
+        [139, 365, 212, 415],
+        [240, 556, 460, 560],
+        [312, 548, 460, 556],
+        [180, 560, 460, 670]
+      ]
+    },
+    {
+      "crop_id": "alyonka_back_top",
+      "source_texture": "item_alyonka_LOD0_diff",
+      "box": [515, 100, 775, 336],
+      "rotate_to_upright_deg": 0,
+      "track": "track_a_ai",
+      "source_text": [
+        "Красный Октябрь",
+        "ОАО Красный Октябрь",
+        "Попробуйте новые вкусы шоколада Алёнка®",
+        "Four mini-bar captions"
+      ],
+      "target_text": [
+        "크라스니 옥탸브르",
+        "주식회사 크라스니 옥탸브르 (모스크바)",
+        "\"알룐카\"®의 새로운 맛을 즐겨보세요",
+        "웨하스 밀크",
+        "헤이즐넛",
+        "건포도",
+        "크런치 캐러멜"
+      ],
+      "policy": "Keep all four miniature portraits and wrappers. Captions left to right, orange banner, red oval.",
+      "edit_boxes": [
+        [548, 112, 772, 204],
+        [550, 304, 748, 336]
+      ],
+      "keep_regions": [
+        [548, 204, 752, 304]
+      ]
+    },
+    {
+      "crop_id": "alyonka_back_info",
+      "source_texture": "item_alyonka_LOD0_diff",
+      "box": [520, 332, 772, 588],
+      "rotate_to_upright_deg": 0,
+      "track": "track_b_typography",
+      "source_text": [
+        "RU / GB / DE ingredients / nutrition / Made in Russia / 100 g"
+      ],
+      "target_text": [
+        "성분표",
+        "아몬드 밀크 초콜릿",
+        "원재료명: 설탕, 코코아버터, 전지분유, 코코아매스, 아몬드",
+        "영양정보",
+        "100g당",
+        "단백질",
+        "지방",
+        "탄수화물",
+        "열량",
+        "9.5g",
+        "36.2g",
+        "47.2g",
+        "563kcal",
+        "원산지: 러시아",
+        "내용량 100g",
+        "보관방법: 15~21°C 서늘한 곳 보관"
+      ],
+      "policy": "Dark brown print and ruled nutrition table on yellow paper. Protect barcode 4 607117 892137, date 121009 / 120610 and quality icons.",
+      "edit_boxes": [
+        [544, 336, 768, 468],
+        [544, 468, 676, 536],
+        [544, 536, 660, 584],
+        [660, 536, 768, 564]
+      ],
+      "keep_regions": [
+        [676, 468, 772, 536],
+        [664, 564, 772, 620],
+        [540, 584, 664, 652]
+      ]
+    },
+    {
+      "crop_id": "alyonka_chocolate_emboss",
+      "source_texture": "item_alyonka_LOD0_diff",
+      "box": [635, 670, 995, 995],
+      "rotate_to_upright_deg": 0,
+      "track": "track_a_ai",
+      "source_text": [
+        "Алёнка ×4"
+      ],
+      "target_text": [
+        "알룐카"
+      ],
+      "policy": "Repeat on each of four squares. Subtle recessed chocolate lettering with the original bevel and highlights, no ink.",
+      "edit_boxes": [
+        [671, 712, 805, 814],
+        [844, 712, 978, 814],
+        [671, 872, 805, 974],
+        [844, 872, 978, 974]
+      ],
+      "keep_regions": []
+    },
+    {
+      "crop_id": "milk_front_title",
+      "source_texture": "item_milk_LOD0_diff",
+      "box": [448, 570, 732, 836],
+      "rotate_to_upright_deg": 0,
+      "track": "track_b_typography",
+      "source_text": [
+        "Молоко",
+        "premium"
+      ],
+      "target_text": [
+        "우유",
+        "프리미엄"
+      ],
+      "policy": "Dark serif title and lighter premium imprint on carton stock.",
+      "edit_boxes": [
+        [486, 584, 700, 648],
+        [616, 802, 716, 832]
+      ],
+      "keep_regions": [
+        [458, 450, 720, 572],
+        [460, 664, 724, 802],
+        [456, 956, 734, 1024]
+      ]
+    },
+    {
+      "crop_id": "milk_left_seam",
+      "source_texture": "item_milk_LOD0_diff",
+      "box": [0, 565, 165, 836],
+      "rotate_to_upright_deg": 0,
+      "track": "track_b_typography",
+      "source_text": [
+        "локо",
+        "premium"
+      ],
+      "target_text": [
+        "유",
+        "프리미엄"
+      ],
+      "policy": "Second syllable of wrapped 우유. Align with milk_side_rotated.",
+      "edit_boxes": [
+        [0, 588, 122, 648],
+        [32, 802, 136, 832]
+      ],
+      "keep_regions": [
+        [0, 652, 165, 802],
+        [0, 956, 165, 1024]
+      ]
+    },
+    {
+      "crop_id": "milk_back_info",
+      "source_texture": "item_milk_LOD0_diff",
+      "box": [165, 540, 420, 860],
+      "rotate_to_upright_deg": 0,
+      "track": "track_b_typography",
+      "source_text": [
+        "Молоко / premium",
+        "ПИТЬЕВОЕ ПАСТЕРИЗОВАННОЕ С МАССОВОЙ ДОЛЕЙ ЖИРА 2.5%",
+        "Россия / г. Тула / ул. Некрасова / тел.",
+        "Количество единиц / Масса нетто"
+      ],
+      "target_text": [
+        "우유",
+        "프리미엄",
+        "살균 음용 우유",
+        "유지방 함량 2.5%",
+        "러시아 툴라 주 유가공 조합",
+        "네크라소바 거리 8",
+        "전화 (3651) 589-89-47",
+        "포장 단위: 12개입",
+        "순중량: 12 kg"
+      ],
+      "policy": "Centered, brown, serif title with compact sans body. Preserve barcode 4 600376 211206.",
+      "edit_boxes": [
+        [232, 556, 352, 608],
+        [176, 612, 416, 668],
+        [176, 672, 416, 760],
+        [197, 778, 396, 858]
+      ],
+      "keep_regions": [
+        [212, 888, 380, 996]
+      ]
+    },
+    {
+      "crop_id": "milk_right_ingredients",
+      "source_texture": "item_milk_LOD0_diff",
+      "box": [740, 600, 996, 928],
+      "rotate_to_upright_deg": 0,
+      "track": "track_b_typography",
+      "source_text": [
+        "Состав",
+        "Пищевая ценность",
+        "Энергетическая ценность",
+        "Условия хранения",
+        "Дата производства",
+        "Годен до"
+      ],
+      "target_text": [
+        "원재료명: 원유, 탈지유",
+        "영양성분 (100g당): 지방 2.5g, 단백질 2.8g, 탄수화물 4.7g",
+        "열량: 53 kcal / 끓이지 않고 바로 음용",
+        "보관방법: 직사광선을 피해 +2°C ~ +25°C 보관 / 개봉 후 냉장 보관",
+        "제조일자: 포장 상단 표기",
+        "유통기한: 포장 상단 표기"
+      ],
+      "policy": "Left-aligned brown information panel. Preserve the carton folds.",
+      "edit_boxes": [
+        [764, 620, 992, 924]
+      ],
+      "keep_regions": []
+    },
+    {
+      "crop_id": "milk_top_flap",
+      "source_texture": "item_milk_LOD0_diff",
+      "box": [10, 40, 440, 155],
+      "rotate_to_upright_deg": 0,
+      "track": "track_b_typography",
+      "source_text": [
+        "Открывать здесь",
+        "Произведен:",
+        "Годен до:"
+      ],
+      "target_text": [
+        "여기를 여세요",
+        "제조일자:",
+        "유통기한:"
+      ],
+      "policy": "Keep stamped blue date, arrow and perforations.",
+      "edit_boxes": [
+        [49, 137, 150, 153],
+        [315, 48, 385, 66],
+        [315, 84, 376, 104]
+      ],
+      "keep_regions": [
+        [16, 136, 49, 155],
+        [386, 60, 449, 94]
+      ]
+    },
+    {
+      "crop_id": "milk_side_rotated",
+      "source_texture": "item_milk_LOD0_diff",
+      "box": [355, 330, 430, 442],
+      "rotate_to_upright_deg": -90,
+      "track": "track_b_typography",
+      "source_text": [
+        "Мол"
+      ],
+      "target_text": [
+        "우"
+      ],
+      "policy": "First syllable of wrapped 우유. Preserve 1L.",
+      "edit_boxes": [
+        [380, 348, 429, 442]
+      ],
+      "keep_regions": [
+        [0, 330, 60, 442]
+      ]
+    },
+    {
+      "crop_id": "analgin_foil_panel",
+      "source_texture": "item_analgin_LOD0_diff",
+      "box": [0, 256, 512, 512],
+      "rotate_to_upright_deg": 0,
+      "track": "track_a_ai",
+      "source_text": [
+        "Анальгин",
+        "10 таблеток",
+        "1 таблетка содержит: метамизола натрия (анальгина) - 500 мг",
+        "Применять по назначению врача. Хранить в недоступном для детей месте. Хранить в оригинальной упаковке при температуре выше 25 °C",
+        "Открытое акционерное общество «Норвин-Фарм»"
+      ],
+      "target_text": [
+        "아날긴",
+        "10정",
+        "1정 중 메타미졸 나트륨(아날긴) 500mg",
+        "의사 처방에 따라 복용. 어린이 손이 닿지 않는 곳에 보관. 원래 포장 상태로 25°C 이하 보관.",
+        "노르빈-팜 주식회사"
+      ],
+      "policy": "Repeat the complete copy twice. Silver knockout in green bars, small green text on diamond foil. Preserve both 35-272-987 barcodes, blister highlights and diamonds.",
+      "edit_boxes": [
+        [25, 314, 188, 357],
+        [270, 434, 434, 478],
+        [16, 376, 126, 430],
+        [16, 430, 240, 496],
+        [264, 292, 378, 346],
+        [264, 346, 488, 414]
+      ],
+      "keep_regions": [
+        [140, 376, 248, 430],
+        [388, 292, 496, 346],
+        [0, 256, 512, 284]
+      ],
+      "scale": 2
+    },
+    {
+      "crop_id": "sprats_lid",
+      "gold_print": [0, 1, 4, 5],
+      "source_texture": "item_food_sprats_LOD1_diff",
+      "box": [0, 0, 610, 565],
+      "rotate_to_upright_deg": 0,
+      "track": "track_a_ai",
+      "source_text": [
+        "ШПРОТЫ от ALKONAFTER",
+        "Smoked sprats in oil",
+        "в масле",
+        "ВКУСНЫЕ КОНСЕРВЫ",
+        "Копчение в дровяной печи / Изготовлено по традиционному рецепту / Продукт готов к употреблению"
+      ],
+      "target_text": [
+        "알코나프터 훈제 스프랫",
+        "오일 훈제 스프랫",
+        "식용유 절임",
+        "맛있는 통조림",
+        "장작불 훈제 • 전통 레시피 제조 • 개봉 후 바로 섭취"
+      ],
+      "policy": "Gold serif title on black. Match three curved rim inscriptions, red tin badge and slanted oil medallion. Preserve tastytins.ru, fish photo, fork, skyline and fish emblem.",
+      "edit_boxes": [
+        [88, 120, 505, 228],
+        [168, 230, 306, 249],
+        [338, 232, 424, 275],
+        [420, 356, 548, 410],
+          [20, 18, 592, 268],
+          [334, 57, 405, 120]
+      ],
+      "keep_regions": [
+        [20, 286, 416, 565],
+        [416, 414, 610, 565]
+      ],
+      "shared_targets": {
+        "item_food_sprats_D": {
+          "boxes": [
+            [722, 67, 977, 135],
+            [774, 137, 867, 150],
+            [866, 141, 916, 166],
+            [916, 216, 989, 247],
+              [692, 2, 1011, 144],
+              [867, 26, 906, 64]
+          ],
+          "keep_regions": [
+            [695, 173, 912, 340],
+            [912, 248, 1004, 340]
+          ]
+        },
+        "item_food_sprats_LOD0_diff": {
+          "boxes": [
+            [722, 67, 977, 135],
+            [774, 137, 867, 150],
+            [866, 141, 916, 166],
+            [916, 216, 989, 247],
+              [692, 2, 1011, 144],
+              [867, 26, 906, 64]
+          ],
+          "keep_regions": [
+            [695, 173, 912, 340],
+            [912, 248, 1004, 340]
+          ]
+        }
+      },
+      "rim": {
+        "piece": 4,
+        "center": [306, 292],
+        "radii": [270, 259],
+          "half_width": 13,
+          "outer_limit": 6.4,
+          "side_extra": 3.6,
+        "small_center": [851, 171],
+        "small_radii": [151, 158],
+          "small_half_width": 8,
+          "small_outer_limit": 7,
+          "small_side_extra": 1
+      }
+    },
+    {
+      "crop_id": "sprats_band_top",
+      "gold_print": [0, 2, 3],
+      "source_texture": "item_food_sprats_LOD1_diff",
+      "box": [0, 656, 1024, 814],
+      "rotate_to_upright_deg": 0,
+      "track": "track_a_ai",
+      "source_text": [
+        "ШПРОТЫ от ALKONAFTER",
+        "в масле",
+        "Состав / 100г продукта содержит / Дата изготовления / Срок годности"
+      ],
+      "target_text": [
+        "알코나프터 훈제 스프랫",
+        "식용유 절임",
+        "성분: 훈제 생선, 식물성 기름, 식염. 100g당: 단백질 17g, 지방 32g, 열량 356kcal. 제조일자: 캔 표기. 유통기한: 2.5년. 원산지: 라트비아"
+      ],
+      "policy": "Preserve the gold stripes, skyline, wave and fish. Two lines of fine print.",
+      "edit_boxes": [
+        [156, 678, 872, 728],
+        [828, 711, 918, 760],
+          [136, 754, 839, 790],
+          [20, 676, 144, 791]
+      ],
+      "keep_regions": [
+          [0, 672, 16, 792],
+        [924, 669, 1024, 791]
+      ],
+      "shared_targets": {
+        "item_food_sprats_D": {
+          "boxes": [
+            [125, 29, 483, 55],
+            [478, 47, 524, 69],
+              [110, 71, 484, 90],
+              [14, 30, 84, 94]
+          ],
+          "keep_regions": [
+              [0, 28, 12, 96],
+            [527, 25, 590, 97]
+          ]
+        },
+        "item_food_sprats_LOD0_diff": {
+          "boxes": [
+            [125, 29, 483, 55],
+            [478, 47, 524, 69],
+              [110, 71, 484, 90],
+              [14, 30, 84, 94]
+          ],
+          "keep_regions": [
+              [0, 28, 12, 96],
+            [527, 25, 590, 97]
+          ]
+        }
+      }
+    },
+    {
+      "crop_id": "sprats_band_bottom",
+      "gold_print": [0, 2, 3],
+      "source_texture": "item_food_sprats_LOD1_diff",
+      "box": [0, 864, 1024, 1024],
+      "rotate_to_upright_deg": 0,
+      "track": "track_a_ai",
+      "source_text": [
+        "ШПРОТЫ от ALKONAFTER",
+        "в масле",
+        "Консервы рыбные стерилизованные / УНДА",
+        "МАССА НЕТТО 240г",
+        "ВКУСНЫЕ КОНСЕРВЫ"
+      ],
+      "target_text": [
+        "알코나프터 훈제 스프랫",
+        "식용유 절임",
+        "멸균 생선 통조림. 개봉 후 바로 섭취. 제조: 라트비아 UNDA / 수입: 노비 스클라드",
+        "순중량 240g",
+        "맛있는 통조림"
+      ],
+      "policy": "Gold type on black with red badge. Keep tastytins.ru in badge, 4 681234 567895 barcode, food and recycle icons.",
+      "edit_boxes": [
+        [144, 890, 570, 924],
+        [545, 914, 599, 943],
+        [118, 940, 624, 996],
+        [916, 890, 1024, 999],
+        [21, 970, 108, 1008]
+      ],
+      "keep_regions": [
+        [632, 888, 912, 1000]
+      ],
+      "shared_targets": {
+        "item_food_sprats_D": {
+          "boxes": [
+            [515, 431, 759, 449],
+            [741, 444, 774, 460],
+            [506, 461, 791, 491],
+            [964, 434, 1020, 490],
+            [443, 476, 495, 497]
+          ],
+          "keep_regions": [
+            [796, 428, 960, 492]
+          ]
+        },
+        "item_food_sprats_LOD0_diff": {
+          "boxes": [
+            [515, 431, 759, 449],
+            [741, 444, 774, 460],
+            [506, 461, 791, 491],
+            [964, 434, 1020, 490],
+            [443, 476, 495, 497]
+          ],
+          "keep_regions": [
+            [796, 428, 960, 492]
+          ]
+        }
+      }
+    },
+    {
+      "crop_id": "sj6_label",
+      "source_texture": "stimulator_SJ6",
+      "box": [448, 588, 844, 740],
+      "rotate_to_upright_deg": -90,
+      "track": "track_b_typography",
+      "source_text": [
+        "IMPORTANT: SEE WARNINGS ON ENCLOSED INSERT",
+        "Refrigerate before first use. Do not freeze.",
+        "3 mL Cartridge",
+        "LABS TERRAGROUP",
+        "SJ6 TGLABS",
+        "Specialized Joint Stimulant",
+        "reference",
+        "For Single Patient Use Only",
+        "Rx only / U-100",
+        "Internal company use only. Property of TerraGroup Worldwide."
+      ],
+      "target_text": [
+        "중요: 동봉된 설명서의 경고문 참조",
+        "최초 사용 전 냉장 보관. 동결 금지.",
+        "사용 전 동봉된 설명서 참조",
+        "각 ml당 유효성분 함유",
+        "주사용수 및 pH 조절제 포함",
+        "테라그룹 랩스",
+        "3 ml 카트리지",
+        "SJ6 TGLABS",
+        "전투 관절 자극제",
+        "참조번호: 98011234",
+        "1인 1회 사용 전용",
+        "전문의약품 / U-100",
+        "사내 전용. 테라그룹 월드와이드 자산."
+      ],
+      "policy": "Keep blue SJ6 TGLABS bar, diamond logo, lot data, QR code, black lot box and separate syringe body logo. Match boxed red warning and blue reference.",
+      "edit_boxes": [
+        [735, 596, 834, 736],
+        [692, 656, 712, 712],
+        [654, 600, 673, 714],
+        [526, 594, 614, 732]
+      ],
+      "keep_regions": [
+        [448, 588, 524, 740],
+        [616, 588, 648, 740],
+        [712, 616, 732, 716],
+        [692, 616, 712, 656],
+        [676, 592, 692, 736],
+        [590, 795, 675, 908]
+      ],
+      "export_comparison": true
+    }
+  ]
+}
