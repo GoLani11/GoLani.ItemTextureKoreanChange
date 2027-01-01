@@ -1,0 +1,1 @@
+# GoLani.ItemTextureKoreanChange
