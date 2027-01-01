@@ -1,0 +1,572 @@
+{
+  "track": "track_b_typography",
+  "no_text": [
+    "item_food_baguette_LOD0_diff",
+    "item_food_baguette_loot_LOD0_diff",
+    "item_food_purewater_D",
+    "item_alcohol_moonshine_LOD0_diff"
+  ],
+  "ready_track_a": [
+    "item_drink_water_ymxc",
+    "item_drink_alco_beer",
+    "item_drink_alco_vodka",
+    "item_drink_alco_vodka_bad",
+    "item_drink_alco_whiskey",
+    "item_drink_energy_hotrod",
+    "item_food_canned_pate",
+    "item_food_oatmeal",
+    "item_food_emelya",
+    "item_food_noodles",
+    "item_food_salad",
+    "item_food_slickers",
+    "item_food_borodinsky"
+  ],
+  "textures": [
+    {
+      "source_texture": "item_juice_apple_LOD0_diff",
+      "templateId": "57513f07245977207e26a311",
+      "secondary": "clear",
+      "views": [[14,190,460,416],[300,0,512,150,180]],
+      "protect": [[274,358,314,380],[42,268,78,310],[119,32,186,102]],
+      "zones": [
+        {"box":[319,52,389,94],"text":"제조 18.05.16|소비 20.05.16","ink":"#524737","angle":180,"pad":4,"stock":"#ada667"},
+        {"box":[475,5,498,16],"text":"무균팩","ink":"#383638","angle":180,"repair":"all","pad":0.5},
+        {"box":[475,124,505,141],"text":"무균 포장","ink":"#383638","angle":0,"repair":"all","pad":0.5},
+        {"box":[160,227,198,269],"text":"사","ink":"#603521","pad":4,"face":"serif","repair":-109,"bleed":1.5},
+        {"box":[160,269,198,311],"text":"과","ink":"#603521","pad":4,"face":"serif","repair":-109,"bleed":1.5},
+        {"box":[160,311,198,353],"text":"주","ink":"#603521","pad":4,"face":"serif","repair":-109,"bleed":1.5},
+        {"box":[160,353,198,395],"text":"스","ink":"#603521","pad":4,"face":"serif","repair":-109,"bleed":1.5},
+        {"box":[394,227,432,269],"text":"사","ink":"#603521","pad":4,"face":"serif","repair":-109,"bleed":1.5},
+        {"box":[394,269,432,311],"text":"과","ink":"#603521","pad":4,"face":"serif","repair":-109,"bleed":1.5},
+        {"box":[394,311,432,353],"text":"주","ink":"#603521","pad":4,"face":"serif","repair":-109,"bleed":1.5},
+        {"box":[394,353,432,395],"text":"스","ink":"#603521","pad":4,"face":"serif","repair":-109,"bleed":1.5},
+        {"box":[26,231,95,262],"text":"우리 농원|사과의 풍미","ink":"#776d23","face":"serif"},
+        {"box":[28,324,93,337],"text":"사과 주스","ink":"#80752b","face":"serif"},
+        {"box":[262,205,328,356],"text":"사과 주스|사과 과즙 함유|원재료명|사과농축액, 정제수|새콤달콤한 사과의|향을 담았습니다.|영양정보 100mL당|탄수화물과 당류 함유|지방 0g  단백질 0g|직사광선을 피하고|서늘한 곳에 보관|개봉 후 냉장 보관|잘 흔들어 드세요.|소비기한은 윗면에|별도로 표시합니다.|내용량 1L","ink":"#532d17","left":true,"repair":"all","donor":[263,177,329,205]}
+      ]
+    },
+    {
+      "source_texture": "item_filterbottle_LOD0_diff",
+      "templateId": "5c0fa877d174af02a012e1cf",
+      "secondary": "both",
+      "views": [[166,78,436,264,90],[45,32,75,106,-90],[435,432,464,505,-90],[240,346,268,371]],
+      "protect": [[110,263,449,316],[0,265,80,340]],
+      "zones": [
+        {"box":[190,94,225,252],"text":"아쿠아마리","ink":"#152b40","angle":-90,"gloss":54,"pad":5,"donor":[231,94,266,252],"grain":4,"fullGloss":true},
+        {"box":[178,95,190,244],"text":"미세 여과 정수 시스템","ink":"#27374a","angle":-90,"gloss":59,"pad":1.5,"fullGloss":true},
+        {"box":[395,94,430,252],"text":"아쿠아마리","ink":"#152b40","angle":-90,"gloss":54,"pad":5,"donor":[231,94,266,252],"grain":4,"fullGloss":true},
+        {"box":[383,95,395,244],"text":"미세 여과 정수 시스템","ink":"#27374a","angle":-90,"gloss":59,"pad":1.5,"fullGloss":true},
+        {"box":[51,40,69,96],"text":"아쿠아마리","ink":"#10131d","angle":90,"gloss":62,"depth":0.076,"pad":3,"baseGloss":109,"fullGloss":true},
+        {"box":[442,442,459,499],"text":"아쿠아마리","ink":"#163a50","angle":90,"gloss":62,"depth":0.076,"pad":3,"baseGloss":188,"fullGloss":true},
+        {"box":[248,353,260,364],"text":"물기","ink":"#23466c","gloss":70,"pad":1.5,"fullGloss":true}
+      ]
+    },
+    {
+      "source_texture": "item_galette_pack_LOD0_diff",
+      "templateId": "5448ff904bdc2d6f028b456e",
+      "secondary": "clear",
+      "views": [[0,130,512,420,-45],[0,0,512,117],[0,437,512,512]],
+      "protect": [[138,340,162,370],[276,340,300,370],[416,340,440,370],[147,327,165,340],[284,327,305,340],[424,327,445,340]],
+      "zones": [
+        {"box":[0,144,512,424],"text":"","ink":"#444a14","repair":"olive","bleed":1,"stars":true},
+        {"box":[23,166,205,342],"text":"군용 건빵|통밀로 만든 비상식량","ink":"#414918","repair":"none","angle":45,"fit":[190,61],"face":"heavy","pad":2},
+        {"box":[162.5,166,344.5,342],"text":"군용 건빵|통밀로 만든 비상식량","ink":"#414918","repair":"none","angle":45,"fit":[190,61],"face":"heavy","pad":2},
+        {"box":[302,166,484,342],"text":"군용 건빵|통밀로 만든 비상식량","ink":"#414918","repair":"none","angle":45,"fit":[190,61],"face":"heavy","pad":2},
+        {"box":[87,0,229,29],"text":"영양정보 100g당  탄수화물 1.7g|단백질 11.1g  지방 4.8g","ink":"#383d12","repair":"olive","left":true},
+        {"box":[87,44,229,115],"text":"제조원 비지트 식품|제조국 러시아  펜자주|소비기한 제조일로부터 24개월|제조일은 포장에 별도 표시|직사광선을 피하고 건조한 곳에 보관|보관 온도 18±3℃  습도 75% 이하","ink":"#383d12","repair":"olive","left":true},
+        {"box":[87,443,229,512],"text":"군용 건빵  순중량 50g|원재료명  통밀가루, 식물성 유지|효모, 설탕, 소금, 정제수|유화제, 산도조절제 함유|밀 함유  습기 주의|개봉 후 바로 드세요.","ink":"#383d12","repair":"olive","left":true},
+        {"box":[260,0,402,29],"text":"영양정보 100g당  탄수화물 1.7g|단백질 11.1g  지방 4.8g","ink":"#383d12","repair":"olive","left":true},
+        {"box":[260,44,402,115],"text":"제조원 비지트 식품|제조국 러시아  펜자주|소비기한 제조일로부터 24개월|제조일은 포장에 별도 표시|직사광선을 피하고 건조한 곳에 보관|보관 온도 18±3℃  습도 75% 이하","ink":"#383d12","repair":"olive","left":true},
+        {"box":[260,443,402,512],"text":"군용 건빵  순중량 50g|원재료명  통밀가루, 식물성 유지|효모, 설탕, 소금, 정제수|유화제, 산도조절제 함유|밀 함유  습기 주의|개봉 후 바로 드세요.","ink":"#383d12","repair":"olive","left":true},
+        {"box":[433,0,512,29],"text":"영양정보 100|단백질 11.1","ink":"#383d12","repair":"olive","left":true},
+        {"box":[433,44,512,115],"text":"제조원 비지트 |제조국 러시아 |소비기한 제조일|제조일은 포장에|직사광선을 피하|보관 온도 18","ink":"#383d12","repair":"olive","left":true},
+        {"box":[433,443,512,512],"text":"군용 건빵  순|원재료명  통밀|효모, 설탕, |유화제, 산도조|밀 함유  습기|개봉 후 바로 ","ink":"#383d12","repair":"olive","left":true},
+        {"box":[0,73,34,114],"text":"건조 보관|밀 함유","ink":"#3c4217","repair":"olive"},
+        {"box":[0,462,43,496],"text":"건조 보관|밀 함유","ink":"#3c4217","repair":"olive"}
+      ]
+    },
+    {
+      "source_texture": "item_drink_water_ration_LOD0_diff",
+      "templateId": "60098b1705871270cd5352a1",
+      "secondary": "gloss",
+      "views": [[10,47,306,267,90],[10,294,310,500,-90],[224,16,254,39]],
+      "protect": [[110,120,146,196],[156,356,200,438],[158,366,201,412]],
+      "zones": [
+        {"box":[201,343,213,354],"text":"","ink":"#455c88","repair":"all","gloss":113,"stock":"#cfd0d3","baseGloss":129},
+        {"box":[42,77,97,243],"text":"역삼투압 정수 처리|미국 약전 기준 충족|한 팩에 125mL|산소 차단 포장|극한 온도용 비상 식수","ink":"#455c88","angle":-90,"gloss":96,"face":"heavy","pad":1,"repair":-184},
+        {"box":[168,77,225,243],"text":"비타민과 미네랄 함유|즉시 음용 가능|보존기한 5년|미국 해안경비대 승인|미국 안전 기준 충족","ink":"#455c88","angle":-90,"gloss":96,"face":"heavy","pad":1,"repair":-184,"fullGloss":true},
+        {"box":[237,70,257,250],"text":"미국 해안경비대 승인 160.026/63/1|승인 번호 057-005-014","ink":"#455c88","angle":-90,"gloss":96,"face":"heavy","pad":1.5,"fullGloss":true,"repair":-182},
+        {"box":[268,114,283,204],"text":"네이벌스테이","ink":"#e7e1d7","angle":-90,"gloss":134,"face":"heavy","pad":2,"stock":"#6e7c99"},
+        {"box":[47,331,67,460],"text":"네이벌스테이","ink":"#e7e1d7","angle":90,"gloss":134,"face":"heavy","pad":2,"stock":"#6e7c99"},
+        {"box":[75,321,125,468],"text":"비상 식수|멸균 음용수","ink":"#455c88","angle":90,"gloss":96,"face":"heavy","pad":1},
+        {"box":[205,314,236.5,477],"text":"네이벌스테이 식품|식수 품질 및 제품 문의|비상용 개별 밀봉 포장","ink":"#455c88","angle":90,"gloss":96,"face":"heavy","pad":2.5,"repair":-180,"fullGloss":true,"stock":"#d2d2d3"},
+        {"box":[241,306,261,484],"text":"미국 해안경비대 승인 160.026/63/1|승인 번호 057-005-014","ink":"#455c88","angle":90,"gloss":96,"face":"heavy","pad":1.5,"repair":-182,"fullGloss":true},
+        {"box":[269,323,294,466],"text":"내용량 125mL|정수 처리한 음용수","ink":"#455c88","angle":90,"gloss":96,"face":"heavy","pad":1},
+        {"box":[230,28,248,36],"text":"뜯기","ink":"#455c88","angle":0,"gloss":96,"face":"heavy","pad":1}
+      ]
+    },
+    {
+      "source_texture": "item_juice_grand_LOD0_diff",
+      "templateId": "57513f9324597720a7128161",
+      "secondary": "clear",
+      "views": [[16,130,456,492],[301,0,512,148,180]],
+      "protect": [[270,398,326,444],[34,250,90,484]],
+      "zones": [
+        {"box":[319,52,389,94],"text":"제조 18.05.16|소비 20.05.16","ink":"#321719","angle":180,"pad":4,"stock":"#7d5051"},
+        {"box":[475,5,498,16],"text":"무균팩","ink":"#383638","angle":180,"repair":"all","pad":0.5},
+        {"box":[475,124,505,141],"text":"무균 포장","ink":"#383638","angle":0,"repair":"all","pad":0.5},
+        {"box":[160,195,198,251.8],"text":"그","ink":"#dfd9d5","pad":4,"repair":115,"bleed":2,"outline":"#2b1414","fit":[43,47]},
+        {"box":[160,251.8,198,308.6],"text":"랜","ink":"#dfd9d5","pad":4,"repair":115,"bleed":2,"outline":"#2b1414","fit":[43,47]},
+        {"box":[160,308.6,198,365.4],"text":"드","ink":"#dfd9d5","pad":4,"repair":115,"bleed":2,"outline":"#2b1414","fit":[43,47]},
+        {"box":[160,365.4,198,422.2],"text":"주","ink":"#dfd9d5","pad":4,"repair":115,"bleed":2,"outline":"#2b1414","fit":[43,47]},
+        {"box":[160,422.2,198,479],"text":"스","ink":"#dfd9d5","pad":4,"repair":115,"bleed":2,"outline":"#2b1414","fit":[43,47]},
+        {"box":[394,195,432,251.8],"text":"그","ink":"#dfd9d5","pad":4,"repair":115,"bleed":2,"outline":"#2b1414","fit":[43,47]},
+        {"box":[394,251.8,432,308.6],"text":"랜","ink":"#dfd9d5","pad":4,"repair":115,"bleed":2,"outline":"#2b1414","fit":[43,47]},
+        {"box":[394,308.6,432,365.4],"text":"드","ink":"#dfd9d5","pad":4,"repair":115,"bleed":2,"outline":"#2b1414","fit":[43,47]},
+        {"box":[394,365.4,432,422.2],"text":"주","ink":"#dfd9d5","pad":4,"repair":115,"bleed":2,"outline":"#2b1414","fit":[43,47]},
+        {"box":[394,422.2,432,479],"text":"스","ink":"#dfd9d5","pad":4,"repair":115,"bleed":2,"outline":"#2b1414","fit":[43,47]},
+        {"box":[44,148,79,214],"text":"그|랜|드","ink":"#481b1b","face":"heavy"},
+        {"box":[275,131,314,204],"text":"그|랜|드","ink":"#e7e1d7","face":"heavy","repair":100},
+        {"box":[262,206,328,358],"text":"자몽 주스|향긋한 자몽의 풍미|원재료명  정제수|자몽농축액, 사과즙|설탕, 구연산|영양정보 100mL당|탄수화물 11g|지방 0g  단백질 0g|직사광선을 피해|서늘한 곳에 보관|개봉 후 냉장 보관|가급적 빨리 드세요.|과육이 가라앉으면|잘 흔들어 드세요.|제조국 러시아|소비기한 윗면 표시","ink":"#bebbc0","left":true,"repair":109},
+        {"box":[293,359,328,376],"text":"1L","ink":"#e7e1d7","pad":2},
+        {"box":[265,376,328,394],"text":"품질 검사 완료|제품 번호 007707","ink":"#bebbc0"},
+        {"box":[267,449,328,464],"text":"제품 문의는 판매처로","ink":"#bebbc0"}
+      ]
+    },
+    {
+      "source_texture": "item_icegeen_LOD0_diff",
+      "templateId": "575062b524597720a31c09a1",
+      "secondary": "shared",
+      "views": [[0,93,512,292]],
+      "protect": [[0,288,512,512],[14,208,64,278],[0,0,512,108]],
+      "zones": [
+        {"box":[69,128,225,157],"text":"아이스그린","ink":"#c6d6b3","face":"serif","pad":3,"repair":78,"accent":[0.6,"#41b953"]},
+        {"box":[115,199,181,217],"text":"시원한","ink":"#275e23","stock":"#bd903d"},
+        {"box":[117,225,179,245],"text":"녹차","ink":"#e4e2d7","pad":2,"stock":"#a19e8e"},
+        {"box":[268,128,424,157],"text":"아이스그린","ink":"#c6d6b3","face":"serif","pad":3,"repair":78,"accent":[0.6,"#41b953"]},
+        {"box":[317,199,383,217],"text":"시원한","ink":"#275e23","stock":"#bd903d"},
+        {"box":[319,225,381,245],"text":"녹차","ink":"#e4e2d7","pad":2,"stock":"#a19e8e"},
+        {"box":[428,114,503,284],"text":"영양성분표|1회 제공량 85g|총 29회 제공량|열량 80 kcal|지방 2.5g|포화지방 1g|트랜스지방 0g|콜레스테롤 5mg|나트륨 5mg|탄수화물 14g|식이섬유 1g|당류 12g|단백질 0g|비타민 A 2%|비타민 C 2%|칼슘 2%  철분 0%|하루 영양성분|기준치에 대한 비율","ink":"#e7e1d7","left":true,"stock":"#0b3929","rules":[1,3,4,7,10,13,15]}
+      ]
+    },
+    {
+      "source_texture": "item_ifr_LOD0_diff",
+      "templateId": "590c5d4b86f774784e1b9c45",
+      "secondary": "clear",
+      "views": [[19,60,191,231],[250,98,426,215,90]],
+      "protect": [[100,135,126,142],[216,64,244,228]],
+      "zones": [
+        {"box":[72,74,127,95],"text":"이스크라","ink":"#e7e1d7","repair":144},
+        {"box":[62,96,138,123],"text":"개인 전투식량 (IRP)|야전용 개별 포장","ink":"#e7e1d7","repair":144},
+        {"box":[69,126,131,134],"text":"군용 규격 9194-002","ink":"#e7e1d7","repair":144},
+        {"box":[72,134,98,144],"text":"구성","ink":"#e7e1d7","repair":144},
+        {"box":[45,146,155,220],"text":"제조 및 공급원|국방 식품 산업 주식회사|러시아 모스크바주|제품 문의 8 (800) 555-35-35|제조원 주소|러시아 시베리아주|제조일은 별도 표시","ink":"#e7e1d7","repair":144},
+        {"box":[266,107,421,206],"text":"개인 전투식량 구성표|품목               수량|군용 건빵          1봉|고기 통조림      1개|채소 통조림      1개|곡물 요리          1개|과일 가공품      1개|차와 설탕      1세트|식기와 냅킨  1세트|포장 상태를 확인하고|개봉 즉시 드십시오.","ink":"#212310","angle":-90,"stock":"#77883e","pad":8,"rules":[1,2,9]},
+        {"box":[255,104,275,131],"text":"검사 완료|제조일 표시","ink":"#383638","angle":-90,"stock":"#d4d1c6"}
+      ]
+    },
+    {
+      "source_texture": "item_drink_kvas_LOD0_diff",
+      "templateId": "5e8f3423fd7471236e6e3b64",
+      "secondary": "gloss",
+      "views": [[86,117,349,254],[86,292,349,371],[319,243,345,295,90],[88,157,122,254,90]],
+      "protect": [[92,332,174,369],[118,228,317,293]],
+      "zones": [
+        {"box":[136,161,304,202],"text":"크바스","ink":"#e7e1d7","gloss":196,"repair":106,"bleed":0.75,"pad":3,"baseGloss":109,"fullGloss":true},
+        {"box":[137,203,216,215],"text":"전통 양조","ink":"#e7e1d7","gloss":194,"repair":114,"baseGloss":109,"fullGloss":true},
+        {"box":[91,162,117,252],"text":"노르빈스크|프리미엄","ink":"#e7e1d7","angle":-90,"gloss":194,"repair":112,"face":"heavy","baseGloss":109,"fullGloss":true},
+        {"box":[323,253,339,288],"text":"0.6L","ink":"#e7e1d7","angle":-90,"gloss":188,"repair":115,"baseGloss":109,"fullGloss":true},
+        {"box":[89,305,347,329],"text":"원재료명  정제수, 설탕, 호밀맥아, 보리맥아, 호밀가루, 구연산, 효모|호밀과 보리의 깊은 풍미를 살려 전통 방식으로 발효한 음료입니다.|보관 방법  직사광선을 피해 5~20℃의 서늘한 곳에 보관하십시오.","ink":"#afa9a5","gloss":157,"left":true,"donor":[222,332,345,358]}
+      ]
+    },
+    {
+      "source_texture": "item_maxenergy_LOD0_diff",
+      "templateId": "5751435d24597720a27126d1",
+      "secondary": "gloss",
+      "views": [[69,40,210,288,-90],[298,40,445,288,-90]],
+      "protect": [[0,288,512,512],[0,0,512,42]],
+      "zones": [
+        {"box":[97,167,143,282],"text":"맥스","ink":"#d1ceca","angle":90,"gloss":195,"pad":4,"repair":148,"baseGloss":211,"fullGloss":true},
+        {"box":[148,54,193,249],"text":"에너지","ink":"#d1ceca","angle":90,"gloss":195,"pad":4,"repair":147,"baseGloss":211,"fullGloss":true},
+        {"box":[323,167,369,282],"text":"맥스","ink":"#d1ceca","angle":90,"gloss":195,"pad":4,"repair":148,"baseGloss":211,"fullGloss":true},
+        {"box":[374,54,419,249],"text":"에너지","ink":"#d1ceca","angle":90,"gloss":195,"pad":4,"repair":147,"baseGloss":211,"fullGloss":true}
+      ]
+    },
+    {
+      "source_texture": "item_mre_LOD0_diff",
+      "templateId": "590c5f0d86f77413997acfab",
+      "secondary": "clear",
+      "views": [[37,107,235,381],[47,152,229,307,-30]],
+      "protect": [[267,135,512,512],[69,138,96,162]],
+      "zones": [
+        {"box":[115,120,161,130],"text":"여기를 뜯으세요","ink":"#28221f","repair":-97,"face":"heavy"},
+        {"box":[110,132,223,161],"text":"즉석 전투식량 (MRE)|개인 지급용","ink":"#28221f","repair":-97,"face":"heavy","fit":[109,25]},
+        {"box":[57,179,135,203],"text":"장병 추천 제품|야전 적합성 시험 완료","ink":"#28221f","repair":-97,"face":"heavy"},
+        {"box":[131,263,220,319],"text":"메뉴 10|마리나라 미트볼|토마토소스","ink":"#28221f","repair":-97,"face":"heavy"},
+        {"box":[53,325,230,373],"text":"워닉 식품  미국 오하이오주 신시내티|미국 정부 소유  상업적 재판매 금지|발열팩은 원래의 전투식량 봉투에 밀봉한 경우에만|민간 항공기에 반입할 수 있습니다.","ink":"#28221f","repair":-97,"face":"heavy"},
+        {"box":[56,124,109,177],"text":"미 국 국 방 부","ink":"#c1a282","angle":0,"arc":[26.5,26.5,22,4,126],"repair":"ring","radii":[19,25],"stock":"#302725"},
+        {"box":[56,124,109,177],"text":"군 용 보 급 품","ink":"#c1a282","angle":180,"arc":[26.5,26.5,22,4,126],"repair":"none","radii":[19,25],"stock":"#302725"},
+        {"box":[69,179,212,274],"text":"전투식량","ink":"#bea181","angle":30,"band":[128,39],"fit":[114,33],"repair":"stripe","stock":"#282524"}
+      ]
+    },
+    {
+      "source_texture": "item_juice_army_LOD0_diff",
+      "templateId": "544fb62a4bdc2dfb738b4568",
+      "secondary": "gloss",
+      "views": [[0,220,502,511],[0,146,290,221,90],[4,16,245,79]],
+      "protect": [[403,449,472,494],[282,305,302,316],[0,85,255,125]],
+      "zones": [
+        {"box":[24,68,74,76],"text":"여기를 여세요","ink":"#111717","gloss":62,"repair":-52},
+        {"box":[157,25,195,34],"text":"제조일","ink":"#111717","gloss":62,"repair":-52},
+        {"box":[157,43,187,51],"text":"소비기한","ink":"#111717","gloss":62,"repair":-52},
+        {"box":[222,271,362,307],"text":"러시아군","ink":"#101915","gloss":94,"donor":[90,270,213,308],"pad":4},
+        {"box":[222,320,362,353],"text":"보급품","ink":"#101915","gloss":94,"donor":[90,320,213,353],"pad":4},
+        {"box":[0,271,74,309],"text":"아군","ink":"#101915","gloss":94,"donor":[90,270,213,308],"pad":4},
+        {"box":[0,320,74,353],"text":"급품","ink":"#101915","gloss":94,"donor":[90,320,213,353],"pad":4},
+        {"box":[243,366,340,451],"text":"파인애플|주스","ink":"#412b0d","gloss":95,"repair":"all","face":"heavy","pad":15,"donor":[102,366,201,452],"seal":[44,41]},
+        {"box":[0,366,50,451],"text":"애플|주스","ink":"#352009","gloss":95,"repair":"all","face":"heavy","pad":10,"donor":[102,366,201,452]},
+        {"box":[258,470,332,482],"text":"러시아 국방부","ink":"#101915","gloss":96,"repair":-64},
+        {"box":[269,484,371,495],"text":"보급용      1L","ink":"#bebbc0","gloss":150,"repair":99},
+        {"box":[274,495,315,506],"text":"군용","ink":"#101915","gloss":96,"repair":-64},
+        {"box":[0,470,40,482],"text":"국방부","ink":"#101915","gloss":96,"repair":-64},
+        {"box":[0,484,81,495],"text":"보급용    1L","ink":"#bebbc0","gloss":150,"repair":99},
+        {"box":[0,495,24,506],"text":"군용","ink":"#101915","gloss":96,"repair":-64},
+        {"box":[388,290,487,403],"text":"파인애플 주스|원재료명  정제수|파인애플 농축액|영양정보 100g당|탄수화물 3.2g|열량 82 kcal|내용량 1L|보관 온도 0~18℃|소비기한 6개월|직사광선을 피하십시오.","ink":"#0e1317","gloss":89,"left":true,"donor":[94,290,193,403]},
+        {"box":[157,154,191,221],"text":"보급품","ink":"#101915","angle":-90,"gloss":93,"donor":[80,151,140,173],"pad":4,"fit":[67,27]},
+        {"box":[202,154,239,221],"text":"러시아군","ink":"#101915","angle":-90,"gloss":93,"donor":[80,151,140,173],"pad":4,"fit":[67,27]},
+        {"box":[60,174,144,221],"text":"파인애플|주스","ink":"#101915","angle":-90,"gloss":93,"donor":[80,151,140,173],"pad":4,"fit":[50,65]},
+        {"box":[5,194,40,221],"text":"국방부","ink":"#101915","angle":-90,"gloss":93,"donor":[80,151,140,173],"pad":4}
+      ]
+    },
+    {
+      "source_texture": "item_sugar_LOD0_diff",
+      "templateId": "59e3577886f774176a362503",
+      "secondary": "gloss",
+      "views": [[0,74,198,153],[0,154,198,232,180],[205,56,442,210,180],[0,231,294,309,180],[330,218,359,496,90],[0,310,295,512]],
+      "protect": [[192,330,284,494],[300,65,346,86]],
+      "zones": [
+        {"box":[13,106,52,130],"text":"각설탕|사탕무 정백당","ink":"#ebcb8c","angle":0,"face":"serif","repair":112,"pad":1,"gloss":41},
+        {"box":[133,106,189,131],"text":"정백당|사탕무 각설탕","ink":"#ebcb8c","angle":0,"face":"serif","repair":112,"pad":1,"gloss":41},
+        {"box":[76,100,116,132],"text":"고전식|각설탕","ink":"#ebcb8c","angle":0,"face":"serif","repair":112,"pad":1},
+        {"box":[75,170,119,205],"text":"고전식|각설탕","ink":"#ebcb8c","angle":180,"face":"serif","repair":112,"pad":1},
+        {"box":[48,350,98,391],"text":"고전식|각설탕","ink":"#ebcb8c","angle":0,"face":"serif","repair":112,"pad":1},
+        {"box":[9,411,136,460],"text":"각설탕","ink":"#ebcb8c","angle":0,"face":"serif","repair":112,"pad":5,"gloss":55},
+        {"box":[13,465,123,475],"text":"사탕무로 만든 정백당","ink":"#ebcb8c","angle":0,"face":"serif","repair":112,"pad":1},
+        {"box":[5,162,26,186],"text":"순중량|500g","ink":"#e6c78a","angle":180,"repair":98},
+        {"box":[172,161,194,188],"text":"순중량|500g","ink":"#e6c78a","angle":180,"repair":98},
+        {"box":[77,290,162,305],"text":"사탕무로 만든 정백당","ink":"#e6c78a","angle":180,"repair":92},
+        {"box":[213,290,275,305],"text":"사탕무로 만든 정백당","ink":"#e6c78a","angle":180,"repair":92},
+        {"box":[335,280,350,338],"text":"사탕무 각설탕","ink":"#e6c78a","angle":-90,"repair":84,"pad":2},
+        {"box":[335,386,350,468],"text":"사탕무 각설탕","ink":"#e6c78a","angle":-90,"repair":84,"pad":2},
+        {"box":[210,94,289,164],"text":"백설탕  압축 각설탕|식품 유형  설탕|원재료명  사탕무|건조한 곳에 보관|냄새가 강한 제품과|분리하여 보관하세요.","ink":"#100e0f","angle":180,"repair":-48,"pad":3,"fit":[70,68]},
+        {"box":[372,94,437,164],"text":"사탕무 정백당|원산지 러시아|직사광선과 습기를|피해 보관하십시오.|소비기한과 제조일은|옆면에 별도로 표시","ink":"#100e0f","angle":180,"repair":-48,"pad":3},
+        {"box":[210,62,281,92],"text":"순중량 500g","ink":"#100e0f","angle":180,"repair":-48,"pad":3},
+        {"box":[382,62,437,92],"text":"순중량 500g","ink":"#100e0f","angle":180,"repair":-48,"pad":3},
+        {"box":[284,104,367,126],"text":"종이 포장재 분리 배출","ink":"#100e0f","angle":180,"repair":-48,"pad":3},
+        {"box":[295,135,353,175],"text":"고전식|각설탕","ink":"#100e0f","angle":180,"repair":-48,"pad":3}
+      ]
+    },
+    {
+      "source_texture": "item_food_snacker_beef_LOD0_diff",
+      "templateId": "65815f0e647e3d7246384e14",
+      "secondary": "gloss",
+      "views": [[112,35,300,415],[317,34,503,469],[320,464,498,503]],
+      "protect": [[338,317,478,434],[125,171,289,192],[125,383,294,409]],
+      "zones": [
+        {"box":[150,49,268,62],"text":"엄선된 정육 100%","ink":"#e7e1d7","gloss":208,"repair":115,"pad":2,"fullGloss":true},
+        {"box":[353,49,471,62],"text":"엄선된 정육 100%","ink":"#e7e1d7","gloss":208,"repair":115,"pad":2,"fullGloss":true},
+        {"box":[376,153,445,179],"text":"타커","ink":"#e7e1d7","gloss":204,"repair":145,"pad":3,"baseGloss":180,"fullGloss":true},
+        {"box":[388,181,434,188],"text":"고기 간식","ink":"#e7e1d7","gloss":202,"repair":150,"pad":0.5,"fullGloss":true},
+        {"box":[339,221,481,243],"text":"소고기 육포","ink":"#151112","gloss":205,"repair":-120,"pad":3,"fullGloss":true},
+        {"box":[375,249,445,265],"text":"건조 숙성","ink":"#efded1","gloss":193,"repair":"silver","bleed":0.5,"pad":2},
+        {"box":[368,278,457,301],"text":"소고기","ink":"#e7e1d7","gloss":195,"repair":146,"pad":4},
+        {"box":[331,484,491,498],"text":"자연 그대로의 깊은 맛","ink":"#e7e1d7","gloss":201,"repair":122,"pad":2,"fullGloss":true},
+        {"box":[147,208,196,228],"text":"제조원","ink":"#201d1d","gloss":188,"repair":-122,"pad":4,"fullGloss":true},
+        {"box":[137,238,206,286],"text":"타커 마켓|러시아|상트페테르부르크|4815162342","ink":"#201d1d","gloss":187,"left":true,"repair":-138,"pad":2,"fullGloss":true},
+        {"box":[221,208,270,228],"text":"원산지","ink":"#201d1d","gloss":188,"repair":-122,"pad":4,"fullGloss":true},
+        {"box":[211,238,280,286],"text":"러시아산|상트페테르부르크|제품 문의|800-3535","ink":"#201d1d","gloss":187,"left":true,"repair":-138,"pad":2,"fullGloss":true},
+        {"box":[143,299,278,362],"text":"소고기 육포  쇠고기 함유|원재료명  쇠고기, 정제소금, 설탕|향신료, 발색제(아질산나트륨)|소비기한  제조일로부터 365일|개봉 후 빨리 드십시오.","ink":"#383638","gloss":101,"left":true,"pad":2,"baseGloss":145,"fullGloss":true}
+      ]
+    },
+    {
+      "source_texture": "item_juice_vita_LOD0_diff",
+      "templateId": "57513fcc24597720a31c09a6",
+      "secondary": "clear",
+      "views": [[16,145,460,478],[310,0,512,148,180]],
+      "protect": [[259,378,334,432],[30,270,93,429]],
+      "zones": [
+        {"box":[319,52,389,94],"text":"제조 18.05.16|소비 20.05.16","ink":"#4a454a","angle":180,"pad":4,"stock":"#cececc"},
+        {"box":[475,5,498,16],"text":"무균팩","ink":"#383638","angle":180,"repair":"all","pad":0.5},
+        {"box":[475,124,505,141],"text":"무균 포장","ink":"#383638","angle":0,"repair":"all","pad":0.5},
+        {"box":[143,222,213,284.25],"text":"비","ink":"#143484","pad":2,"repair":-130,"bleed":2,"outline":"#2b3056","fit":[43,47]},
+        {"box":[159,284.25,197,346.5],"text":"타","ink":"#143484","pad":3,"repair":-130,"bleed":2,"outline":"#2b3056","fit":[43,47]},
+        {"box":[159,346.5,197,408.75],"text":"주","ink":"#143484","pad":3,"repair":-130,"bleed":2,"outline":"#2b3056","fit":[43,47]},
+        {"box":[159,408.75,197,471],"text":"스","ink":"#143484","pad":3,"repair":-130,"bleed":2,"outline":"#2b3056","fit":[43,47]},
+        {"box":[377,222,447,284.25],"text":"비","ink":"#143484","pad":2,"repair":-130,"bleed":2,"outline":"#2b3056","fit":[43,47]},
+        {"box":[393,284.25,431,346.5],"text":"타","ink":"#143484","pad":3,"repair":-130,"bleed":2,"outline":"#2b3056","fit":[43,47]},
+        {"box":[393,346.5,431,408.75],"text":"주","ink":"#143484","pad":3,"repair":-130,"bleed":2,"outline":"#2b3056","fit":[43,47]},
+        {"box":[393,408.75,431,471],"text":"스","ink":"#143484","pad":3,"repair":-130,"bleed":2,"outline":"#2b3056","fit":[43,47]},
+        {"box":[18,151,57,163],"text":"유기농","ink":"#ad821f","repair":-162},
+        {"box":[255,234,336,337],"text":"혼합 과일 주스|오렌지, 바나나, 포도|세 가지 과일의 조화|원재료명  정제수|혼합 과일 농축액, 설탕|영양정보 100mL당|탄수화물 12g  지방 0g|서늘한 곳에 보관|개봉 후 냉장 보관|소비기한은 윗면 표시","ink":"#382806","left":true,"donor":[337,234,356,337]},
+        {"box":[292,337,333,355],"text":"1L","ink":"#281a08","repair":-110},
+        {"box":[262,355,334,364],"text":"품질 검사 완료","ink":"#302004","repair":-135},
+        {"box":[274,368,330,377],"text":"제품 번호 007707","ink":"#201d1d","repair":-135},
+        {"box":[257,433,335,448],"text":"제조국 러시아|제품 문의는 판매처로","ink":"#201d1d","repair":-135}
+      ]
+    },
+    {
+      "source_texture": "item_water_bottle_LOD0_diff",
+      "templateId": "5448fee04bdc2dbc018b4567",
+      "secondary": "gloss",
+      "views": [[270,0,355,75],[0,376,492,512]],
+      "protect": [[20,111,236,149],[186,480,252,492],[345,478,416,486]],
+      "zones": [
+        {"box":[175,408,285,453],"text":"아쿠아","ink":"#e7e1d7","gloss":215,"repair":63,"pad":6,"baseGloss":189,"outline":"#52668c"},
+        {"box":[188,452,273,465],"text":"미네랄","ink":"#c5d9ec","gloss":217,"repair":64,"pad":1.5,"fit":[63,14]},
+        {"box":[202,465,259,475],"text":"천연 광천수","ink":"#d1dbec","gloss":216,"repair":66,"pad":1},
+        {"box":[333,408,443,453],"text":"아쿠아","ink":"#e7e1d7","gloss":215,"repair":63,"pad":6,"baseGloss":189,"outline":"#52668c"},
+        {"box":[346,452,431,465],"text":"미네랄","ink":"#c5d9ec","gloss":217,"repair":64,"pad":1.5,"fit":[63,14]},
+        {"box":[360,465,417,475],"text":"천연 광천수","ink":"#d1dbec","gloss":216,"repair":66,"pad":1},
+        {"box":[282,7,342,67],"text":"아쿠아 미네랄","ink":"#bdd6ee","angle":0,"arc":[30,30,25,4,124],"repair":"ring","radii":[21.5,28],"stock":"#152f67","gloss":78,"baseGloss":193},
+        {"box":[282,7,342,67],"text":"천연 광천수","ink":"#bdd6ee","angle":180,"arc":[30,30,25,4,124],"repair":"none","radii":[21.5,28],"stock":"#152f67","gloss":78,"baseGloss":193},
+        {"box":[291,25,334,48],"text":"아쿠아|미네랄","ink":"#cedbee","gloss":61,"stock":"#142e62","pad":3,"baseGloss":201,"fullGloss":true},
+        {"box":[2,389,147,508],"text":"아쿠아 미네랄  천연 광천수|엄선한 수원에서 담은 맑은 물|품목명  먹는 샘물|내용량 600mL|직사광선과 고온을 피해|서늘한 곳에 보관하십시오.|개봉 후 냉장 보관하고|가급적 빨리 드십시오.|소비기한은 용기 별도 표시","ink":"#e7e1d7","gloss":176,"specOnly":true,"baseGloss":211,"pad":5}
+      ]
+    },
+    {
+      "source_texture": "item_food_gigabeef_diff",
+      "templateId": "6a3532423ec9d7082a05d430",
+      "secondary": "clear",
+      "views": [[0,252,512,505]],
+      "protect": [[40,412,116,474],[215,476,278,494],[163,406,253,462]],
+      "zones": [
+        {"box":[150,352,263,384],"text":"기가비프","ink":"#e7e1d7","repair":112,"pad":3,"face":"serif"},
+        {"box":[39,267,116,333],"text":"바로 드실 수 있는|쇠고기 통조림|개봉 후 냉장 보관|덜어 드신 뒤에는|밀폐 용기에 담아|보관하십시오.","ink":"#e7e1d7","repair":111},
+        {"box":[70,360,86,375],"text":"분리|배출","ink":"#e7e1d7","repair":110,"pad":0.5},
+        {"box":[294,349,384,428],"text":"수입 및 유통|영국 식품 유통사|런던 지사|소비자 상담실|제품에 이상이 있으면|구입처로 문의하세요.|포장 개봉 시|절단면에 주의하세요.","ink":"#e7e1d7","repair":103,"bleed":0.5},
+        {"box":[425,271,502,316],"text":"원재료명|익힌 쇠고기, 쇠고기|소금, 설탕, 발색제|아질산나트륨","ink":"#e7e1d7","repair":94},
+        {"box":[427,320,501,339],"text":"제품 100g당|쇠고기 120g 사용","ink":"#e7e1d7","repair":109},
+        {"box":[426,345,502,444],"text":"영양정보|100g당 219 kcal|지방 13g|포화지방 6.5g|탄수화물 1g|당류 1g|단백질 25g|소금 2.2g","ink":"#15254e","left":true,"stock":"#eeece7","pad":3,"rules":[1,2,3,4,5,6,7]},
+        {"box":[423,450,506,486],"text":"서늘하고 건조한 곳에 보관|개봉 후 이틀 안에 드세요.|소비기한은 캔 바닥에 표시","ink":"#383638","repair":-178},
+        {"box":[144,476,173,492],"text":"조리 예","ink":"#383638","repair":-150,"pad":3},
+        {"box":[176,278,232,338],"text":"버트포드","ink":"#201d1d","angle":0,"arc":[28,30,22,5,92],"radii":[17,26],"repair":"ring","stock":"#f7ebc7"},
+        {"box":[176,278,232,338],"text":"엄선 식품","ink":"#201d1d","angle":180,"arc":[28,30,22,5,92],"radii":[17,26],"repair":"none","stock":"#f7ebc7"}
+      ]
+    },
+    {
+      "source_texture": "item_food_gigabeef_loot_diff",
+      "templateId": "6a3532423ec9d7082a05d430",
+      "secondary": "clear",
+      "views": [[50,0,512,203]],
+      "protect": [[90,129,160,178],[248,181,299,193],[199,119,283,166]],
+      "zones": [
+        {"box":[189,82,289,107],"text":"기가비프","ink":"#e7e1d7","repair":112,"pad":3,"face":"serif"},
+        {"box":[90,14,158,67],"text":"바로 드실 수 있는|쇠고기 통조림|개봉 후 냉장 보관|덜어 드신 뒤에는|밀폐 용기에 담아|보관하십시오.","ink":"#e7e1d7","repair":111},
+        {"box":[117,88,132,100],"text":"분리|배출","ink":"#e7e1d7","repair":110,"pad":0.5},
+        {"box":[317,79,397,142],"text":"수입 및 유통|영국 식품 유통사|런던 지사|소비자 상담실|제품에 이상이 있으면|구입처로 문의하세요.|포장 개봉 시|절단면에 주의하세요.","ink":"#e7e1d7","repair":103,"bleed":0.5},
+        {"box":[433,18,502,53],"text":"원재료명|익힌 쇠고기, 쇠고기|소금, 설탕, 발색제|아질산나트륨","ink":"#e7e1d7","repair":94},
+        {"box":[435,56,501,71],"text":"제품 100g당|쇠고기 120g 사용","ink":"#e7e1d7","repair":109},
+        {"box":[434,76,502,154],"text":"영양정보|100g당 219 kcal|지방 13g|포화지방 6.5g|탄수화물 1g|당류 1g|단백질 25g|소금 2.2g","ink":"#15254e","left":true,"stock":"#eeece7","pad":3,"rules":[1,2,3,4,5,6,7]},
+        {"box":[431,159,505,187],"text":"서늘하고 건조한 곳에 보관|개봉 후 이틀 안에 드세요.|소비기한은 캔 바닥에 표시","ink":"#383638","repair":-178},
+        {"box":[183,180,209,192],"text":"조리 예","ink":"#383638","repair":-150,"pad":3},
+        {"box":[212,23,261,71],"text":"버트포드","ink":"#201d1d","angle":0,"arc":[25,23.5,18.5,4,89],"radii":[14,22],"repair":"ring","stock":"#f7ebc7"},
+        {"box":[212,23,261,71],"text":"엄선 식품","ink":"#201d1d","angle":180,"arc":[25,23.5,18.5,4,89],"radii":[14,22],"repair":"none","stock":"#f7ebc7"}
+      ]
+    },
+    {
+      "source_texture": "item_food_mayo_D",
+      "templateId": "5bc9b156d4351e00367fbce9",
+      "secondary": "both",
+      "views": [[327,0,509,183],[0,157,340,307],[0,344,340,492]],
+      "protect": [[150,278,181,298],[0,98,282,140],[179,448,200,470]],
+      "zones": [
+        {"box":[340,15,494,169],"text":"데빌독 마요네즈","ink":"#111938","angle":0,"arc":[77,77,65,9,118],"repair":"ring","radii":[58,71],"gloss":93,"baseGloss":153,"depth":0.13,"grain":0.8},
+        {"box":[340,15,494,169],"text":"데빌독 마요네즈","ink":"#111938","angle":180,"arc":[77,77,65,9,118],"repair":"none","radii":[58,71],"gloss":93,"baseGloss":153,"depth":0.13,"grain":0.8},
+        {"box":[371,74,464,111],"text":"데빌독","ink":"#111933","gloss":98,"depth":0.14,"pad":7,"baseGloss":153,"grain":0.8,"fit":[73,36]},
+        {"box":[96,179,233,205],"text":"데빌독","ink":"#bebbc0","repair":"all","pad":2,"stock":"#14203c"},
+        {"box":[135,205,193,227],"text":"특제","ink":"#10256b","stock":"#9c9fa7","pad":3},
+        {"box":[125,229,202,275],"text":"고소한|마요네즈","ink":"#15254e","face":"heavy","stock":"#ac840a","pad":2},
+        {"box":[218,249,259,291],"text":"더 깊은|풍미","ink":"#e7e1d7","repair":"ring","radii":[0,20],"pad":7,"stock":"#15254b"},
+        {"box":[29,165,75,193],"text":"1회 제공량|한 큰술","ink":"#15254e","repair":-118},
+        {"box":[35,197,70,268],"text":"열량|90 kcal|포화지방|1.5g|나트륨|90mg|당류 0g","ink":"#15254e","repair":-136},
+        {"box":[27,270,77,304],"text":"30 FL OZ|(887mL)","ink":"#15254e","repair":-134,"pad":3},
+        {"box":[68,352,162,484],"text":"영양성분표|1회 제공량 한 큰술|총 57회 제공량|열량 90 kcal|지방 10g|포화지방 1.5g|트랜스지방 0g|콜레스테롤 5mg|나트륨 90mg|탄수화물 0g|당류 0g|단백질 0g","ink":"#201d1d","left":true,"pad":2,"stock":"#b6b5b8","rules":[1,3,4,5,6,7,8,9,10,11]},
+        {"box":[180,400,337,436],"text":"원재료명  대두유, 정제수, 달걀, 식초|소금, 설탕, 레몬즙, 천연 향료|대두와 달걀 함유","ink":"#201d1d","left":true,"stock":"#bdbab9","pad":2},
+        {"box":[5,388,45,428],"text":"엄선한|품질","ink":"#bebbc0","repair":"ring","radii":[0,19],"pad":5,"stock":"#0e3871"},
+        {"box":[5,435,45,475],"text":"천연|재료","ink":"#15254e","repair":"ring","radii":[0,19],"pad":5,"stock":"#c1bfb9"},
+        {"box":[202,448,225,469],"text":"재생|35%","ink":"#bebbc0","stock":"#202950"}
+      ]
+    },
+    {
+      "source_texture": "item_food_mayo_LOD0_diff",
+      "templateId": "5bc9b156d4351e00367fbce9",
+      "secondary": "both",
+      "views": [[327,0,509,183],[0,157,340,307],[0,344,340,492]],
+      "protect": [[150,278,181,298],[0,98,282,140],[179,448,200,470]],
+      "zones": [
+        {"box":[340,15,494,169],"text":"데빌독 마요네즈","ink":"#111938","angle":0,"arc":[77,77,65,9,118],"repair":"ring","radii":[58,71],"gloss":93,"baseGloss":153,"depth":0.13,"grain":0.8},
+        {"box":[340,15,494,169],"text":"데빌독 마요네즈","ink":"#111938","angle":180,"arc":[77,77,65,9,118],"repair":"none","radii":[58,71],"gloss":93,"baseGloss":153,"depth":0.13,"grain":0.8},
+        {"box":[371,74,464,111],"text":"데빌독","ink":"#111933","gloss":98,"depth":0.14,"pad":7,"baseGloss":153,"grain":0.8,"fit":[73,36]},
+        {"box":[96,179,233,205],"text":"데빌독","ink":"#bebbc0","repair":"all","pad":2,"stock":"#14203c"},
+        {"box":[135,205,193,227],"text":"특제","ink":"#10256b","stock":"#9c9fa7","pad":3},
+        {"box":[125,229,202,275],"text":"고소한|마요네즈","ink":"#15254e","face":"heavy","stock":"#ac840a","pad":2},
+        {"box":[218,249,259,291],"text":"더 깊은|풍미","ink":"#e7e1d7","repair":"ring","radii":[0,20],"pad":7,"stock":"#15254b"},
+        {"box":[29,165,75,193],"text":"1회 제공량|한 큰술","ink":"#15254e","repair":-118},
+        {"box":[35,197,70,268],"text":"열량|90 kcal|포화지방|1.5g|나트륨|90mg|당류 0g","ink":"#15254e","repair":-136},
+        {"box":[27,270,77,304],"text":"30 FL OZ|(887mL)","ink":"#15254e","repair":-134,"pad":3},
+        {"box":[68,352,162,484],"text":"영양성분표|1회 제공량 한 큰술|총 57회 제공량|열량 90 kcal|지방 10g|포화지방 1.5g|트랜스지방 0g|콜레스테롤 5mg|나트륨 90mg|탄수화물 0g|당류 0g|단백질 0g","ink":"#201d1d","left":true,"pad":2,"stock":"#b6b5b8","rules":[1,3,4,5,6,7,8,9,10,11]},
+        {"box":[180,400,337,436],"text":"원재료명  대두유, 정제수, 달걀, 식초|소금, 설탕, 레몬즙, 천연 향료|대두와 달걀 함유","ink":"#201d1d","left":true,"stock":"#bdbab9","pad":2},
+        {"box":[5,388,45,428],"text":"엄선한|품질","ink":"#bebbc0","repair":"ring","radii":[0,19],"pad":5,"stock":"#0e3871"},
+        {"box":[5,435,45,475],"text":"천연|재료","ink":"#15254e","repair":"ring","radii":[0,19],"pad":5,"stock":"#c1bfb9"},
+        {"box":[202,448,225,469],"text":"재생|35%","ink":"#bebbc0","stock":"#202950"}
+      ]
+    },
+    {
+      "source_texture": "item_canned_herring_LOD0_diff",
+      "templateId": "57347d9c245977448b40fa85",
+      "secondary": "clear",
+      "views": [[0,0,254,176]],
+      "protect": [[217,95,249,166],[256,0,512,256],[85,19,130,55],[66,124,108,143]],
+      "zones": [
+        {"box":[4,5,75,78],"text":"제조원  안티오 식품|러시아 연해주|청어 통조림|가열 살균 제품|유통원  대륙 식품|블라디보스토크|제품 문의는 구입처로","ink":"#08344a","repair":-104,"left":true,"pad":2},
+        {"box":[75,6,98,16],"text":"","ink":"#08344a","repair":"all","pad":2,"stock":"#78a8b0"},
+        {"box":[150,14,253,56],"text":"청어","ink":"#e7e1d7","outline":"#162439","pad":5,"repair":"all"},
+        {"box":[0,104,43,146],"text":"통조림","ink":"#e7e1d7","outline":"#162439","pad":2,"fit":[41,25],"donor":[165,129,188,164]},
+        {"box":[138,60,253,75],"text":"태평양 자연산","ink":"#08344a","stock":"#248273","outline":"#c2d2cc","pad":2},
+        {"box":[0,149,51,164],"text":"청어","ink":"#08344a","stock":"#188470","outline":"#c2d2cc","pad":2},
+        {"box":[134,96,216,130],"text":"원재료명  청어, 소금, 후추|월계수 잎  순중량 240g|100g당 단백질 16.7g|지방 15.4g  228.3 kcal","ink":"#08344a","repair":-97,"pad":1},
+        {"box":[0,80,253,86],"text":"순중량 240g   제조일과 소비기한은 캔 윗면에 별도 표시","ink":"#bebbc0","stock":"#23242c","pad":0.5},
+        {"box":[0,169,253,175],"text":"0~15℃에서 보관   습도 75% 이하의 건조한 곳에 보관하십시오.","ink":"#bebbc0","stock":"#23242c","pad":0.5}
+      ]
+    },
+    {
+      "source_texture": "item_canned_humpback_LOD0_diff",
+      "templateId": "57347d5f245977448b40fa81",
+      "secondary": "clear",
+      "views": [[0,0,254,171],[14,4,80,80,-90],[90,91,115,151,-90]],
+      "protect": [[203,108,226,159],[256,0,512,256],[186,16,224,64]],
+      "zones": [
+        {"box":[21,6,78,78],"text":"원재료명  곱사연어, 소금|100g당 단백질 20g|지방 6g  열량 134 kcal|직사광선을 피하고|서늘한 곳에 보관|개봉 후 냉장 보관","ink":"#bebbc0","angle":90,"repair":95},
+        {"box":[151,9,182,22],"text":"사할린산","ink":"#e7e1d7","repair":97,"pad":2},
+        {"box":[225,47,253,71],"text":"곱사","ink":"#6c2821","pad":2.5,"outline":"#dfd6c9","donor":[120,130,192,151],"fit":[30,24]},
+        {"box":[0,134,77,157],"text":"연어 통조림","ink":"#6c2821","pad":2.5,"outline":"#dfd6c9","donor":[120,130,192,151],"fit":[80,24]},
+        {"box":[0,156,78,165],"text":"산   순중량 240g","ink":"#bebbc0","stock":"#222332"},
+        {"box":[43,99,81,121],"text":"해양 식품|오메가 3","ink":"#e7e1d7","repair":105},
+        {"box":[91,93,113,149],"text":"제조국 러시아|사할린 수산","ink":"#bebbc0","angle":90,"repair":102},
+        {"box":[225,71,253,81],"text":"자연","ink":"#d8cdbb","stock":"#24212c","pad":1.5}
+      ]
+    },
+    {
+      "source_texture": "item_canned_saira_LOD0_diff",
+      "templateId": "5673de654bdc2d180f8b456d",
+      "secondary": "clear",
+      "views": [[0,0,255,176]],
+      "protect": [[139,104,166,161],[256,0,512,256],[94,32,115,39],[36,113,58,119]],
+      "zones": [
+        {"box":[166,12,254,42],"text":"꽁치","ink":"#a22423","outline":"#e4dfd9","pad":3,"repair":"all","donor":[14,13,85,44]},
+        {"box":[0,106,15,128],"text":"","ink":"#ab2220","outline":"#e4dfd9","pad":2,"repair":"all","donor":[92,105,122,126]},
+        {"box":[137,47,254,66],"text":"태평양 꽁치 통조림","ink":"#194778","stock":"#cbc8cc","outline":"#e4dfd9","pad":2},
+        {"box":[168,66,254,79],"text":"자연산","ink":"#ad2323","stock":"#52a1c6","outline":"#e4dfd9","pad":2},
+        {"box":[0,137,26,155],"text":"","ink":"#144268","outline":"#e4dfd9","pad":2,"donor":[175,137,202,152]},
+        {"box":[0,155,6,164],"text":"","ink":"#b92a2b","outline":"#e4dfd9","pad":2,"donor":[176,157,189,165]},
+        {"box":[27,135,137,155],"text":"원재료명  꽁치, 소금, 후추, 월계수 잎|100g당 단백질 18g  지방 21g","ink":"#201d1d","stock":"#d4cfd2"},
+        {"box":[26,156,60,163],"text":"살균 제품","ink":"#201d1d","repair":-105,"pad":0.5},
+        {"box":[89,156,135,163],"text":"순중량 240g","ink":"#201d1d","repair":-101,"pad":0.5}
+      ]
+    },
+    {
+      "source_texture": "item_canned_peas_LOD0_diff",
+      "templateId": "57347d692459774491567cf1",
+      "secondary": "clear",
+      "views": [[0,28,114,227],[0,227,499,429]],
+      "protect": [[14,382,76,414],[316,382,378,414],[115,366,252,420],[115,8,480,209]],
+      "zones": [
+        {"box":[145,251,277,288],"text":"클로부스","ink":"#e7e1d7","fit":[132,37],"shift":0,"repair":121,"pad":7},
+        {"box":[185,286,235,301],"text":"1924년 설립","ink":"#922127","fit":[50,15],"shift":0,"repair":-122,"pad":2},
+        {"box":[133,304,290,327],"text":"완두콩 통조림","ink":"#202976","fit":[150,24],"shift":0,"repair":-104,"pad":2,"face":"serif"},
+        {"box":[257,367,302,411],"text":"유전자|변형 없음","ink":"#e7e1d7","fit":[45,44],"shift":0,"repair":"ring","radii":[0,19],"pad":8,"stock":"#23622a"},
+        {"box":[0,50,87,87],"text":"클로부스","ink":"#e7e1d7","fit":[132,37],"shift":22.5,"repair":121,"pad":7},
+        {"box":[0,85,45,100],"text":"1924년 설립","ink":"#922127","fit":[50,15],"shift":2.5,"repair":-122,"pad":2},
+        {"box":[0,103,100,126],"text":"완두콩 통조림","ink":"#202976","fit":[150,24],"shift":28.5,"repair":-104,"pad":2,"face":"serif"},
+        {"box":[67,166,112,210],"text":"유전자|변형 없음","ink":"#e7e1d7","fit":[45,44],"shift":0,"repair":"ring","radii":[0,19],"pad":8,"stock":"#23622a"},
+        {"box":[447,251,496,288],"text":"클로부스","ink":"#e7e1d7","fit":[132,37],"shift":-41.5,"repair":121,"pad":7},
+        {"box":[487,286,496,301],"text":"1924년 설립","ink":"#922127","fit":[50,15],"shift":-20.5,"repair":-122,"pad":2},
+        {"box":[435,304,496,327],"text":"완두콩 통조림","ink":"#202976","fit":[150,24],"shift":-48,"repair":-104,"pad":2,"face":"serif"},
+        {"box":[14,252,106,379],"text":"완두콩 통조림|부드럽고 달콤한|완두콩의 풍미를|그대로 담았습니다.|샐러드와 수프에|곁들여 보세요.||국물을 따라 내고|바로 드셔도 좋습니다.|직사광선을 피해|서늘한 곳에 보관|개봉 후 다른 용기에|옮겨 냉장 보관하고|빨리 드십시오.","ink":"#182153","repair":-119,"left":true},
+        {"box":[316,252,408,379],"text":"완두콩 통조림|부드럽고 달콤한|완두콩의 풍미를|그대로 담았습니다.|샐러드와 수프에|곁들여 보세요.||국물을 따라 내고|바로 드셔도 좋습니다.|직사광선을 피해|서늘한 곳에 보관|개봉 후 다른 용기에|옮겨 냉장 보관하고|빨리 드십시오.","ink":"#182153","repair":-119,"left":true}
+      ]
+    },
+    {
+      "source_texture": "item_canned_marrow_puree_LOD0_diff",
+      "templateId": "57347d8724597744596b4e76",
+      "secondary": "clear",
+      "views": [[0,29,494,260],[0,80,20,203,-90]],
+      "protect": [[197,44,255,73],[42,172,160,218],[277,170,402,220],[0,260,512,512]],
+      "zones": [
+        {"box":[54,61,132,94],"text":"에코즈","ink":"#e7e1d7","repair":153,"pad":4,"face":"serif"},
+        {"box":[55,115,159,158],"text":"애호박|퓨레","ink":"#65122e","repair":-133,"pad":3,"face":"heavy"},
+        {"box":[293,61,371,94],"text":"에코즈","ink":"#e7e1d7","repair":153,"pad":4,"face":"serif"},
+        {"box":[294,115,398,158],"text":"애호박|퓨레","ink":"#65122e","repair":-133,"pad":3,"face":"heavy"},
+        {"box":[173,80,277,109],"text":"살균 채소 가공품|애호박 퓨레","ink":"#fff4de","repair":155,"outline":"#71322c"},
+        {"box":[181,109,270,157],"text":"원재료명  애호박, 당근|양파, 토마토 페이스트|식물성 기름, 설탕, 소금|후추와 향신료","ink":"#fff4de","repair":155,"outline":"#71322c"},
+        {"box":[189,157,261,201],"text":"영양정보 100g당|단백질 1g  지방 7g|탄수화물 7g|열량 95 kcal","ink":"#fff4de","repair":155,"outline":"#71322c"},
+        {"box":[198,210,266,253],"text":"제조원  에코즈 식품|제조국  러시아|제품 문의는 판매처로|제조일은 뚜껑에 표시","ink":"#e7e1d7","repair":107},
+        {"box":[416,80,478,156],"text":"부드럽게 갈아 만든|애호박 퓨레|빵에 발라 드시거나|요리에 곁들여|드시면 좋습니다.|서늘한 곳에 보관|개봉 후 냉장 보관","ink":"#fff4de","repair":155,"outline":"#71322c"},
+        {"box":[430,156,478,199],"text":"개봉 후|3일 이내에|드십시오.","ink":"#fff4de","repair":155,"outline":"#71322c"},
+        {"box":[450,218,478,244],"text":"순중량|360g","ink":"#e7e1d7","repair":114},
+        {"box":[2,85,17,200],"text":"제조일 및 소비기한은 뚜껑에 표시","ink":"#fff4de","angle":90,"repair":155,"outline":"#71322c"},
+        {"box":[3,239,43,249],"text":"검사 완료","ink":"#bebbc0","repair":118}
+      ]
+    },
+    {
+      "source_texture": "item_food_sausage_LOD0_diff",
+      "templateId": "635a758bfefc88a93f021b8a",
+      "secondary": "clear",
+      "views": [[184,243,356,486]],
+      "protect": [[0,0,180,512],[356,0,512,512],[236,452,306,473]],
+      "zones": [
+        {"box":[227,282,318,295],"text":"타르코프","ink":"#d7c6ad","repair":108,"pad":1,"fit":[63,14]},
+        {"box":[210,306,332,324],"text":"훈연 소시지   특선 등급","ink":"#d7c6ad","repair":108,"pad":2},
+        {"box":[202,328,341,351],"text":"솔티독 소시지","ink":"#d7c6ad","repair":108,"pad":2},
+        {"box":[217,365,327,375],"text":"천연 소장 케이싱","ink":"#d7c6ad","repair":108,"pad":1,"fit":[90,10]},
+        {"box":[204,388,268,444],"text":"제조원  타르코프|육가공 식품 공장|돼지고기와 쇠고기|소금, 후추, 향신료|천연 케이싱 사용|제조일 별도 표시","ink":"#d7c6ad","repair":108,"pad":2},
+        {"box":[274,388,336,444],"text":"영양정보 100g당|단백질 9g|지방 25g|냉장 보관하십시오.|개봉 후 가급적|빨리 드십시오.","ink":"#d7c6ad","repair":108,"pad":2}
+      ]
+    },
+    {
+      "source_texture": "item_canned_beefstew_LOD0_diff",
+      "templateId": "57347da92459774491567cf5",
+      "secondary": "clear",
+      "views": [[0,30,494,258]],
+      "protect": [[36,174,100,218],[202,75,266,148],[0,260,512,512]],
+      "zones": [
+        {"box":[7,42,139,74],"text":"소고기 스튜|국가 규격 54033-2010","ink":"#e7e1d7","repair":132,"face":"heavy","pad":2},
+        {"box":[15,227,124,244],"text":"순중량 338g","ink":"#e7e1d7","face":"serif","repair":141,"pad":3},
+        {"box":[349,42,485,74],"text":"소고기 스튜|국가 규격 54033-2010","ink":"#e7e1d7","repair":132,"face":"heavy","pad":2},
+        {"box":[361,227,475,244],"text":"순중량 338g","ink":"#e7e1d7","face":"serif","repair":141,"pad":3},
+        {"box":[13,80,116,173],"text":"멸균 고기 통조림|소고기 스튜|특등급|국가 규격 54033-2010|제조원  뱌지마 식품|러시아 스몰렌스크주|뱌지마시 레핀 거리 16","ink":"#383638","repair":-147,"pad":3},
+        {"box":[189,39,285,66],"text":"특등급","ink":"#e7e1d7","arc":[48,97,89,10,27],"repair":133,"bleed":1},
+        {"box":[162,155,313,181],"text":"소고기 스튜","ink":"#322c30","face":"serif","pad":4,"repair":-126,"fit":[129,29]},
+        {"box":[183,189,286,208],"text":"투숀카","ink":"#722f32","repair":-139,"pad":3,"fit":[70,20]},
+        {"box":[203,208,272,236],"text":"국가 규격|54033-2010","ink":"#383638","repair":-137,"pad":2},
+        {"box":[346,79,489,204],"text":"원재료명  쇠고기, 쇠기름, 양파, 소금|흑후추, 월계수 잎  쇠고기 함유|고기와 지방의 함량 58% 이상|영양정보 100g당  213 kcal|단백질 15g 이상  지방 17g 이하||직사광선을 피해 0~20℃에서 보관|습도 75% 이하의 건조한 곳에 보관|따뜻하게 데워 드시면 더욱 좋습니다.|개봉 후 다른 용기에 옮겨 냉장 보관|하루 안에 드십시오.|제조일과 소비기한은 뚜껑에 표시","ink":"#383638","left":true,"pad":3,"repair":-162}
+      ]
+    },
+    {
+      "source_texture": "item_canned_beefstew_2_LOD0_diff",
+      "templateId": "57347d7224597744596b4e72",
+      "secondary": "clear",
+      "views": [[0,174,473,256]],
+      "protect": [[0,0,512,172],[126,197,172,225],[290,196,329,225],[22,241,56,251],[346,241,378,251]],
+      "zones": [
+        {"box":[188,206,271,232],"text":"소고기 스튜|투숀카","ink":"#ffdf70","face":"heavy","repair":173,"pad":0.5},
+        {"box":[197,177,261,181],"text":"멸균 제품","ink":"#201d1d","repair":-90,"pad":0.5},
+        {"box":[206,241,254,253],"text":"특등급","ink":"#201d1d","repair":-92,"pad":1,"fit":[31,9]},
+        {"box":[63,247,122,251.5],"text":"순중량 338g","ink":"#201d1d","repair":-90,"pad":0.5,"fit":[42,5]},
+        {"box":[18,183,60,239],"text":"소고기 스튜|특등급|가열 살균|통조림|제조국 러시아|검사 완료","ink":"#2e1514","repair":-87},
+        {"box":[63,183,123,240],"text":"원재료명  쇠고기|쇠기름, 양파, 소금|후추, 월계수 잎|쇠고기 함유|따뜻하게 데워|드십시오.","ink":"#2e1514","repair":-87},
+        {"box":[340,182,384,231],"text":"서늘한 곳에|보관하십시오.|개봉 후에는|냉장 보관|제조일 별도 표시","ink":"#2e1514","repair":-87}
+      ]
+    }
+  ]
+}

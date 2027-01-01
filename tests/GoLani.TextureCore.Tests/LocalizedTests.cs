@@ -16,9 +16,13 @@ public class LocalizedTests
         if (!File.Exists(path)) return;
         var manifest = ManifestLoader.Load(path);
         Assert.Equal(RuntimeManifest.Localized, manifest.Mode);
-        Assert.Equal(67, manifest.Textures.Length);
-        Assert.Equal(45, manifest.Textures.SelectMany(t => t.Bindings).Select(b => b.TemplateId).Distinct().Count());
-        var meds = manifest.Textures.Skip(36).ToArray();
+        Assert.Equal(135, manifest.Textures.Length);
+        Assert.Equal(623, manifest.Textures.Sum(t => t.Bindings.Length));
+        Assert.Equal(85, manifest.Textures.SelectMany(t => t.Bindings).Select(b => b.TemplateId).Distinct().Count());
+        Assert.Equal(91, manifest.Textures.Count(t => t.Bindings[0].Property == "_MainTex"));
+        Assert.Equal(33, manifest.Textures.Count(t => t.Bindings[0].Property == "_SpecMap"));
+        Assert.Equal(11, manifest.Textures.Count(t => t.Bindings[0].Property == "_BumpMap"));
+        var meds = manifest.Textures.Skip(36).Take(31).ToArray();
         Assert.Equal(18, meds.Count(t => t.Bindings[0].Property == "_MainTex"));
         Assert.Equal(8, meds.Count(t => t.Bindings[0].Property == "_SpecMap"));
         Assert.Equal(5, meds.Count(t => t.Bindings[0].Property == "_BumpMap"));
@@ -26,7 +30,7 @@ public class LocalizedTests
         Assert.Equal(2, tablets.Length);
         Assert.Equal(tablets[0].OriginalSha256, tablets[1].OriginalSha256);
         Assert.NotEqual(tablets[0].PayloadSha256, tablets[1].PayloadSha256);
-        Assert.All(meds.Where(t => t.Bindings[0].Property == "_BumpMap"), t => Assert.False(t.SRgb));
+        Assert.All(manifest.Textures.Where(t => t.Bindings[0].Property == "_BumpMap"), t => Assert.False(t.SRgb));
         Assert.Equal(2, meds.Count(t => t.Name.Contains("tigzresq") && t.Format == "DXT1"));
         var matcher = new BindingMatcher(manifest);
         foreach (var entry in manifest.Textures)

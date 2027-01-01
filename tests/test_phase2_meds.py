@@ -24,7 +24,7 @@ def test_all_medical_bindings_and_secondary_audit():
     assert len(groups["item_alusplint_tigzresq_LOD0_diff"]) == 2
     assert read(ROOT / "meds_audit.json") == build_meds.audit(ROOT)
     manifest = read(ROOT / "manifest.localized.json")["textures"]
-    staged = {t["name"] for t in manifest[36:]}
+    staged = {t["name"] for t in manifest[36:67]}
     assert len(staged) == 31 and staged.isdisjoint(spec["no_text"])
     for keys, _, item, maps in rows:
         assert item["name"] in staged
@@ -37,7 +37,7 @@ def test_all_medical_bindings_and_secondary_audit():
 
 
 def test_every_stored_chain_and_protected_panel():
-    manifest = read(ROOT / "manifest.localized.json")["textures"][36:]
+    manifest = read(ROOT / "manifest.localized.json")["textures"][36:67]
     actual = {t["name"]: t for t in manifest}
     for _, spec, item, maps in build_meds.batch(ROOT):
         for entry in [item]+[m for _, m, sync in maps.values() if sync]:
@@ -100,7 +100,7 @@ def test_legacy_queue_migration_and_idempotence(tmp_path):
     record(tmp_path)
     with closing(state_db.connect(path)) as db:
         states = dict(db.execute("SELECT id,status FROM textures"))
-        assert {k for k, v in states.items() if v == "no_text"} == {
+        assert {k for group in groups.values() for k in group if states[k] == "no_text"} == {
             key for n in spec["no_text"] for key in groups[n]}
         for keys, _, _, maps in build_meds.batch(tmp_path):
             assert all(states[k] == "qa_passed" for k in keys)

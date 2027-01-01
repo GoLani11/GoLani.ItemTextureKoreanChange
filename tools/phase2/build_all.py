@@ -1,7 +1,8 @@
-"""Merge Phase 1, injectors and medical packaging into one verified runtime."""
+"""Merge Phase 1, injectors, medical packaging and food into one verified runtime."""
 import argparse
 import shutil
 import sys
+from collections import Counter
 from contextlib import closing
 from pathlib import Path
 
@@ -9,7 +10,7 @@ if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
 from tools.output import output_dir, write_json
-from tools.phase2 import build_meds, build_stims, state_db
+from tools.phase2 import build_food_a, build_food_b, build_meds, build_stims, state_db
 from tools.phase2.qa_phase2 import gate
 from tools.verification.qa_gate import read, require
 
@@ -19,9 +20,7 @@ def record(folder):
     targets = {entry["name"] for entry, _, _ in build_stims.batch(folder)}
     with closing(state_db.connect(folder / "tier1_state.sqlite")) as db, db:
         for label in labels:
-            if label["name"] in build_stims.RESERVED:
-                steps = ["ready_track_a"]
-            elif label["name"] in targets:
+            if label["name"] in targets:
                 steps = ["ready_track_b", "qa_passed"]
             else:
                 continue
@@ -46,6 +45,14 @@ def record(folder):
             if item["category"] == "meds" and item["status"] != "phase1_done":
                 names = {inventory["textures"][k]["name"] for k in item["packaging"]}
                 mark(db, "item", key, "no_text" if names <= set(spec["no_text"]) else "qa_passed")
+        build_food_a.record(folder, db, mark)
+        build_food_b.record(folder, db, mark)
+        # Historical templates may still have queue rows after an inventory rescan.
+        states = Counter(status for key, status in db.execute("SELECT id,status FROM items")
+                         if key in inventory["templates"])
+        require(states.get("phase1_done") == 8 and states.get("no_text") == 7
+                and states.get("qa_passed", 0) + states.get("released", 0) == 77
+                and sum(states.values()) == 92, "Unfinished Tier 1 queue")
         require(not db.execute("PRAGMA foreign_key_check").fetchall(), "Broken state links")
 
 
@@ -67,6 +74,8 @@ def build(folder, *, record_qa=False):
     manifest = read(phase1 / "manifest.localized.json")
     entries = build_stims.build(folder)
     entries.extend(build_meds.build(folder))
+    entries.extend(build_food_a.build(folder))
+    entries.extend(build_food_b.build(folder))
     for entry in manifest["textures"]:
         path = entry["file"]
         require(path == f"localized/{entry['name']}.dds" and Path(path).parent == Path("localized"),

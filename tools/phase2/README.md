@@ -50,7 +50,7 @@ Inspect `workspace/phase2/qa_stims_compare_1.png` and
 the decoded replacement at 4×. The extra panel below Propital is its body
 inscription. Run `python -m tools.phase2.build_all --record-qa` to rebuild,
 repeat the gate and record the reviewed batch in one SQLite transaction.
-The two Obdolbos entries stay queued for Track A. The inventory test
+The final illustrated batch handles the two Obdolbos entries. The inventory test
 replays the snapshot by default. Live scans require `GOLANI_OFFLINE=0`.
 
 The [print specifications](../../localization/specs/phase2_stims.json)
@@ -103,4 +103,74 @@ Review `qa_meds_compare_1.png`, `qa_meds_compare_2.png`,
 Run `python -m tools.phase2.build_all --record-qa` after review to update
 SQLite. The five text-free diffuse maps cover four templates. Run
 `python -m tools.packaging.stage_phase2` to verify and stage the plugin DLL,
-manifest and all 67 DDS files.
+manifest and all DDS files.
+
+## Batch 3 food and drink
+
+Use `python -m tools.phase2.build_food_a --cache-from <windows>` for the first
+import. The read-only importer checks 106 CAB-scoped objects against the
+Tier 1 inventory. Both sausage objects contain the same chain. The installed
+GigaBeef loot name is `item_food_gigabeef_loot_diff`. The two sizes of stew
+have separate template IDs. The resulting package covers 69 product groups,
+70 template IDs and 107 DDS files.
+
+The [food specifications](../../localization/specs/phase2_food_a.json) use
+top-left atlas coordinates with a design width of 512. The height follows
+the source aspect ratio. Boxes have exclusive right and bottom edges.
+`angle` rotates upright print counterclockwise onto the atlas. Each `views`
+entry has a crop and optional rotation to display the crop upright. A pipe
+separates lines. `repair` selects the plate region. Positive thresholds
+select light pigment and negative thresholds select dark pigment.
+`donor` samples unprinted stock. `protect` freezes full native BC blocks.
+`gloss` and `depth` transfer registered glyph coverage to the corresponding
+map. `specOnly` identifies the water bottle's gloss-only back panel.
+
+`workspace/phase2/food_a_audit.json` covers 54 packaging maps and 20 other
+prefab maps. The 13 replacements include ten gloss maps and three normals.
+IceGreen binds only to `575062b524597720a31c09a1`. Its shared gloss still
+contains the original print. The shared normal and gloss stay excluded.
+The gate checks the borrowed lid from row 576 to the bottom.
+
+Run `python -m tools.phase2.build_all` and review the decoded upright pairs
+in `qa_food_a_compare_1.png`, `qa_food_a_compare_2.png`,
+`qa_food_a_compare_3.png` and `qa_food_a_pbr_compare.png` under
+`workspace/phase2`. Run `python -m tools.phase2.build_all --record-qa`
+to replay the gate and update the queue. The baguette pair, Superwater and
+Moonshine are text-free.
+
+## Batch 4B illustrated packaging and graffiti
+
+The final batch uses the 13 food templates listed in the prior batch's
+`ready_track_a` field and both Obdolbos templates. If originals are missing,
+run `python -m tools.phase2.build_food_b --cache-from <windows>` against a
+matching offline bundle tree. This verifies 66 Unity objects against the
+snapshot and adds a preview for the first-person salad sticker, which is
+on the olivier mesh. The separate plastic container has no label. The
+existing SJ1 DDS serves both Obdolbos use animations.
+
+The [illustrated specifications](../../localization/specs/phase2_food_b.json)
+use native, top-left coordinates with exclusive right and bottom edges.
+`angle` places upright type on the atlas. The last value in a five-element
+`views` array rotates a comparison crop upright. Polygons constrain ink to
+the label surface and `protect` freezes entire BC blocks. The renderer fits
+audited fonts at 4×, transfers grain, and provides glyph coverage for gloss
+and tangent-space relief. On the YMXC bottle, `origins` selects white text
+components and `background` restricts printing to exposed backdrop blocks.
+
+The 18 diffuse objects yield 17 DDS files. Both vodka templates use the
+same two label objects. The two YMXC bundles have identical payloads.
+`workspace/phase2/food_b_audit.json` records all 46 secondary objects,
+including auxiliary materials and the container's `_SpecTex`. Twelve
+objects yield nine gloss and two normal DDS files after merging the YMXC
+gloss copies. The 11 shared and 23 text-free objects stay unchanged.
+Shared vodka and crouton surfaces may show original lettering under
+specular lighting.
+
+Review `qa_food_b_compare_1.png`, `qa_food_b_compare_2.png`,
+`qa_obdolbos_compare.png` and `qa_food_b_pbr_compare.png` under
+`workspace/phase2`. Run `python -m tools.phase2.build_all --record-qa`
+to replay the gate and record the complete queue in one transaction.
+The 92 current item rows comprise eight Phase 1 completions, 77 QA passes
+and seven text-free templates. Historical rows and excluded texture objects
+have separate status tracking. Run `python -m tools.packaging.stage_phase2`
+to repeat the gate and verify the copied DLL, manifest and 135 DDS files.

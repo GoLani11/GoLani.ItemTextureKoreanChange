@@ -7,7 +7,7 @@ NEXT = {
     "discovered": {"extracted", "phase1_done"},
     "extracted": {"ready_track_a", "ready_track_b", "phase1_done", "no_text"},
     "no_text": {"extracted"},
-    "ready_track_a": {"ready_track_b", "qa_passed"},
+    "ready_track_a": {"ready_track_b", "qa_passed", "no_text"},
     "ready_track_b": {"ready_track_a", "qa_passed"},
     "phase1_done": {"qa_passed"},
     "qa_passed": {"released"},

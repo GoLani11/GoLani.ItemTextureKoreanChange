@@ -32,6 +32,7 @@ def batch(folder):
     require(len(regions) == 19 and set(audit) == set(regions) | RESERVED | {"stimulator_SJ6"},
             "Incomplete or unexpected injector set")
     ids = {audit[n]["templateId"] for n in regions}
+    borrowed = {audit[n]["templateId"] for n in RESERVED}
     require(len(ids) == 19, "Duplicate injector template")
     textures = inventory["textures"]
     maps = {}
@@ -61,7 +62,8 @@ def batch(folder):
                     and Layout.from_texture(tex) == Layout.from_texture(other), f"Map drift: {name}")
         bindings = []
         for b in inventory["bindings"]:
-            if b["templateId"] in ids and b["texture"] in keys:
+            if b["texture"] in keys and (b["templateId"] in ids or
+                    (name == "stimulator_SJ1" and b["templateId"] in borrowed and b["role"] == "UsePrefab")):
                 require(b["property"] == "_MainTex", f"Wrong property: {name}")
                 bindings.append({f: b[f] for f in BINDING})
         require(any(b["role"] == "Prefab" and b["templateId"] == a["templateId"] for b in bindings),

@@ -21,13 +21,14 @@ def test_inventory_binding_coverage():
     inventory = read(ROOT / "tier1_inventory.json")
     entries = list(build_stims.batch(ROOT))
     ids = {a["templateId"] for _, _, a in entries}
+    borrowed = {k for k, i in inventory["templates"].items() if "obdolbos" in i["name"]}
     assert len(entries) == len(ids) == 19
     assert len({e["file"] for e, _, _ in entries}) == 19
     for entry, specs, audit in entries:
         assert entry["name"] not in build_stims.RESERVED
         assert all(len(s["typesetting"]) == len(s["target_text"]) for s in specs)
         expected = [b for b in inventory["bindings"] if b["texture"] in audit["textures"]
-                    and b["templateId"] in ids]
+                    and b["templateId"] in ids | borrowed]
         assert entry["bindings"] == [{k: b[k] for k in build_stims.BINDING} for b in expected]
         assert all(b["property"] == "_MainTex" for b in expected)
         if "2A2" in entry["name"]:
@@ -53,7 +54,7 @@ def test_injector_replay_and_phase1_identity():
     manifest = read(ROOT / "manifest.localized.json")
     previous = read(WORKSPACE / "phase1/manifest.localized.json")
     assert manifest["textures"][:17] == previous["textures"]
-    assert len(manifest["textures"]) == 67
+    assert len(manifest["textures"]) == 135
     fonts = faces(WORKSPACE / "phase1")
     for t, (entry, specs, audit) in zip(manifest["textures"][17:36], build_stims.batch(ROOT), strict=True):
         assert t == dict(entry, payloadSha256=t["payloadSha256"])
@@ -76,7 +77,7 @@ def test_detects_alpha_and_remote_mip_corruption():
             verify(layout, data, damaged, mask)
 
 
-def test_queue_update_is_idempotent_and_reserves_graffiti(tmp_path):
+def test_queue_update_is_idempotent_and_includes_graffiti(tmp_path):
     for filename in ("tier1_inventory.json", "stims_audit.json"):
         copyfile(ROOT / filename, tmp_path / filename)
     db_path = tmp_path / "tier1_state.sqlite"
@@ -87,7 +88,6 @@ def test_queue_update_is_idempotent_and_reserves_graffiti(tmp_path):
         items = dict(db.execute("SELECT id,status FROM items"))
         textures = dict(db.execute("SELECT id,status FROM textures"))
         for row in read(tmp_path / "stims_audit.json")["labels"]:
-            expected = ("ready_track_a" if row["name"] in build_stims.RESERVED else
-                        "phase1_done" if row["name"] == "stimulator_SJ6" else "qa_passed")
+            expected = "phase1_done" if row["name"] == "stimulator_SJ6" else "qa_passed"
             assert items[row["templateId"]] == expected
             assert all(textures[key] == expected for key in row["textures"])

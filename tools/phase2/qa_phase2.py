@@ -1,4 +1,4 @@
-"""Replay the complete local build including medical surfaces."""
+"""Replay the complete local build including medical and food surfaces."""
 import sys
 from pathlib import Path
 
@@ -14,7 +14,7 @@ from tools.output import output_dir, write_json
 from tools.phase1_build import verify
 from tools.extraction import Layout
 from tools.phase2.build_stims import MAPS, batch, original
-from tools.phase2 import qa_meds
+from tools.phase2 import qa_food_a, qa_meds
 from tools.phase2.sheets import font
 from tools.phase2.stim_renderer import compose, faces, permissions
 from tools.verification import qa_gate
@@ -98,7 +98,8 @@ def check(folder):
     validate(merged, read(ROOT / "schemas/runtime.schema.json"))
     entries = merged["textures"]
     ids = {b["templateId"] for t in entries for b in t["bindings"]}
-    require(merged["mode"] == "localized" and len(entries) == 67 and len(ids) == 45,
+    # Both stew sizes have their own runtime ID, but form one requested product group.
+    require(merged["mode"] == "localized" and len(entries) == 135 and len(ids) == 85,
             "Unexpected merged counts or mode")
     require(entries[:17] == previous["textures"], "Phase 1 metadata drift")
     files = {t["file"] for t in entries}
@@ -122,12 +123,14 @@ def check(folder):
                            (0, j*zoom.height//2))
             zoom.save(folder / "qa_trimadol_fix.png")
     textures = result["textures"]
-    textures.update(qa_meds.inspect(folder, entries[36:]))
+    textures.update(qa_meds.inspect(folder, entries[36:67]))
+    textures.update(qa_food_a.inspect(folder, entries[67:107]))
+    textures.update(qa_food_a.inspect(folder, entries[107:], illustrated=True))
     levels = [level for info in textures.values() for level in info["levels"]]
     require(len(textures) == len(entries) and len(levels) == sum(t["mipCount"] for t in entries),
             "Incomplete merged mip set")
     totals = result["totals"]
-    totals.update(items=len(ids), textures=len(textures), mips=len(levels),
+    totals.update(items=len(ids), product_groups=len(ids)-1, textures=len(textures), mips=len(levels),
                   bindings=sum(len(t["bindings"]) for t in entries))
     for field in ("untouched_verified", "alpha_verified", "changed"):
         totals[field] = sum(level[field] for level in levels)
