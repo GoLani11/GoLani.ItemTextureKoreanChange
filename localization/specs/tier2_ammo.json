@@ -1,0 +1,1101 @@
+{
+  "track": "B",
+  "textures": {
+    "Item_ammo_box_5_56x45mm_50_CRTG_D": {
+      "protect": [
+        [108, 372, 208, 480]
+      ],
+      "zones": [
+        { "box": [117, 341, 197, 363], "ccw": 0, "text": "50발", "color": "432e1c", "style": "bold" }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": []
+      }
+    },
+    "Item_ammo_box_7_62x54mm_R_D": {
+      "no_text": "Only green ink residue and staples. No readable characters."
+    },
+    "Item_ammo_box_7_62x39mm_D": {
+      "no_text": "Broken violet stamp. No complete word survives in color or gloss."
+    },
+    "item_ammo_box_9x18pm_16_dif": {
+      "hidden": true,
+      "guide": "item_ammo_box_9x18pm_16_civil_dif",
+      "protect": [
+        [164, 96, 304, 124],
+        [336, 244, 385, 272],
+        [270, 272, 388, 320],
+        [36, 30, 116, 172],
+        [356, 28, 448, 172]
+      ],
+      "zones": [
+        { "box": [163, 26, 304, 89], "ccw": 0, "text": "스포츠용\n권총탄", "color": "1e1b1b", "style": "serif" },
+        { "box": [163, 128, 305, 150], "ccw": 0, "text": "러시아산", "color": "202021", "style": "bold" },
+        { "box": [194, 159, 271, 182], "ccw": 0, "text": "16발", "color": "202021", "style": "bold" },
+        { "box": [262, 252, 336, 271], "ccw": 0, "text": "로트 번호", "color": "202021", "style": "bold" },
+        { "box": [317, 401, 466, 481], "ccw": 0, "text": "러시아\n툴라 탄약 공장", "color": "292425", "style": "serif" }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": [],
+        "normal": "all"
+      }
+    },
+    "item_ammo_box_9x18pm_16_civil_dif": {
+      "protect": [
+        [164, 96, 304, 124],
+        [336, 244, 385, 272],
+        [270, 272, 388, 320],
+        [36, 30, 116, 172],
+        [356, 28, 448, 172]
+      ],
+      "zones": [
+        { "box": [163, 26, 304, 89], "ccw": 0, "text": "스포츠용\n권총탄", "color": "1e1b1b", "style": "serif" },
+        { "box": [163, 128, 305, 150], "ccw": 0, "text": "러시아산", "color": "202021", "style": "bold" },
+        { "box": [194, 159, 271, 182], "ccw": 0, "text": "16발", "color": "202021", "style": "bold" },
+        { "box": [262, 252, 336, 271], "ccw": 0, "text": "로트 번호", "color": "202021", "style": "bold" },
+        { "box": [317, 401, 466, 481], "ccw": 0, "text": "러시아\n툴라 탄약 공장", "color": "292425", "style": "serif" }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": [],
+        "normal": "all"
+      }
+    },
+    "item_ammo_box_545x39_120_D": {
+      "protect": [
+        [76, 24, 128, 396],
+        [430, 240, 475, 300],
+        [308, 208, 336, 228]
+      ],
+      "zones": [
+        { "box": [146, 31, 240, 70], "ccw": 0, "text": "120발", "color": "1a160f", "style": "body" },
+        { "box": [146, 134, 240, 173], "ccw": 0, "text": "120발", "color": "1a160f", "style": "body" },
+        { "box": [146, 226, 240, 265], "ccw": 0, "text": "120발", "color": "1a160f", "style": "body" },
+        { "box": [146, 319, 240, 354], "ccw": 0, "text": "120발", "color": "100e0c", "style": "body" },
+        { "box": [146, 356, 240, 393], "ccw": 0, "text": "120발", "color": "100e0c", "style": "body" },
+        { "box": [432, 313, 473, 398], "ccw": 90, "text": "120발", "color": "191713", "style": "body" },
+        { "box": [358, 316, 381, 392], "ccw": 90, "text": "120발", "color": "1a1714", "style": "body" },
+        { "box": [325, 188, 345, 204], "ccw": 0, "text": "탄약", "color": "383051", "style": "bold" }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": []
+      }
+    },
+    "item_ammo_box_545x39_30_D": {
+      "protect": [
+        [186, 14, 329, 228]
+      ],
+      "zones": [
+        { "box": [39, 43, 148, 82], "ccw": 0, "text": "소총탄\n구경 5.45 mm", "color": "3a3159", "style": "bold" },
+        { "box": [63, 82, 118, 102], "ccw": 0, "text": "30발", "color": "3a3159", "style": "bold" },
+        { "box": [371, 60, 479, 98], "ccw": 180, "text": "소총탄\n구경 5.45 mm", "color": "33274e", "style": "bold" },
+        { "box": [397, 41, 452, 60], "ccw": 180, "text": "30발", "color": "33274e", "style": "bold" }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": []
+      }
+    },
+    "item_ammo_box_556x45_varmageddon_20_LOD0_diff": {
+      "protect": [
+        [1108, 650, 1168, 940],
+        [1436, 540, 1492, 740],
+        [1772, 868, 2008, 952],
+        [1424, 832, 1764, 952],
+        [1608, 136, 1816, 180],
+        [140, 620, 332, 920],
+        [944, 40, 1064, 200],
+        [1496, 80, 1612, 212],
+        [1768, 788, 2024, 816],
+        [1720, 564, 1800, 732],
+        [1872, 568, 1996, 732]
+      ],
+      "zones": [
+        { "box": [1068, 80, 1424, 121], "ccw": 0, "text": "워마게돈", "color": "74141a", "style": "heavy", "red": true, "stretch": 1.65, "smooth": true },
+        { "box": [1066, 122, 1212, 147], "ccw": 0, "text": "(그라인더)", "color": "202021", "style": "bold" },
+        { "box": [1712, 33, 1980, 75], "ccw": 0, "text": "그라인더", "color": "b9b8b5", "style": "bold" },
+        { "box": [1613, 92, 1998, 136], "ccw": 0, "text": "워마게돈", "color": "8a1f21", "style": "heavy", "red": true, "stretch": 1.65, "smooth": true },
+        { "box": [1608, 182, 1894, 217], "ccw": 0, "text": "55gr. FB 팁탄", "color": "202021", "style": "bold" },
+        { "box": [56, 255, 1017, 403], "ccw": 0, "text": "경고  지정된 규격의 총기에서만 사용하십시오.\n사용 전 총열에 이물질이 없는지 확인하십시오.\n보안경과 귀마개를 착용하고 총구를 항상 안전한 방향으로 향하십시오.\n불발 시 총구를 안전한 방향으로 유지하고 주의하여 탄약을 제거하십시오.\n단단한 표면이나 수면에 쏘지 마십시오.\n습기를 피해 서늘하고 건조한 곳에 보관하십시오.\n납 노출 위험이 있으므로 충분히 환기하고 취급 후에는 손을 씻으십시오.\n재장전으로 인한 손해는 보상하지 않습니다.", "color": "232123", "style": "body", "align": "left", "stretch": 1.24, "smooth": true },
+        { "box": [585, 410, 1016, 460], "ccw": 0, "text": "경고\n어린이의 손이 닿지 않는 곳에 보관하십시오.", "color": "231f1d", "style": "bold", "align": "left", "smooth": true },
+        { "box": [1055, 255, 2022, 403], "ccw": 0, "text": "경고  지정된 규격의 총기에서만 사용하십시오.\n사용 전 총열에 이물질이 없는지 확인하십시오.\n보안경과 귀마개를 착용하고 총구를 항상 안전한 방향으로 향하십시오.\n불발 시 총구를 안전한 방향으로 유지하고 주의하여 탄약을 제거하십시오.\n단단한 표면이나 수면에 쏘지 마십시오.\n습기를 피해 서늘하고 건조한 곳에 보관하십시오.\n납 노출 위험이 있으므로 충분히 환기하고 취급 후에는 손을 씻으십시오.\n재장전으로 인한 손해는 보상하지 않습니다.", "color": "232123", "style": "body", "align": "left", "stretch": 1.24, "smooth": true },
+        { "box": [1584, 410, 2015, 460], "ccw": 0, "text": "경고\n어린이의 손이 닿지 않는 곳에 보관하십시오.", "color": "231f1d", "style": "bold", "align": "left", "smooth": true },
+        { "box": [420, 515, 610, 555], "ccw": 0, "text": "소형 수렵탄", "color": "373133", "style": "serif" },
+        { "box": [338, 689, 999, 756], "ccw": 0, "text": "워마게돈", "color": "871b20", "style": "heavy", "red": true, "stretch": 1.65, "smooth": true },
+        { "box": [334, 762, 593, 806], "ccw": 0, "text": "(그라인더)", "color": "312c2b", "style": "bold" },
+        { "box": [374, 948, 647, 991], "ccw": 0, "text": "탄약", "color": "302b29", "style": "serif" },
+        { "box": [1116, 512, 1415, 547], "ccw": 0, "text": "탄두 특성", "color": "151211", "style": "heavy", "flat": true, "smooth": true },
+        { "box": [1136, 547, 1431, 634], "ccw": 0, "text": "정밀한 명중률\n탁월한 종말 효과\n빠른 팽창\n평탄한 탄도", "color": "532212", "style": "bold", "align": "left", "flat": true, "smooth": true },
+        { "box": [1170, 648, 1417, 945], "ccw": 0, "text": "• 탄피 길이 검사\n\n• 탄피 목 부분 정밀 가공\n\n• 뇌관 구멍 정렬 검사\n\n• 장약 중량 정밀 계측\n\n• 완성탄 육안 검사 및 광택 처리\n\n• 고성능 화약과 탄두의 조합", "color": "272523", "style": "bold", "align": "left", "flat": true, "smooth": true },
+        { "box": [1518, 516, 1660, 541], "ccw": 0, "text": "할로 포인트", "color": "b9b6ad", "style": "bold" },
+        { "box": [1726, 505, 2008, 528], "ccw": 0, "text": "권장 사냥 대상", "color": "cecbc4", "style": "bold", "smooth": true },
+        { "box": [1915, 529, 2007, 550], "ccw": 0, "text": "소형 동물", "color": "a73324", "style": "bold" },
+        { "box": [1518, 568, 1659, 594], "ccw": 0, "text": "초박형 피갑", "color": "202021", "style": "bold" },
+        { "box": [1519, 618, 1706, 646], "ccw": 0, "text": "노슬러의 검증된 정밀도", "color": "202021", "style": "bold" },
+        { "box": [1520, 670, 1706, 698], "ccw": 0, "text": "특수 납 합금 코어", "color": "202021", "style": "bold" },
+        { "box": [1520, 720, 1662, 762], "ccw": 0, "text": "유선형 탄두\n평저 설계", "color": "202021", "style": "bold" },
+        { "box": [1806, 597, 1867, 723], "ccw": 0, "text": "이제\n끝이\n가깝다", "color": "1d1814", "style": "bold" },
+        { "box": [1426, 781, 1487, 828], "ccw": 0, "text": "거리\n(yds)", "color": "202021", "style": "bold" },
+        { "box": [1492, 781, 1565, 828], "ccw": 0, "text": "속도\n(fps)", "color": "202021", "style": "bold" },
+        { "box": [1570, 781, 1694, 805], "ccw": 0, "text": "영점 (yds)", "color": "202021", "style": "bold" },
+        { "box": [1704, 781, 1769, 828], "ccw": 0, "text": "에너지\n(ft-lb)", "color": "202021", "style": "bold" },
+        { "box": [1768, 818, 2020, 848], "ccw": 0, "text": "55gr FB 할로 포인트", "color": "202021", "style": "bold" },
+        { "box": [1732, 958, 1998, 1001], "ccw": 0, "text": "그라인더", "color": "bab9b4", "style": "bold" }
+      ],
+      "channels": {
+        "alpha": [
+          0,
+          1,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28
+        ],
+        "spec": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28
+        ],
+        "normal": []
+      }
+    },
+    "item_ammo_box_9x19_rip_20_LOD0_diff": {
+      "protect": [
+        [588, 184, 900, 314],
+        [592, 552, 884, 668],
+        [592, 840, 884, 948],
+        [104, 912, 166, 952],
+        [324, 844, 476, 996],
+        [560, 496, 676, 536],
+        [560, 776, 676, 816],
+        [60, 756, 156, 796]
+      ],
+      "zones": [
+        { "box": [41, 46, 404, 274], "ccw": 0, "text": "G2 리서치 고관통 파쇄탄은\n표적에 에너지를 효과적으로 전달하는\n개인 방어용 탄약입니다.\n최신 설계와 제조 기술로 만든\n순동 탄두를 사용합니다.\n특허 출원 중인 9mm 탄약\n마지막 한 발", "color": "1f1c1c", "style": "bold", "scale": 0.84, "smooth": true },
+        { "box": [497, 35, 972, 80], "ccw": 0, "text": "마지막 한 발", "color": "e5e0db", "style": "serif", "flat": true, "stretch": 1.75, "plate": "443931" },
+        { "box": [669, 131, 883, 171], "ccw": 0, "text": "G2 리서치", "color": "c7ad82", "style": "heavy", "outline": "120e0d", "flat": true, "plate": "39312b" },
+        { "box": [552, 375, 907, 440], "ccw": 0, "text": "고관통 파쇄탄", "color": "e5e0db", "style": "serif", "flat": true, "plate": "302829" },
+        { "box": [720, 494, 890, 527], "ccw": 180, "text": "20발", "color": "aca69e", "style": "bold" },
+        { "box": [597, 686, 811, 721], "ccw": 180, "text": "G2 리서치", "color": "c7ad82", "style": "heavy", "outline": "120e0d", "flat": true, "plate": "39312b" },
+        { "box": [720, 776, 890, 809], "ccw": 180, "text": "20발", "color": "aca69e", "style": "bold" },
+        { "box": [597, 968, 811, 1003], "ccw": 180, "text": "G2 리서치", "color": "c7ad82", "style": "heavy", "outline": "120e0d", "flat": true, "plate": "39312b" },
+        { "box": [57, 798, 127, 815], "ccw": 180, "text": "G2 리서치", "color": "c8c6c0", "style": "bold" },
+        { "box": [23, 875, 294, 908], "ccw": 180, "text": "9MM 파라벨럼", "color": "8c8884", "style": "bold" },
+        { "box": [169, 921, 285, 953], "ccw": 180, "text": "미국산", "color": "99948c", "style": "bold" },
+        { "box": [43, 921, 99, 953], "ccw": 180, "text": "USA", "color": "99948c", "style": "bold" }
+      ],
+      "channels": {
+        "alpha": [
+          0,
+          1,
+          3,
+          4,
+          6,
+          9,
+          10,
+          11
+        ],
+        "spec": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          10,
+          11
+        ],
+        "normal": []
+      }
+    },
+    "Item_ammo_box_12_70_D": {
+      "protect": [
+        [124, 212, 208, 248],
+        [100, 252, 120, 296],
+        [246, 72, 284, 152],
+        [316, 216, 392, 248],
+        [96, 396, 140, 464]
+      ],
+      "zones": [
+        { "box": [17, 197, 38, 298], "ccw": -90, "text": "칼라시니코프 사", "color": "e4ddd5", "style": "bold", "flat": true },
+        { "box": [41, 181, 97, 299], "ccw": -90, "text": "품질 문의 · 타르코프 총포사\n228377 타르코프 푸시킨가 13/37\n69호  +7(486) 32-1998\nkalak12@m16.ru", "color": "b6aea7", "style": "bold", "flat": true },
+        { "box": [125, 252, 192, 297], "ccw": -90, "text": "종류\n번호\n중량\n화약\n와드\n로트\n제조일", "color": "b6aea7", "style": "bold", "flat": true },
+        { "box": [131, 199, 189, 208], "ccw": -180, "text": "러시아산", "color": "e4ddd5", "style": "bold", "flat": true },
+        { "box": [297, 78, 318, 153], "ccw": -90, "text": "25발", "color": "e4ddd5", "style": "bold", "flat": true },
+        { "box": [327, 36, 376, 154], "ccw": -90, "text": "민수용 산탄총 탄약\n스포츠 · 수렵용\n활강 장총 전용", "color": "e4ddd5", "style": "bold", "flat": true },
+        { "box": [378, 36, 414, 154], "ccw": -90, "text": "ГОСТ 50530 및 유럽 규격 준수\nТУ 7272-001-14365008-04", "color": "b6aea7", "style": "bold", "flat": true },
+        { "box": [421, 72, 440, 154], "ccw": -90, "text": "보관 기한 36개월", "color": "b6aea7", "style": "bold", "flat": true },
+        { "box": [249, 197, 320, 216], "ccw": 180, "text": "25발", "color": "e4ddd5", "style": "bold", "flat": true },
+        { "box": [156, 340, 176, 396], "ccw": -90, "text": "25발", "color": "e4ddd5", "style": "bold", "flat": true }
+      ],
+      "channels": {
+        "alpha": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "spec": "all",
+        "normal": []
+      }
+    },
+    "item_ammo_box_9x39bp_8_dif": {
+      "protect": [
+        [44, 24, 100, 212],
+        [195, 32, 312, 92],
+        [12, 224, 504, 508]
+      ],
+      "zones": [
+        { "box": [124, 76, 154, 174], "ccw": -90, "text": "특수탄", "color": "41372b", "style": "bold" },
+        { "box": [356, 34, 388, 213], "ccw": -90, "text": "특수탄", "color": "41372b", "style": "bold" },
+        { "box": [185, 118, 320, 172], "ccw": 0, "text": "BP 철갑탄", "color": "3d3024", "style": "heavy" },
+        { "box": [194, 181, 324, 211], "ccw": 0, "text": "8발 0,92kg", "color": "473b2e", "style": "bold" }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": [],
+        "normal": []
+      }
+    },
+    "item_ammo_box_9x39spp_8_dif": {
+      "protect": [
+        [44, 24, 100, 212],
+        [195, 32, 312, 92],
+        [12, 224, 504, 508]
+      ],
+      "zones": [
+        { "box": [124, 76, 154, 174], "ccw": -90, "text": "특수탄", "color": "41372b", "style": "bold" },
+        { "box": [356, 34, 388, 213], "ccw": -90, "text": "특수탄", "color": "41372b", "style": "bold" },
+        { "box": [185, 118, 320, 172], "ccw": 0, "text": "SPP 특수탄", "color": "3d3024", "style": "heavy" },
+        { "box": [194, 181, 324, 211], "ccw": 0, "text": "8발 0,92kg", "color": "473b2e", "style": "bold" }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": [],
+        "normal": []
+      }
+    },
+    "Item_ammo_box_12_7x55mm_D": {
+      "no_text": "Caliber stamp only, 12,7x55."
+    },
+    "Item_ammo_box_338_Lapua_Magnum_D": {
+      "protect": [
+        [164, 440, 208, 474],
+        [288, 380, 456, 480]
+      ],
+      "zones": [
+        { "box": [30, 439, 160, 470], "ccw": 180, "text": "워리어", "color": "171419", "style": "heavy" },
+        { "box": [46, 416, 173, 438], "ccw": 180, "text": ".338 라푸아 매그넘", "color": "202021", "style": "bold" },
+        { "box": [89, 380, 159, 407], "ccw": 180, "text": "20발", "color": "7e7a74", "style": "body", "faded": true }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": []
+      }
+    },
+    "Item_ammo_box_7_62x51mm_D": {
+      "protect": [
+        [84, 340, 184, 432],
+        [16, 432, 164, 480]
+      ],
+      "zones": [
+        { "box": [90, 311, 172, 335], "ccw": 0, "text": "20발", "color": "452e20", "style": "bold" }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": []
+      }
+    },
+    "Item_ammo_box_9x39mm_D": {
+      "protect": [
+        [192, 204, 244, 232],
+        [220, 144, 265, 168],
+        [60, 404, 119, 440]
+      ],
+      "zones": [
+        { "box": [244, 207, 326, 232], "ccw": 180, "text": "로트 번호", "color": "202021", "style": "bold" },
+        { "box": [189, 174, 326, 198], "ccw": 180, "text": "제조연도", "color": "202021", "style": "bold" },
+        { "box": [48, 366, 127, 392], "ccw": 180, "text": "20발", "color": "202021", "style": "bold" }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": []
+      }
+    },
+    "Item_ammo_box_300_Blackout_D": {
+      "protect": [
+        [72, 248, 128, 320],
+        [344, 256, 436, 276]
+      ],
+      "zones": [
+        { "box": [35, 67, 266, 144], "ccw": 0, "text": "경고  지정된 규격의 총기에서만 사용하십시오.\n사용 전 총열에 이물질이 없는지 확인하십시오.\n보안경을 착용하고 불발 시 총구를 안전한 곳으로 향하십시오.\n납 함유 · 취급 후 손을 씻으십시오.\n어린이의 손이 닿지 않는 곳에 보관하십시오.", "color": "e4ddd5", "style": "bold", "align": "left", "flat": true, "scale": 0.93 },
+        { "box": [130, 266, 278, 303], "ccw": 0, "text": "고급 센터파이어 탄약\n미국산", "color": "e4ddd5", "style": "bold", "flat": true },
+        { "box": [348, 234, 425, 255], "ccw": 180, "text": "50발", "color": "4b4745", "style": "bold" }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": []
+      }
+    },
+    "Item_ammo_box_5_7x28mm_D": {
+      "protect": [
+        [372, 268, 407, 404],
+        [60, 292, 200, 322]
+      ],
+      "zones": [
+        { "box": [335, 255, 370, 417], "ccw": -90, "text": "50발", "color": "202021", "style": "bold" },
+        { "box": [201, 293, 232, 320], "ccw": 180, "text": "로트", "color": "202021", "style": "bold" }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": [],
+        "normal": []
+      }
+    },
+    "Item_ammo_box_4_6x30mm_D": {
+      "protect": [
+        [108, 372, 235, 451],
+        [56, 464, 102, 492]
+      ],
+      "zones": [
+        { "box": [200, 471, 278, 490], "ccw": 180, "text": "40발", "color": "202021", "style": "bold" },
+        { "box": [266, 87, 473, 119], "ccw": 180, "text": "셀리에 & 벨로트 · 체코 블라심 리디츠카 778, 369 12\n전화 +531 428 502 222", "color": "202021", "style": "bold" }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": []
+      }
+    },
+    "Item_ammo_box_9x21mm_D": {
+      "protect": [
+        [68, 68, 164, 256]
+      ],
+      "zones": [
+        { "box": [14, 102, 60, 215], "ccw": 90, "text": "30발", "color": "393132", "style": "heavy" }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": []
+      }
+    },
+    "Item_ammo_box_45_ACP_D": {
+      "protect": [
+        [146, 244, 272, 316]
+      ],
+      "zones": [
+        { "box": [179, 198, 241, 231], "ccw": 0, "text": "50발", "color": "202021", "style": "bold" },
+        { "box": [105, 422, 237, 447], "ccw": 0, "text": "재포장 탄약", "color": "202021", "style": "bold" },
+        { "box": [421, 226, 497, 504], "ccw": 90, "text": "경고  지정된 규격의 총기에서만 사용하십시오.\n사용 전 총열에 이물질이 없는지 확인하십시오.\n보안경을 착용하고 불발 시 총구를 안전한 곳으로 향하십시오.\n납 함유 · 취급 후 손을 씻으십시오.\n어린이의 손이 닿지 않는 곳에 보관하십시오.", "color": "302c29", "style": "bold", "align": "left" }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": []
+      }
+    },
+    "Item_ammo_box_9x19_M882_FMJ_D": {
+      "protect": [
+        [112, 60, 264, 152],
+        [56, 264, 78, 288],
+        [168, 280, 248, 296],
+        [164, 232, 212, 252],
+        [141, 252, 196, 276],
+        [368, 428, 420, 448],
+        [140, 252, 208, 276],
+        [368, 428, 432, 448]
+      ],
+      "zones": [
+        { "box": [154, 300, 252, 321], "ccw": 180, "text": "50발", "color": "202021", "style": "bold" },
+        { "box": [208, 255, 269, 276], "ccw": 180, "text": "FMJ 탄두", "color": "202021", "style": "bold", "scale": 0.78 },
+        { "box": [214, 232, 248, 252], "ccw": 180, "text": "로트", "color": "202021", "style": "bold" },
+        { "box": [432, 428, 492, 449], "ccw": 180, "text": "FMJ 탄두", "color": "202021", "style": "bold", "scale": 0.78 },
+        { "box": [11, 211, 56, 343], "ccw": 90, "text": "경고  납 노출 위험\n생식 건강에 해로울 수 있습니다.\n취급 후 손을 씻으십시오.", "color": "342e2d", "style": "bold" }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": [],
+        "normal": []
+      }
+    },
+    "Item_ammo_box_762x39_FMJ_D": {
+      "protect": [
+        [236, 308, 299, 404],
+        [432, 74, 452, 224],
+        [400, 268, 416, 485],
+        [108, 300, 156, 420],
+        [24, 22, 33, 92],
+        [194, 182, 204, 264],
+        [136, 20, 148, 96],
+        [192, 188, 204, 264]
+      ],
+      "zones": [
+        { "box": [459, 89, 500, 233], "ccw": 90, "text": "소총탄", "color": "e7e2dc", "style": "heavy" },
+        { "box": [347, 5, 430, 89], "ccw": 90, "text": "20발", "color": "dcc182", "style": "heavy", "scale": 0.78 },
+        { "box": [347, 95, 430, 235], "ccw": 90, "text": "탄두 중량 8.0g\n전피갑탄\n비부식성 뇌관\n래커 코팅 강철 탄피", "color": "dcc182", "style": "bold", "align": "left", "scale": 0.83, "pad": 5 },
+        { "box": [350, 254, 398, 405], "ccw": -90, "text": "소총탄", "color": "e7e2dc", "style": "heavy" },
+        { "box": [421, 404, 498, 495], "ccw": -90, "text": "20발", "color": "dcc182", "style": "heavy", "scale": 0.78 },
+        { "box": [421, 262, 498, 398], "ccw": -90, "text": "탄두 중량 8.0g\n전피갑탄\n비부식성 뇌관\n래커 코팅 강철 탄피", "color": "dcc182", "style": "bold", "align": "left", "scale": 0.83, "pad": 5 },
+        { "box": [27, 17, 136, 254], "ccw": -90, "text": "경고  지정된 규격의 총기에서만 사용하십시오.\n보안경과 귀마개를 착용하십시오.  보관 기한 5년\n총열 내부에 이물질이 없는지 확인하십시오.\n불발 시 총구를 안전한 방향으로 유지하십시오.\n납 노출 위험이 있으므로 충분히 환기하십시오.\n취급 후 손을 깨끗이 씻으십시오.\n어린이의 손이 닿지 않는 곳에 보관하십시오.", "color": "e7e2dc", "style": "bold", "align": "left", "scale": 0.87, "pad": 5, "inset": [9, 0, 0, 0] },
+        { "box": [206, 25, 319, 265], "ccw": 90, "text": "경고  지정된 규격의 총기에서만 사용하십시오.\n보안경과 귀마개를 착용하십시오.  보관 기한 5년\n총열 내부에 이물질이 없는지 확인하십시오.\n불발 시 총구를 안전한 방향으로 유지하십시오.\n납 노출 위험이 있으므로 충분히 환기하십시오.\n취급 후 손을 깨끗이 씻으십시오.\n어린이의 손이 닿지 않는 곳에 보관하십시오.", "color": "e7e2dc", "style": "bold", "align": "left", "scale": 0.83, "pad": 5 },
+        { "box": [12, 324, 28, 415], "ccw": 90, "text": "러시아산", "color": "e7e2dc", "style": "bold" },
+        { "box": [299, 311, 314, 391], "ccw": -90, "text": "러시아산", "color": "e7e2dc", "style": "bold" }
+      ],
+      "channels": {
+        "alpha": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "spec": [],
+        "normal": []
+      },
+      "wear": 0.09
+    },
+    "Item_ammo_box_762x39_PP_D": {
+      "protect": [
+        [256, 212, 420, 300]
+      ],
+      "zones": [
+        { "box": [248, 34, 432, 136], "ccw": 0, "text": "PP 철갑탄", "color": "172866", "style": "pen", "blue": true }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": [],
+        "normal": []
+      }
+    },
+    "Item_ammo_box_762x39_SP_D": {
+      "protect": [
+        [236, 308, 299, 404],
+        [432, 74, 452, 224],
+        [400, 268, 416, 485],
+        [108, 300, 156, 420],
+        [24, 22, 33, 92],
+        [194, 182, 204, 264],
+        [136, 20, 148, 96],
+        [192, 188, 204, 264]
+      ],
+      "zones": [
+        { "box": [459, 89, 500, 233], "ccw": 90, "text": "소총탄", "color": "e7e2dc", "style": "heavy" },
+        { "box": [347, 5, 430, 89], "ccw": 90, "text": "20발", "color": "dcc182", "style": "heavy", "scale": 0.78 },
+        { "box": [347, 95, 430, 235], "ccw": 90, "text": "탄두 중량 8.1g\n팽창형 반피갑탄\n비부식성 뇌관\n래커 코팅 강철 탄피", "color": "dcc182", "style": "bold", "align": "left", "scale": 0.83, "pad": 5 },
+        { "box": [350, 254, 398, 405], "ccw": -90, "text": "소총탄", "color": "e7e2dc", "style": "heavy" },
+        { "box": [421, 404, 498, 495], "ccw": -90, "text": "20발", "color": "dcc182", "style": "heavy", "scale": 0.78 },
+        { "box": [421, 262, 498, 398], "ccw": -90, "text": "탄두 중량 8.1g\n팽창형 반피갑탄\n비부식성 뇌관\n래커 코팅 강철 탄피", "color": "dcc182", "style": "bold", "align": "left", "scale": 0.83, "pad": 5 },
+        { "box": [27, 17, 136, 254], "ccw": -90, "text": "경고  지정된 규격의 총기에서만 사용하십시오.\n보안경과 귀마개를 착용하십시오.  보관 기한 5년\n총열 내부에 이물질이 없는지 확인하십시오.\n불발 시 총구를 안전한 방향으로 유지하십시오.\n납 노출 위험이 있으므로 충분히 환기하십시오.\n취급 후 손을 깨끗이 씻으십시오.\n어린이의 손이 닿지 않는 곳에 보관하십시오.", "color": "e7e2dc", "style": "bold", "align": "left", "scale": 0.87, "pad": 5, "inset": [9, 0, 0, 0] },
+        { "box": [206, 25, 319, 265], "ccw": 90, "text": "경고  지정된 규격의 총기에서만 사용하십시오.\n보안경과 귀마개를 착용하십시오.  보관 기한 5년\n총열 내부에 이물질이 없는지 확인하십시오.\n불발 시 총구를 안전한 방향으로 유지하십시오.\n납 노출 위험이 있으므로 충분히 환기하십시오.\n취급 후 손을 깨끗이 씻으십시오.\n어린이의 손이 닿지 않는 곳에 보관하십시오.", "color": "e7e2dc", "style": "bold", "align": "left", "scale": 0.83, "pad": 5 },
+        { "box": [12, 324, 28, 415], "ccw": 90, "text": "러시아산", "color": "e7e2dc", "style": "bold" },
+        { "box": [299, 311, 314, 391], "ccw": -90, "text": "러시아산", "color": "e7e2dc", "style": "bold" }
+      ],
+      "channels": {
+        "alpha": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "spec": [],
+        "normal": []
+      },
+      "wear": 0.09
+    },
+    "Item_ammo_box_762x39_T_D": {
+      "no_text": "Green stripe and staples only."
+    },
+    "Item_ammo_box_762x39_US_D": {
+      "no_text": "Yellow and black stripes and staples only."
+    },
+    "Item_ammo_box_762x39_BP_D": {
+      "no_text": "Blue and black stripes and staples only."
+    },
+    "Item_ammo_box_762x54R_SP_BT_D": {
+      "protect": [
+        [404, 424, 484, 488],
+        [88, 16, 104, 268],
+        [20, 400, 220, 420],
+        [390, 368, 499, 391],
+        [298, 36, 305, 113],
+        [442, 60, 452, 112],
+        [288, 36, 304, 116],
+        [440, 32, 452, 116]
+      ],
+      "zones": [
+        { "box": [114, 93, 158, 269], "ccw": 90, "text": "소총탄", "color": "e7e2dc", "style": "heavy" },
+        { "box": [6, 7, 83, 102], "ccw": 90, "text": "20발", "color": "dcc182", "style": "heavy", "scale": 0.78 },
+        { "box": [6, 109, 83, 270], "ccw": 90, "text": "탄두 중량 13.2g\n원추형 팽창 반피갑탄\n비부식성 뇌관\n래커 코팅 강철 탄피", "color": "dcc182", "style": "bold", "align": "left", "scale": 0.83, "pad": 5 },
+        { "box": [85, 344, 233, 395], "ccw": 0, "text": "소총탄", "color": "e7e2dc", "style": "heavy" },
+        { "box": [8, 425, 89, 504], "ccw": 0, "text": "20발", "color": "dcc182", "style": "heavy", "scale": 0.78 },
+        { "box": [94, 425, 237, 504], "ccw": 0, "text": "탄두 중량 13.2g\n원추형 팽창 반피갑탄\n비부식성 뇌관\n래커 코팅 강철 탄피", "color": "dcc182", "style": "bold", "align": "left", "scale": 0.83, "pad": 5 },
+        { "box": [178, 20, 288, 300], "ccw": -90, "text": "경고  지정된 규격의 총기에서만 사용하십시오.\n보안경과 귀마개를 착용하십시오.  보관 기한 5년\n총열 내부에 이물질이 없는지 확인하십시오.\n불발 시 총구를 안전한 방향으로 유지하십시오.\n납 노출 위험이 있으므로 충분히 환기하십시오.\n취급 후 손을 깨끗이 씻으십시오.\n어린이의 손이 닿지 않는 곳에 보관하십시오.", "color": "e7e2dc", "style": "bold", "align": "left", "scale": 0.83, "pad": 5 },
+        { "box": [330, 19, 438, 299], "ccw": -90, "text": "경고  지정된 규격의 총기에서만 사용하십시오.\n보안경과 귀마개를 착용하십시오.  보관 기한 5년\n총열 내부에 이물질이 없는지 확인하십시오.\n불발 시 총구를 안전한 방향으로 유지하십시오.\n납 노출 위험이 있으므로 충분히 환기하십시오.\n취급 후 손을 깨끗이 씻으십시오.\n어린이의 손이 닿지 않는 곳에 보관하십시오.", "color": "e7e2dc", "style": "bold", "align": "left", "scale": 0.83, "pad": 5 },
+        { "box": [259, 348, 359, 363], "ccw": 180, "text": "러시아산", "color": "e7e2dc", "style": "bold" },
+        { "box": [403, 490, 486, 502], "ccw": 0, "text": "러시아산", "color": "e7e2dc", "style": "bold" }
+      ],
+      "channels": {
+        "alpha": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "spec": [],
+        "normal": []
+      },
+      "wear": 0.09
+    },
+    "Item_ammo_box_46x30_JSP_D": {
+      "protect": [
+        [121, 416, 186, 436],
+        [4, 440, 68, 455],
+        [321, 60, 448, 72],
+        [12, 172, 52, 224],
+        [260, 88, 304, 140]
+      ],
+      "zones": [
+        { "box": [55, 164, 301, 213], "ccw": 0, "text": "피보나치", "color": "e5dfcb", "style": "heavy", "outline": "10202c", "plate": "125852" },
+        { "box": [58, 210, 300, 229], "ccw": 0, "text": "탄약", "color": "e5dfcb", "style": "bold" },
+        { "box": [55, 242, 222, 267], "ccw": 0, "text": "이그잭타 매치 소총탄", "color": "e5dfcb", "style": "serif" },
+        { "box": [49, 271, 243, 300], "ccw": 0, "text": "센터파이어 소총탄 50발\n어린이의 손이 닿지 않는 곳에 보관하십시오.", "color": "e5dfcb", "style": "bold" },
+        { "box": [56, 334, 302, 383], "ccw": 0, "text": "피보나치", "color": "e5dfcb", "style": "heavy", "outline": "10202c", "plate": "125852" },
+        { "box": [51, 383, 300, 403], "ccw": 0, "text": "탄약", "color": "e5dfcb", "style": "bold" },
+        { "box": [8, 93, 259, 141], "ccw": 180, "text": "피보나치", "color": "e5dfcb", "style": "heavy", "outline": "10202c", "plate": "125852" },
+        { "box": [13, 72, 247, 94], "ccw": 180, "text": "탄약", "color": "e5dfcb", "style": "bold" },
+        { "box": [11, 16, 302, 64], "ccw": 180, "text": "경고  지정된 규격의 총기에서만 사용하십시오.\n납 노출 위험이 있습니다. 취급 후 손을 씻으십시오.\n어린이의 손이 닿지 않는 곳에 보관하십시오.", "color": "e5dfcb", "style": "bold" },
+        { "box": [321, 85, 430, 111], "ccw": 180, "text": "피보나치", "color": "e5dfcb", "style": "heavy" },
+        { "box": [321, 75, 428, 88], "ccw": 180, "text": "탄약", "color": "e5dfcb", "style": "bold" },
+        { "box": [320, 128, 456, 245], "ccw": 180, "text": "경고  이 제품에는 납이 포함되어 있습니다.\n환기가 잘되는 장소에서만 사용하십시오.\n취급 후에는 손을 깨끗이 씻으십시오.\n보안경과 귀마개를 착용하십시오.\n어린이의 손이 닿지 않는 곳에 보관하십시오.", "color": "e5dfcb", "style": "bold" },
+        { "box": [344, 253, 428, 506], "ccw": -90, "text": "경고  지정된 규격의 총기에서만 사용하십시오.\n사용 전 총열에 이물질이 없는지 확인하십시오.\n보안경을 착용하고 불발 시 총구를 안전한 곳으로 향하십시오.\n납 함유 · 취급 후 손을 씻으십시오.\n어린이의 손이 닿지 않는 곳에 보관하십시오.", "color": "e5dfcb", "style": "bold" },
+        { "box": [185, 437, 310, 456], "ccw": 0, "text": "40 Gr. 배리어 JSP", "color": "e5dfcb", "style": "bold" },
+        { "box": [332, 40, 433, 57], "ccw": 180, "text": "40 Gr. 배리어 JSP", "color": "e5dfcb", "style": "bold" }
+      ],
+      "channels": {
+        "alpha": [],
+        "spec": [],
+        "normal": []
+      }
+    },
+    "Item_ammo_box_762x54R_BTHP_D": {
+      "protect": [
+        [486, 16, 604, 188],
+        [486, 432, 604, 600],
+        [340, 340, 636, 408],
+        [340, 756, 636, 812],
+        [101, 872, 152, 901],
+        [168, 896, 268, 928],
+        [196, 156, 204, 180],
+        [204, 156, 320, 212]
+      ],
+      "zones": [
+        { "box": [7, 24, 173, 157], "ccw": 0, "text": "정확성\n위력\n신뢰성", "color": "1c1010", "style": "serif", "align": "left" },
+        { "box": [69, 179, 442, 295], "ccw": 0, "text": "호니", "color": "b62319", "style": "heavy", "portrait": "brand", "outline": "261914", "align": "left", "inset": [0, 24, 0, 0] },
+        { "box": [238, 278, 594, 336], "ccw": 0, "text": "탄약", "color": "171415", "style": "serif", "portrait": "caption", "align": "left" },
+        { "box": [26, 379, 209, 406], "ccw": 0, "text": "20발", "color": "efba9b", "style": "bold", "flat": true, "black": true, "smooth": true },
+        { "box": [7, 438, 173, 571], "ccw": 0, "text": "정확성\n위력\n신뢰성", "color": "1c1010", "style": "serif", "align": "left" },
+        { "box": [69, 593, 442, 709], "ccw": 0, "text": "호니", "color": "b62319", "style": "heavy", "portrait": "brand", "outline": "261914", "align": "left", "inset": [0, 24, 0, 0] },
+        { "box": [238, 692, 594, 750], "ccw": 0, "text": "탄약", "color": "171415", "style": "serif", "portrait": "caption", "align": "left" },
+        { "box": [26, 793, 209, 820], "ccw": 0, "text": "20발", "color": "efba9b", "style": "bold", "flat": true, "black": true, "smooth": true },
+        { "box": [676, 457, 742, 672], "ccw": -90, "text": "호니", "color": "b62319", "style": "heavy", "flat": true, "plate": "1c191a" },
+        { "box": [678, 109, 727, 445], "ccw": -90, "text": "탄약", "color": "efba9b", "style": "serif", "flat": true, "black": true, "smooth": true },
+        { "box": [732, 235, 771, 603], "ccw": -90, "text": "정확성 · 위력 · 신뢰성", "color": "efba9b", "style": "serif", "flat": true, "black": true, "smooth": true, "cut": [31, 0, 39, 43], "scale": 0.79 },
+        { "box": [768, 69, 795, 268], "ccw": -90, "text": "20발", "color": "efba9b", "style": "bold", "flat": true, "plate": "b62d23" },
+        { "box": [841, 417, 907, 632], "ccw": -90, "text": "호니", "color": "b62319", "style": "heavy", "flat": true, "plate": "1c191a" },
+        { "box": [843, 69, 892, 405], "ccw": -90, "text": "탄약", "color": "efba9b", "style": "serif", "flat": true, "black": true, "smooth": true },
+        { "box": [897, 195, 936, 563], "ccw": -90, "text": "정확성 · 위력 · 신뢰성", "color": "efba9b", "style": "serif", "flat": true, "black": true, "smooth": true, "cut": [31, 0, 39, 43], "scale": 0.79 },
+        { "box": [933, 29, 960, 228], "ccw": -90, "text": "20발", "color": "efba9b", "style": "bold", "flat": true, "plate": "b62d23" },
+        { "box": [563, 848, 770, 905], "ccw": 0, "text": "호니", "color": "b62319", "style": "heavy", "flat": true, "plate": "1c191a" },
+        { "box": [522, 905, 813, 945], "ccw": 0, "text": "탄약", "color": "efba9b", "style": "serif", "flat": true, "black": true, "smooth": true },
+        { "box": [665, 950, 862, 980], "ccw": 0, "text": "20발", "color": "efba9b", "style": "bold", "flat": true },
+        { "box": [116, 932, 276, 967], "ccw": 180, "text": "매치", "color": "c99b4c", "style": "bold", "flat": true, "plate": "211b15" },
+        { "box": [153, 871, 278, 893], "ccw": 180, "text": "빈티지 매치", "color": "202021", "style": "bold" },
+        { "box": [292, 898, 348, 966], "ccw": 180, "text": "호니", "color": "b62319", "style": "heavy", "flat": true, "plate": "886032" }
+      ],
+      "channels": {
+        "alpha": [],
+        "spec": [],
+        "normal": []
+      }
+    },
+    "Item_ammo_box_357_Magnum_D": {
+      "protect": [
+        [52, 44, 112, 113],
+        [284, 191, 309, 298]
+      ],
+      "zones": [
+        { "box": [115, 59, 276, 95], "ccw": 0, "text": "고급 센터파이어 탄약\n미국산", "color": "e7e2dc", "style": "bold", "flip": true },
+        { "box": [262, 207, 284, 279], "ccw": 90, "text": "25발", "color": "202021", "style": "bold" },
+        { "box": [388, 278, 481, 493], "ccw": 90, "text": "경고  지정된 규격의 총기에서만 사용하십시오.\n사용 전 총열에 이물질이 없는지 확인하십시오.\n보안경을 착용하고 불발 시 총구를 안전한 곳으로 향하십시오.\n납 함유 · 취급 후 손을 씻으십시오.\n어린이의 손이 닿지 않는 곳에 보관하십시오.", "color": "e7e2dc", "style": "bold", "align": "left" }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": []
+      }
+    },
+    "Item_ammo_box_366_TKM_D": {
+      "protect": [
+        [425, 348, 492, 408],
+        [48, 338, 104, 438],
+        [410, 172, 456, 248],
+        [408, 308, 482, 340]
+      ],
+      "zones": [
+        { "box": [473, 116, 489, 175], "ccw": -90, "text": "20발", "color": "e7e2dc", "style": "bold", "flat": true },
+        { "box": [11, 426, 30, 489], "ccw": 90, "text": "20발", "color": "e7e2dc", "style": "bold", "flat": true },
+        { "box": [202, 295, 325, 504], "ccw": -90, "text": ".366 TKM 민수용 전피갑탄\n보관 기한 5년 · 상대 습도 65%\n보관 온도 +5 ~ +40°C\n사용 온도 -30 ~ +50°C\n경고  3,000m 이내 위험\n열과 습기, 충격을 피하십시오.\n어린이의 손이 닿지 않는 곳에 보관하십시오.\nГОСТ 50530 및 유럽 규격 준수", "color": "e7e2dc", "style": "bold", "align": "left", "flat": true },
+        { "box": [354, 305, 387, 502], "ccw": -90, "text": "칼라시니코프 사", "color": "e7e2dc", "style": "bold", "flat": true },
+        { "box": [386, 341, 427, 500], "ccw": -90, "text": "품질 문의 · 타르코프 총포사\n228377 타르코프 푸시킨가 13/37\n+7(486) 32-1998 · kalak12@m16.ru", "color": "e7e2dc", "style": "bold", "flat": true, "inset": [0, 0, 3, 0] },
+        { "box": [433, 412, 485, 499], "ccw": -90, "text": "탄두 중량(g)\n초속(m/s)\n로트 번호\n보관 기한", "color": "e7e2dc", "style": "bold", "flat": true },
+        { "box": [492, 351, 501, 406], "ccw": -90, "text": "러시아산", "color": "e7e2dc", "style": "bold", "flat": true }
+      ],
+      "channels": {
+        "alpha": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "spec": "all",
+        "normal": []
+      }
+    },
+    "Item_ammo_box_20_70_D": {
+      "protect": [
+        [264, 84, 340, 120],
+        [168, 184, 216, 276],
+        [56, 368, 88, 432],
+        [100, 24, 156, 56]
+      ],
+      "zones": [
+        { "box": [431, 35, 452, 136], "ccw": 90, "text": "칼라시니코프 사", "color": "e4ddd5", "style": "bold", "flat": true },
+        { "box": [372, 34, 428, 152], "ccw": 90, "text": "품질 문의 · 타르코프 총포사\n228377 타르코프 푸시킨가 13/37\n69호  +7(486) 32-1998\nkalak12@m16.ru", "color": "b6aea7", "style": "bold", "flat": true },
+        { "box": [277, 36, 344, 81], "ccw": 90, "text": "종류\n번호\n중량\n화약\n와드\n로트\n제조일", "color": "b6aea7", "style": "bold", "flat": true },
+        { "box": [280, 125, 338, 134], "ccw": 0, "text": "러시아산", "color": "e4ddd5", "style": "bold", "flat": true },
+        { "box": [142, 189, 163, 264], "ccw": 90, "text": "25발", "color": "e4ddd5", "style": "bold", "flat": true },
+        { "box": [84, 188, 133, 306], "ccw": 90, "text": "민수용 산탄총 탄약\n스포츠 · 수렵용\n활강 장총 전용", "color": "e4ddd5", "style": "bold", "flat": true },
+        { "box": [46, 188, 82, 306], "ccw": 90, "text": "ГОСТ 50530 및 유럽 규격 준수\nТУ 7272-001-14365008-04", "color": "b6aea7", "style": "bold", "flat": true },
+        { "box": [20, 188, 39, 270], "ccw": 90, "text": "보관 기한 36개월", "color": "b6aea7", "style": "bold", "flat": true },
+        { "box": [18, 36, 90, 55], "ccw": 180, "text": "25발", "color": "e4ddd5", "style": "bold", "flat": true },
+        { "box": [16, 441, 34, 496], "ccw": 90, "text": "25발", "color": "e4ddd5", "style": "bold", "flat": true }
+      ],
+      "channels": {
+        "alpha": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "spec": "all",
+        "normal": []
+      }
+    },
+    "Item_ammo_box_23x75_D": {
+      "wear": 0.24,
+      "protect": [
+        [92, 98, 192, 116],
+        [100, 84, 164, 96],
+        [104, 72, 181, 84],
+        [72, 228, 334, 274]
+      ],
+      "zones": [
+        { "box": [193, 98, 314, 113], "ccw": 180, "text": "장약 중량", "color": "4f4745", "style": "bold", "soft": true },
+        { "box": [177, 85, 314, 99], "ccw": 180, "text": "점화 뇌관", "color": "504b48", "style": "bold", "soft": true },
+        { "box": [207, 51, 315, 86], "ccw": 180, "text": "로트 번호\n수량\n제조일", "color": "484341", "style": "bold", "align": "left", "soft": true },
+        { "box": [148, 37, 256, 52], "ccw": 180, "text": "러시아산", "color": "4c4948", "style": "bold", "soft": true }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": []
+      }
+    },
+    "Item_ammo_box_7_62x25mm_D": {
+      "protect": [
+        [64, 76, 92, 104],
+        [266, 328, 282, 420],
+        [420, 344, 452, 412],
+        [412, 304, 478, 328],
+        [8, 293, 195, 483]
+      ],
+      "zones": [
+        { "box": [23, 104, 48, 252], "ccw": -90, "text": "25발\n구경 7.62x25 Tokarev", "color": "202021", "style": "bold" },
+        { "box": [48, 75, 62, 282], "ccw": -90, "text": "민수용 강선 화기 탄약", "color": "202021", "style": "bold" },
+        { "box": [61, 108, 106, 259], "ccw": -90, "text": "7.62x25 Tokarev\n사용 온도 -20 ~ +40°C", "color": "202021", "style": "bold" },
+        { "box": [201, 302, 253, 505], "ccw": -90, "text": "민수용 강선 화기 탄약", "color": "202021", "style": "bold" },
+        { "box": [263, 422, 284, 483], "ccw": -90, "text": "구경", "color": "202021", "style": "bold" },
+        { "box": [298, 374, 323, 431], "ccw": -90, "text": "25발", "color": "202021", "style": "bold" },
+        { "box": [373, 329, 420, 499], "ccw": -90, "text": "러시아산 · 포르투나 사\n346830 타르코프 푸시킨가 16\n전화 (834) 228-32-21, 998-22-95", "color": "202021", "style": "bold", "scale": 0.82 },
+        { "box": [420, 412, 451, 488], "ccw": -90, "text": "유효 기한 3년\n제조일\n로트 번호", "color": "202021", "style": "bold" },
+        { "box": [420, 41, 476, 247], "ccw": -90, "text": "도탄 위험이 있는 돌이나 수면에 쏘지 마십시오.\n열과 습기, 충격을 피하십시오.\n어린이의 손이 닿지 않는 곳에 보관하십시오.", "color": "292526", "style": "bold", "flip": true }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": []
+      }
+    },
+    "Item_ammo_box_9x18mm_D": {
+      "protect": [
+        [4, 244, 80, 304],
+        [150, 68, 180, 240],
+        [8, 430, 308, 456],
+        [36, 160, 67, 206],
+        [348, 48, 376, 139],
+        [96, 225, 144, 282],
+        [324, 412, 337, 483],
+        [423, 404, 436, 484]
+      ],
+      "zones": [
+        { "box": [97, 21, 147, 215], "ccw": -90, "text": "권총탄", "color": "e7e2dc", "style": "heavy" },
+        { "box": [185, 221, 269, 325], "ccw": -90, "text": "50발", "color": "dcc182", "style": "heavy", "scale": 0.78 },
+        { "box": [184, 10, 271, 214], "ccw": -90, "text": "탄두 중량 6.1g\n전피갑탄\n비부식성 뇌관\n래커 코팅 강철 탄피", "color": "dcc182", "style": "bold", "align": "left", "scale": 0.83, "pad": 5 },
+        { "box": [29, 459, 217, 505], "ccw": 180, "text": "권총탄", "color": "e7e2dc", "style": "heavy", "faded": true },
+        { "box": [215, 348, 314, 425], "ccw": 180, "text": "50발", "color": "dcc182", "style": "heavy", "faded": true, "scale": 0.78 },
+        { "box": [4, 344, 206, 425], "ccw": 180, "text": "탄두 중량 6.1g\n전피갑탄\n비부식성 뇌관\n래커 코팅 강철 탄피", "color": "dcc182", "style": "bold", "align": "left", "faded": true, "scale": 0.83, "pad": 5 },
+        { "box": [327, 169, 410, 488], "ccw": 90, "text": "경고  지정된 규격의 총기에서만 사용하십시오.\n사용 전 총열에 이물질이 없는지 확인하십시오.\n보안경을 착용하고 불발 시 총구를 안전한 곳으로 향하십시오.\n납 함유 · 취급 후 손을 씻으십시오.\n어린이의 손이 닿지 않는 곳에 보관하십시오.", "color": "e7e2dc", "style": "bold", "align": "left", "scale": 0.83, "pad": 5, "inset": [10, 0, 0, 0] },
+        { "box": [422, 168, 499, 488], "ccw": 90, "text": "경고  지정된 규격의 총기에서만 사용하십시오.\n사용 전 총열에 이물질이 없는지 확인하십시오.\n보안경을 착용하고 불발 시 총구를 안전한 곳으로 향하십시오.\n납 함유 · 취급 후 손을 씻으십시오.\n어린이의 손이 닿지 않는 곳에 보관하십시오.", "color": "e7e2dc", "style": "bold", "align": "left", "scale": 0.83, "pad": 5, "inset": [12, 0, 0, 0] },
+        { "box": [8, 304, 80, 322], "ccw": 0, "text": "러시아산", "color": "e7e2dc", "style": "bold" },
+        { "box": [473, 52, 490, 141], "ccw": -90, "text": "러시아산", "color": "e7e2dc", "style": "bold" }
+      ],
+      "channels": {
+        "alpha": [],
+        "spec": [],
+        "normal": []
+      },
+      "wear": 0.09
+    },
+    "Item_ammo_box_5_56x45mm_100_CRTG_D": {
+      "protect": [
+        [79, 316, 186, 465]
+      ],
+      "zones": [
+        { "box": [84, 283, 177, 306], "ccw": 0, "text": "100발", "color": "422b1d", "style": "bold" }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": []
+      }
+    },
+    "Item_ammo_box_9x39_pso_D": {
+      "protect": [
+        [189, 192, 269, 218],
+        [188, 132, 248, 152],
+        [83, 364, 166, 392],
+        [268, 332, 286, 421],
+        [432, 324, 450, 416],
+        [20, 318, 48, 358],
+        [300, 100, 329, 126]
+      ],
+      "zones": [
+        { "box": [8, 108, 160, 276], "ccw": 180, "text": "경고  지정된 규격의 총기에서만\n사용하십시오. 보안경과 귀마개를\n착용하고 충분히 환기하십시오.\n취급 후 손을 씻으십시오.\n어린이의 손이 닿지 않는 곳에\n보관하십시오.", "color": "b89a35", "style": "bold", "align": "left", "scale": 0.84 },
+        { "box": [188, 260, 286, 277], "ccw": 180, "text": "수렵용 탄약", "color": "dbd7ce", "style": "bold", "scale": 0.7 },
+        { "box": [192, 219, 300, 274], "ccw": 180, "text": "타르아모", "color": "b73432", "style": "heavy", "red": true, "smooth": true, "plate": "252224", "scale": 0.61, "cut": [0, 40, 92, 55], "inset": [0, 0, 0, 14] },
+        { "box": [185, 154, 307, 192], "ccw": 180, "text": "16.2g FMJ 탄두\n바이메탈 피갑", "color": "dbd7ce", "style": "bold" },
+        { "box": [185, 109, 263, 132], "ccw": 180, "text": "20발", "color": "dbd7ce", "style": "bold" },
+        { "box": [72, 308, 163, 325], "ccw": 0, "text": "수렵용 탄약", "color": "dbd7ce", "style": "bold", "scale": 0.7 },
+        { "box": [49, 313, 163, 364], "ccw": 0, "text": "타르아모", "color": "b73432", "style": "heavy", "red": true, "smooth": true, "plate": "252224", "scale": 0.66, "cut": [23, 0, 114, 10], "inset": [0, 10, 0, 0] },
+        { "box": [45, 393, 167, 468], "ccw": 0, "text": "16.2g FMJ 탄두\n바이메탈 피갑\n강철 탄피 · 베르단 뇌관\n20발", "color": "dbd7ce", "style": "bold" },
+        { "box": [50, 476, 166, 498], "ccw": 0, "text": "러시아산", "color": "dbd7ce", "style": "bold" },
+        { "box": [314, 322, 330, 414], "ccw": 90, "text": "수렵용 탄약", "color": "dbd7ce", "style": "bold", "mirror": true, "scale": 0.7 },
+        { "box": [287, 324, 326, 446], "ccw": 90, "text": "타르아모", "color": "b73432", "style": "heavy", "mirror": true, "red": true, "smooth": true, "plate": "252224", "scale": 0.72, "cut": [27, 0, 39, 90], "inset": [0, 0, 10, 0] },
+        { "box": [194, 318, 268, 451], "ccw": 90, "text": "16.2g FMJ 탄두\n바이메탈 피갑\n강철 탄피 · 베르단 뇌관\n20발 · 러시아산", "color": "dbd7ce", "style": "bold", "mirror": true },
+        { "box": [479, 322, 495, 414], "ccw": 90, "text": "수렵용 탄약", "color": "dbd7ce", "style": "bold", "mirror": true, "scale": 0.7 },
+        { "box": [452, 324, 491, 446], "ccw": 90, "text": "타르아모", "color": "b73432", "style": "heavy", "mirror": true, "red": true, "smooth": true, "plate": "252224", "scale": 0.72, "cut": [27, 0, 39, 90], "inset": [0, 0, 10, 0] },
+        { "box": [359, 318, 433, 451], "ccw": 90, "text": "16.2g FMJ 탄두\n바이메탈 피갑\n강철 탄피 · 베르단 뇌관\n20발 · 러시아산", "color": "dbd7ce", "style": "bold", "mirror": true }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": []
+      }
+    },
+    "Item_ammo_box_127x33_D": {
+      "protect": [
+        [364, 28, 476, 156],
+        [259, 36, 324, 156],
+        [132, 92, 220, 116],
+        [54, 120, 76, 144],
+        [12, 68, 32, 120]
+      ],
+      "zones": [
+        { "box": [78, 117, 212, 146], "ccw": 180, "text": "암스트롱 USA", "color": "193460", "style": "serif" },
+        { "box": [51, 91, 129, 117], "ccw": 180, "text": "정밀탄", "color": "8e3731", "style": "serif" },
+        { "box": [50, 40, 153, 85], "ccw": 180, "text": "센터파이어\n20발", "color": "14264a", "style": "bold" }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": []
+      }
+    },
+    "Item_ammo_box_68x51_D": {
+      "protect": [
+        [21, 80, 188, 207],
+        [425, 80, 591, 205],
+        [35, 217, 59, 304],
+        [438, 209, 464, 300],
+        [940, 124, 960, 231],
+        [840, 287, 860, 382]
+      ],
+      "zones": [
+        { "box": [191, 78, 250, 291], "ccw": 90, "text": "빅 소시지 탄약", "color": "b4b0a8", "style": "heavy" },
+        { "box": [10, 216, 34, 375], "ccw": 90, "text": "센터파이어 소총탄 20발", "color": "b4b0a8", "style": "bold" },
+        { "box": [12, 422, 35, 495], "ccw": 90, "text": "미국산", "color": "b4b0a8", "style": "bold" },
+        { "box": [274, 316, 325, 493], "ccw": -90, "text": "빅 소시지 탄약", "color": "b4b0a8", "style": "heavy" },
+        { "box": [283, 76, 313, 272], "ccw": -90, "text": "센터파이어 소총탄 20발", "color": "b4b0a8", "style": "bold" },
+        { "box": [360, 68, 385, 153], "ccw": -90, "text": "미국산", "color": "b4b0a8", "style": "bold" },
+        { "box": [360, 292, 385, 496], "ccw": -90, "text": "경고  어린이의 손이 닿지 않는 곳에 보관하십시오.", "color": "b4b0a8", "style": "bold" },
+        { "box": [596, 71, 652, 284], "ccw": 90, "text": "빅 소시지 탄약", "color": "b4b0a8", "style": "heavy" },
+        { "box": [413, 212, 437, 370], "ccw": 90, "text": "센터파이어 소총탄 20발", "color": "b4b0a8", "style": "bold" },
+        { "box": [415, 425, 435, 499], "ccw": 90, "text": "미국산", "color": "b4b0a8", "style": "bold" },
+        { "box": [689, 316, 743, 493], "ccw": -90, "text": "빅 소시지 탄약", "color": "b4b0a8", "style": "heavy" },
+        { "box": [701, 78, 727, 276], "ccw": -90, "text": "센터파이어 소총탄 20발", "color": "b4b0a8", "style": "bold" },
+        { "box": [779, 62, 799, 144], "ccw": -90, "text": "미국산", "color": "b4b0a8", "style": "bold" },
+        { "box": [777, 290, 801, 496], "ccw": -90, "text": "경고  어린이의 손이 닿지 않는 곳에 보관하십시오.", "color": "b4b0a8", "style": "bold" },
+        { "box": [868, 22, 927, 230], "ccw": -90, "text": "빅 소시지 탄약", "color": "b4b0a8", "style": "heavy" },
+        { "box": [962, 12, 980, 82], "ccw": -90, "text": "미국산", "color": "b4b0a8", "style": "bold" },
+        { "box": [875, 288, 935, 499], "ccw": 90, "text": "빅 소시지 탄약", "color": "b4b0a8", "style": "heavy" },
+        { "box": [819, 422, 837, 501], "ccw": 90, "text": "미국산", "color": "b4b0a8", "style": "bold" }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": []
+      }
+    },
+    "Item_ammo_box_308_marlin_express_D": {
+      "protect": [
+        [52, 63, 112, 76],
+        [120, 44, 164, 60],
+        [21, 36, 130, 48],
+        [310, 10, 472, 23]
+      ],
+      "zones": [
+        { "box": [47, 149, 286, 181], "ccw": 0, "text": "LVR 어드밴스", "color": "f5ad2d", "style": "heavy", "plate": "211f21" },
+        { "box": [140, 195, 302, 216], "ccw": 0, "text": "팁세이프 기술", "color": "24171a", "style": "bold", "align": "right" },
+        { "box": [29, 201, 235, 263], "ccw": 0, "text": "호니", "color": "b22a20", "style": "heavy", "outline": "371b14", "brand": true, "red": true, "cut": [111, 0, 206, 15], "inset": [0, 10, 0, 4], "stretch": 1.5, "smooth": true, "foil": true },
+        { "box": [120, 258, 314, 288], "ccw": 0, "text": "탄약", "color": "221616", "style": "serif" },
+        { "box": [8, 300, 107, 315], "ccw": 0, "text": "20발", "color": "e9c0a0", "style": "bold" },
+        { "box": [47, 345, 286, 377], "ccw": 0, "text": "LVR 어드밴스", "color": "f5ad2d", "style": "heavy", "plate": "211f21" },
+        { "box": [140, 391, 302, 412], "ccw": 0, "text": "팁세이프 기술", "color": "24171a", "style": "bold", "align": "right" },
+        { "box": [29, 397, 235, 459], "ccw": 0, "text": "호니", "color": "b22a20", "style": "heavy", "outline": "371b14", "brand": true, "red": true, "cut": [111, 0, 206, 15], "inset": [0, 10, 0, 4], "stretch": 1.5, "smooth": true, "foil": true },
+        { "box": [120, 454, 314, 484], "ccw": 0, "text": "탄약", "color": "221616", "style": "serif" },
+        { "box": [8, 496, 107, 511], "ccw": 0, "text": "20발", "color": "e9c0a0", "style": "bold" },
+        { "box": [317, 30, 464, 55], "ccw": 0, "text": "LVR 어드밴스", "color": "f5ad2d", "style": "heavy", "plate": "222022" },
+        { "box": [334, 61, 453, 95], "ccw": 0, "text": "호니 탄약", "color": "b22a20", "style": "heavy", "plate": "211d1c" },
+        { "box": [375, 243, 414, 481], "ccw": 90, "text": "LVR 어드밴스", "color": "f5ad2d", "style": "heavy", "plate": "201e22" },
+        { "box": [368, 143, 422, 216], "ccw": 90, "text": "호니", "color": "b22a20", "style": "heavy", "plate": "211d1c" },
+        { "box": [351, 152, 369, 209], "ccw": 90, "text": "탄약", "color": "b22a20", "style": "bold", "plate": "211d1c" },
+        { "box": [350, 411, 366, 501], "ccw": 90, "text": "20발", "color": "eabc98", "style": "bold" },
+        { "box": [449, 140, 483, 379], "ccw": -90, "text": "LVR 어드밴스", "color": "f5ad2d", "style": "heavy", "plate": "211f22" },
+        { "box": [436, 403, 487, 474], "ccw": -90, "text": "호니", "color": "b22a20", "style": "heavy", "plate": "211d1c" },
+        { "box": [488, 409, 504, 468], "ccw": -90, "text": "탄약", "color": "b22a20", "style": "bold", "plate": "211d1c" },
+        { "box": [491, 109, 505, 205], "ccw": -90, "text": "20발", "color": "ebbb99", "style": "bold" },
+        { "box": [18, 77, 131, 98], "ccw": 180, "text": "LVR 어드밴스", "color": "f5ad2d", "style": "heavy", "plate": "211e22" },
+        { "box": [132, 62, 173, 105], "ccw": 180, "text": "호니", "color": "b22a20", "style": "heavy", "plate": "c8a868" },
+        { "box": [39, 48, 112, 63], "ccw": 180, "text": "160 그레인", "color": "281f19", "style": "bold", "inset": [0, 0, 0, 3] }
+      ],
+      "channels": {
+        "alpha": [
+          2,
+          7
+        ],
+        "spec": [
+          2,
+          7
+        ],
+        "normal": []
+      }
+    },
+    "Item_ammo_box_127x99_D": {
+      "protect": [
+        [348, 16, 400, 64],
+        [244, 228, 359, 256],
+        [412, 208, 440, 296],
+        [244, 362, 284, 454],
+        [320, 400, 342, 484],
+        [370, 360, 396, 472],
+        [340, 372, 344, 488],
+        [328, 388, 336, 485]
+      ],
+      "zones": [
+        { "box": [197, 152, 394, 187], "ccw": 180, "text": "맥택", "color": "c2bfb0", "style": "heavy", "crest": true, "stretch": 1.9 },
+        { "box": [224, 104, 371, 150], "ccw": 180, "text": "신속대응", "color": "c2bfb0", "style": "heavy", "crest": true, "stretch": 1.35 },
+        { "box": [240, 82, 361, 100], "ccw": 180, "text": "전술 소총탄", "color": "c2bfb0", "style": "bold" },
+        { "box": [207, 15, 248, 50], "ccw": 180, "text": "10발", "color": "c2bfb0", "style": "bold" },
+        { "box": [155, 28, 188, 219], "ccw": 90, "text": "맥택", "color": "c2bfb0", "style": "heavy", "stretch": 1.8 },
+        { "box": [140, 26, 158, 225], "ccw": 90, "text": "신속대응 전술 소총탄", "color": "c2bfb0", "style": "bold" },
+        { "box": [139, 229, 176, 286], "ccw": 90, "text": "10발", "color": "c2bfb0", "style": "bold" },
+        { "box": [407, 9, 491, 206], "ccw": 90, "text": "경고  지정된 규격의 총기에서만 사용하십시오.\n사용 전 총열에 이물질이 없는지 확인하십시오.\n보안경을 착용하고 불발 시 총구를 안전한 곳으로 향하십시오.\n납 함유 · 취급 후 손을 씻으십시오.\n어린이의 손이 닿지 않는 곳에 보관하십시오.", "color": "dbd7ce", "style": "bold", "scale": 0.86 },
+        { "box": [444, 207, 493, 301], "ccw": 90, "text": "경고\n화기 주의\n습기 주의", "color": "c2bfb0", "style": "bold" },
+        { "box": [4, 309, 241, 507], "ccw": 90, "text": "경고  지정된 규격의 총기에서만 사용하십시오.\n보안경과 귀마개를 착용하십시오.\n총열 내부에 이물질이 없는지 확인하십시오.\n불발 시 총구를 안전한 방향으로 유지하십시오.\n납 노출 위험이 있으므로 충분히 환기하십시오.\n취급 후 손을 깨끗이 씻으십시오. 보관 기한 5년\n어린이의 손이 닿지 않는 곳에 보관하십시오.\n화기와 열원을 피해 건조한 곳에 보관하십시오.\n사용 전 탄약과 총기의 규격을 확인하십시오.", "color": "b6b196", "style": "body", "align": "left", "scale": 0.81 },
+        { "box": [346, 330, 365, 490], "ccw": 90, "text": "맥택 제조", "color": "211e21", "style": "bold", "smooth": true },
+        { "box": [338, 349, 346, 370], "ccw": 90, "text": "로트", "color": "373435", "style": "bold" },
+        { "box": [329, 351, 338, 388], "ccw": 90, "text": "화약", "color": "373435", "style": "bold" }
+      ],
+      "channels": {
+        "alpha": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "spec": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "normal": []
+      }
+    },
+    "Item_ammo_box_93x64_brenneke_D": {
+      "protect": [
+        [160, 4, 287, 96],
+        [232, 132, 277, 188],
+        [164, 440, 269, 496],
+        [307, 396, 408, 502],
+        [380, 160, 399, 191],
+        [318, 158, 376, 204],
+        [429, 158, 483, 200],
+        [421, 252, 448, 332],
+        [44, 48, 120, 78],
+        [45, 153, 122, 185],
+        [308, 224, 352, 248],
+        [300, 228, 312, 347],
+        [300, 228, 352, 248],
+        [308, 396, 412, 499]
+      ],
+      "zones": [
+        { "box": [30, 8, 154, 47], "ccw": 180, "text": "268 그레인\n래커 코팅 탄피 · 비부식성 베르단 뇌관", "color": "c2bfb0", "style": "bold" },
+        { "box": [29, 112, 152, 152], "ccw": 180, "text": "268 그레인\n래커 코팅 탄피 · 비부식성 베르단 뇌관", "color": "c2bfb0", "style": "bold" },
+        { "box": [155, 111, 231, 128], "ccw": 180, "text": "노르빈스크산", "color": "c2bfb0", "style": "bold" },
+        { "box": [161, 131, 232, 196], "ccw": 180, "text": "우르수스\n암스", "color": "c19b78", "style": "heavy", "brand": true, "outline": "30211b", "scale": 0.81 },
+        { "box": [314, 80, 378, 156], "ccw": -90, "text": "우르수스\n암스", "color": "c19b78", "style": "heavy", "brand": true, "outline": "30211b", "scale": 0.81 },
+        { "box": [421, 81, 482, 156], "ccw": -90, "text": "우르수스\n암스", "color": "c19b78", "style": "heavy", "brand": true, "outline": "30211b", "scale": 0.81 },
+        { "box": [341, 6, 360, 70], "ccw": -90, "text": "268 그레인", "color": "c2bfb0", "style": "bold" },
+        { "box": [461, 9, 482, 78], "ccw": -90, "text": "268 그레인", "color": "c2bfb0", "style": "bold" },
+        { "box": [309, 249, 425, 393], "ccw": -90, "text": "우르수스\n암스", "color": "c48b5e", "style": "heavy", "brand": true, "outline": "fff3d8", "scale": 0.82, "bear": true, "inset": [7, 0, 4, 0] },
+        { "box": [450, 230, 475, 339], "ccw": -90, "text": "268 그레인\n래커 코팅 탄피", "color": "eee7d2", "style": "bold", "plate": "248871", "scale": 0.8 },
+        { "box": [474, 230, 501, 381], "ccw": -90, "text": "10발", "color": "f5d35f", "style": "heavy", "outline": "251a0c", "plate": "1e876d", "scale": 0.86 },
+        { "box": [479, 390, 499, 493], "ccw": -90, "text": "노르빈스크산", "color": "dbd7ce", "style": "bold", "flat": true },
+        { "box": [4, 291, 279, 387], "ccw": 0, "text": "경고  지정된 규격의 총기에서만 사용하십시오.\n총열에 이물질이 없는지 확인하십시오.\n불발 시 총구를 안전한 방향으로 유지하십시오.\n보안경과 귀마개를 착용하십시오.", "color": "c2bfb0", "style": "bold", "align": "left", "scale": 0.82 },
+        { "box": [3, 387, 276, 438], "ccw": 0, "text": "납 노출 주의  환기가 잘되는 곳에서 사용하십시오.\n납은 태아와 생식 건강에 해로울 수 있습니다.\n취급 후 손을 깨끗이 씻으십시오.", "color": "c2bfb0", "style": "bold", "align": "left", "scale": 0.82 },
+        { "box": [4, 438, 158, 493], "ccw": 0, "text": "어린이의 손이 닿지 않는 곳에\n보관하십시오.", "color": "d1a644", "style": "bold", "scale": 0.82 }
+      ],
+      "channels": {
+        "alpha": [3, 4, 5, 8],
+        "spec": [3, 4, 5, 8],
+        "normal": [3, 4, 5, 8]
+      },
+      "alphaGuide": true
+    },
+    "Item_ammo_box_58x42_dbp_191_D": {
+      "protect": [
+        [232, 296, 264, 328],
+        [100, 79, 320, 168]
+      ],
+      "zones": [
+        { "box": [54, 212, 343, 249], "ccw": 0, "text": "DBP191형 5.8mm 보통탄", "color": "251b17", "style": "bold" },
+        { "box": [166, 293, 230, 328], "ccw": 0, "text": "30발", "color": "221814", "style": "bold" }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": []
+      }
+    }
+  }
+}

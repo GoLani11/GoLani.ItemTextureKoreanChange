@@ -23,7 +23,7 @@ def comparisons(rows, name, views, scale, before, after, diff):
         rows.append((f"{name}    /    {i:02}", *pair))
 
 
-def inspect(folder, entries, *, illustrated=False):
+def inspect(folder, entries, *, illustrated=False, sheets=True):
     batch = build_food_b if illustrated else build_food_a
     tag = "food_b" if illustrated else "food_a"
     require(read(folder / f"{tag}_audit.json") == batch.audit(folder), "Food audit drift")
@@ -80,9 +80,12 @@ def inspect(folder, entries, *, illustrated=False):
                              protected_differences=0)
     if illustrated:
         require(index == 16 and len(results) == 28, "Incomplete illustrated replay")
-        sheet(folder / "qa_obdolbos_compare.png", "OBDOLBOS    /    MARKER + PEN", pages.pop())
+        if sheets:
+            sheet(folder / "qa_obdolbos_compare.png", "OBDOLBOS    /    MARKER + PEN", pages.pop())
     else:
         require(index == 26 and len(results) == 40, "Incomplete food replay")
+    if not sheets:
+        return results
     for number, rows in enumerate(pages, 1):
         sheet(folder / f"qa_{tag}_compare_{number}.png", f"FOOD + DRINK    /    {number:02}", rows)
     sheet(folder / f"qa_{tag}_pbr_compare.png", "FOOD + DRINK    /    SPECULAR + TANGENT NORMAL", secondary)

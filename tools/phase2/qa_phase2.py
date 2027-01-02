@@ -148,13 +148,13 @@ def focused(folder, *, sheets=True):
     return results
 
 
-def check(folder):
+def check(folder, *, sheets=True):
     phase1 = folder.parent / "phase1"
     inventory = read(folder / "tier1_inventory.json")
     for t in inventory["textures"].values():
         if t["name"] in MAPS.values():
             payload(folder / "originals" / (t["name"]+".dds"), Layout.from_texture(t), t["sha256"])
-    result = qa_gate.check(phase1)
+    result = qa_gate.check(phase1, sheets=sheets)
     previous = read(phase1 / "manifest.localized.json")
     merged = read(folder / "manifest.localized.json")
     validate(merged, read(ROOT / "schemas/runtime.schema.json"))
@@ -184,7 +184,7 @@ def check(folder):
         info, pairs = inspect(folder, t, specs, audit, fonts)
         result["textures"][t["name"]] = info
         items.append((t["name"], pairs))
-        if t["name"] == "stimulator_trimadol_d":
+        if sheets and t["name"] == "stimulator_trimadol_d":
             before, after = pairs[0]
             zoom = Image.new("RGB", (before.width*6, before.height*12))
             for j, im in enumerate((before, after)):
@@ -192,9 +192,9 @@ def check(folder):
                            (0, j*zoom.height//2))
             zoom.save(folder / "qa_trimadol_fix.png")
     textures = result["textures"]
-    textures.update(qa_meds.inspect(folder, entries[36:67]))
-    textures.update(qa_food_a.inspect(folder, entries[67:107]))
-    textures.update(qa_food_a.inspect(folder, entries[107:135], illustrated=True))
+    textures.update(qa_meds.inspect(folder, entries[36:67], sheets=sheets))
+    textures.update(qa_food_a.inspect(folder, entries[67:107], sheets=sheets))
+    textures.update(qa_food_a.inspect(folder, entries[107:135], illustrated=True, sheets=sheets))
     textures.update(focused(folder, sheets=False))
     levels = [level for info in textures.values() for level in info["levels"]]
     require(len(textures) == len(entries) and len(levels) == sum(t["mipCount"] for t in entries),
@@ -206,7 +206,8 @@ def check(folder):
         totals[field] = sum(level[field] for level in levels)
     for field in ("protected_pixels", "protected_differences", "keep_regions", "payload_bytes"):
         totals[field] = sum(info.get(field, 0) for info in textures.values())
-    comparisons(folder, items)
+    if sheets:
+        comparisons(folder, items)
     return result
 
 

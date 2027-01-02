@@ -42,6 +42,31 @@ public class LocalizedTests
     }
 
     [Fact]
+    public void Tier2ResolvesTheMergedAmmoAndTier1Bindings()
+    {
+        var folder = Path.GetFullPath("../tier2", Root);
+        var manifest = ManifestLoader.Load(Path.Combine(folder, "manifest.localized.json"));
+        Assert.Equal(RuntimeManifest.Localized, manifest.Mode);
+        Assert.Equal(208, manifest.Textures.Length);
+        Assert.Equal(1414, manifest.Textures.Sum(t => t.Bindings.Length));
+        var first = ManifestLoader.Load(Path.GetFullPath("../phase2/manifest.localized.json", Root));
+        Assert.Equal(first.Textures.Select(t => t.PayloadSha256),
+            manifest.Textures.Take(140).Select(t => t.PayloadSha256));
+        var ammo = manifest.Textures.Skip(140).ToArray();
+        Assert.Equal(39, ammo.Count(t => t.Bindings[0].Property == "_MainTex"));
+        Assert.Equal(26, ammo.Count(t => t.Bindings[0].Property == "_SpecMap"));
+        Assert.Equal(3, ammo.Count(t => t.Bindings[0].Property == "_BumpMap"));
+        Assert.Equal(213, ammo.SelectMany(t => t.Bindings).Select(b => b.TemplateId).Distinct().Count());
+        var matcher = new BindingMatcher(manifest);
+        foreach (var entry in manifest.Textures)
+        {
+            DdsReader.Read(Path.Combine(folder, entry.File)).Validate(entry);
+            foreach (var binding in entry.Bindings)
+                Assert.Same(entry, matcher.Match(new(binding, entry.Name, entry.Width, entry.Height)));
+        }
+    }
+
+    [Fact]
     public void LiveCorrectionsResolveOnTheOriginalRendererSlots()
     {
         var folder = Path.GetFullPath("../phase2", Root);

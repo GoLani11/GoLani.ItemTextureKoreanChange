@@ -1,0 +1,176 @@
+"""Replay both tiers, verify every DDS mip, then commit the ammo work queue."""
+from collections import Counter
+from contextlib import closing
+from hashlib import sha256
+from pathlib import Path
+import sys
+
+if __package__ in (None, ""):
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+
+from jsonschema import validate
+import numpy as np
+
+from tools.compositing.crop_manager import ROOT
+from tools.output import output_dir, write_json
+from tools.phase1_build import verify
+from tools.phase2 import qa_phase2
+from tools.tier2 import ammo_sheets, build_ammo, state_db
+from tools.tier2.ammo_pbr import selection
+from tools.tier2.ammo_renderer import frozen
+from tools.verification.qa_gate import check_png, payload, read, require
+
+
+def inspect(folder, actual, row, rows, materials):
+    name = row.entry["name"]
+    prop = row.entry["bindings"][0]["property"]
+    expected = dict(row.entry, payloadSha256=sha256(row.data).hexdigest())
+    require(actual == expected, f"Binding or payload drift: {name}")
+    path = folder / actual["file"]
+    data = payload(path, row.layout, actual["payloadSha256"])
+    require(data == row.data and data != row.raw, f"Incorrect mip chain: {name}")
+    check_png(path.with_suffix(".mask.png"), row.mask)
+    check_png(path.with_suffix(".rgb.png"), build_ammo.preview(row.layout, data, prop))
+    if row.alpha is not None:
+        check_png(path.with_suffix(".alpha.mask.png"), row.alpha)
+    levels = verify(row.layout, row.raw, data, row.mask, normal=prop == "_BumpMap", alpha_mask=row.alpha)
+    images = [row.layout.preview(buf) for buf in (row.raw, data)]
+    diff = np.asarray(images[0]) != np.asarray(images[1])
+    spec = row.spec
+    allowed = np.zeros(diff.shape[:2], bool)
+    channel = build_ammo.PROPERTIES.get(prop, "alpha")
+    indices = selection(spec, channel)
+    if prop == "_MainTex":
+        if spec.get("hidden"):
+            require(np.array_equal(np.frombuffer(row.raw, "<u8")[1::2], np.frombuffer(data, "<u8")[1::2]),
+                    "RGB drift on alpha-only wrapper")
+        else:
+            for z in spec["zones"]:
+                x, y, r, b = z["box"]
+                require(diff[y:b, x:r, :3].any(), f"Missing text: {name} {z}")
+                allowed[y:b, x:r] = True
+    channel_area = np.zeros_like(allowed)
+    for i in indices:
+        x, y, r, b = spec["zones"][i]["box"]
+        channel_area[y:b, x:r] = True
+        plane = diff[y:b, x:r, 3] if channel == "alpha" else diff[y:b, x:r]
+        require(plane.any(), f"Missing {channel} change: {name} {i}")
+    if row.alpha is not None:
+        require(not np.asarray(row.alpha)[~channel_area].any(), f"Alpha outside labels: {name}")
+    allowed |= channel_area
+    mask = np.asarray(row.mask, bool)
+    require(not mask[~allowed].any(), f"Mask exceeds labels: {name}")
+    locked = ~mask.reshape(row.layout.height//4, 4, -1, 4).any((1, 3))
+    protected = locked.repeat(4, 0).repeat(4, 1) | frozen(row.mask.size, spec)
+    differences = int(diff[protected].any(axis=1).sum())
+    require(differences == 0, f"Protected pixel drift: {name}")
+    ammo_sheets.collect(rows, materials, actual, spec, images)
+    return dict(format=row.layout.format, levels=levels, payload_bytes=len(data),
+                keep_regions=len(spec["protect"]), protected_pixels=int(protected.sum()),
+                protected_differences=differences, syncAlpha=row.alpha is not None,
+                property=prop, measurements=row.metrics)
+
+
+def ammo(folder, entries):
+    audit, inv, specs = build_ammo.inputs(folder)
+    results, rows, materials = {}, [], []
+    states = {"texture": {}, "item": {}}
+    for key, a in audit["diffuse"].items():
+        tex = inv["textures"][key]
+        # Verify all original hashes, including the maps deliberately left out.
+        for k in [key, *tex["secondaryMaps"]]:
+            t = inv["textures"][k]
+            build_ammo.source(folder, t)
+            if set(t["sharedByTemplates"]) <= audit["templates"].keys():
+                states["texture"][k] = "no_text"
+        status = "no_text" if "no_text" in specs[a["name"]] else "qa_passed"
+        for item in a["templates"]:
+            states["item"][item] = status
+    for e, row in zip(entries, build_ammo.render(folder), strict=True):
+        results[e["name"]] = inspect(folder, e, row, rows, materials)
+        states["texture"][row.key] = "qa_passed"
+    counts = Counter(t["property"] for t in results.values())
+    ids = {b["templateId"] for t in entries for b in t["bindings"]}
+    require(ids == {k for k, v in states["item"].items() if v == "qa_passed"}, "Template coverage")
+    summary = dict(templates=len(states["item"]), localized_templates=len(ids),
+                   no_text_templates=len(states["item"])-len(ids), diffuse=counts["_MainTex"],
+                   no_text=45-counts["_MainTex"], alpha=sum(t["syncAlpha"] for t in results.values()),
+                   spec=counts["_SpecMap"], normal=counts["_BumpMap"], zones=len(rows),
+                   dds=len(entries), bindings=sum(len(t["bindings"]) for t in entries))
+    require(len(results) == len(entries) and len(materials) ==
+            summary["normal"]+summary["alpha"]+summary["spec"], "Incomplete material previews")
+    return summary, results, states, rows, materials
+
+
+def record(folder, states):
+    audit = read(folder / "ammo_boxes_audit.json")
+    inventory = read(folder / "tier2_inventory.json")
+    with closing(state_db.connect(folder / "tier2_state.sqlite")) as db, db:
+        for kind, updates in states.items():
+            table = state_db.TABLES[kind]
+            current = dict(db.execute(f"SELECT id,status FROM {table}"))
+            for key, target in updates.items():
+                status = current[key]
+                if status != target:
+                    if status == "discovered":
+                        state_db.transition(db, kind, key, "extracted")
+                        status = "extracted"
+                    if status == "extracted" and target == "qa_passed":
+                        state_db.transition(db, kind, key, "ready_track_b")
+                    state_db.transition(db, kind, key, target)
+                if kind == "item":
+                    audit["templates"][key]["status"] = target
+                inventory["templates" if kind == "item" else "textures"][key]["status"] = target
+    write_json(folder / "tier2_inventory.json", inventory)
+    write_json(folder / "ammo_boxes_audit.json", audit)
+
+
+def check(folder, *, sheets=True):
+    first = folder.parent / "phase2"
+    manifest = read(folder / "manifest.localized.json")
+    validate(manifest, read(ROOT / "schemas/runtime.schema.json"))
+    previous = read(first / "manifest.localized.json")
+    entries = manifest["textures"]
+    require(len(previous["textures"]) == 140 and dict(manifest, textures=entries[:140]) == previous,
+            "Tier 1 manifest drift")
+    files = {e["file"] for e in entries}
+    require(len(files) == len(entries) and files == {p.relative_to(folder).as_posix()
+            for p in (folder / "localized").rglob("*.dds")}, "Unexpected DDS set")
+    for e in entries[:140]:
+        require((first / e["file"]).read_bytes() == (folder / e["file"]).read_bytes(),
+                f"Tier 1 file drift: {e['name']}")
+    summary, added, states, rows, materials = ammo(folder, entries[140:])
+    print("Ammo", summary, flush=True)
+    report = qa_phase2.check(first, sheets=False)
+    textures = {**report["textures"], **added}
+    levels = [level for t in textures.values() for level in t["levels"]]
+    require(len(textures) == len(entries) and len(levels) == sum(t["mipCount"] for t in entries),
+            "Missing DDS or mip results")
+    totals = dict(textures=len(entries), mips=len(levels), bindings=sum(len(e["bindings"]) for e in entries),
+                  items=len({b["templateId"] for e in entries for b in e["bindings"]}),
+                  payload_bytes=sum((folder / e["file"]).stat().st_size-128 for e in entries))
+    for field in ("untouched_verified", "alpha_verified", "changed"):
+        totals[field] = sum(level[field] for level in levels)
+    for field in ("protected_pixels", "protected_differences", "keep_regions"):
+        totals[field] = sum(t.get(field, 0) for t in textures.values())
+    require(totals["protected_differences"] == 0, "Protected pixel differences")
+    if sheets:
+        ammo_sheets.save(folder, rows, materials)
+    return dict(status="pass", totals=totals, ammo=summary, textures=textures), states
+
+
+def gate(folder):
+    path = folder / "qa_report.json"
+    try:
+        report, states = check(folder)
+        record(folder, states)
+    except Exception as exc:
+        write_json(path, dict(status="fail", error=str(exc)))
+        raise
+    write_json(path, report)
+    print("PASS", report["totals"])
+    return report
+
+
+if __name__ == "__main__":
+    gate(output_dir("tier2"))

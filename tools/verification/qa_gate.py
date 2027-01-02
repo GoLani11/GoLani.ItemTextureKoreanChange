@@ -167,7 +167,7 @@ def inspect_secondary(folder, entry, regions):
             "measurements": measurements}, tangent(after) if normal else after.convert("RGB")
 
 
-def check(folder):
+def check(folder, *, sheets=True):
     specs = read_specs()
     entries = check_manifest(folder, specs)
     regions = specs["regions"]
@@ -195,7 +195,8 @@ def check(folder):
         totals[key] = sum(level[key] for level in levels)
     for key in ("keep_regions", "protected_pixels", "protected_differences"):
         totals[key] = sum(t.get(key, 0) for t in textures.values())
-    sheet.save(folder / "qa_contact_sheet.png")
+    if sheets:
+        sheet.save(folder / "qa_contact_sheet.png")
     return {"status": "pass", "totals": totals, "textures": textures,
             "anchor_ncc": {k: v["anchor_ncc"] for k, v in alignment.items()}}
 

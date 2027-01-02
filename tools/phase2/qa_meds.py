@@ -11,7 +11,7 @@ from tools.phase2.sheets import font
 from tools.verification.qa_gate import check_png, payload, read, require
 
 
-def inspect(folder, entries):
+def inspect(folder, entries, *, sheets=True):
     require(read(folder / "meds_audit.json") == build_meds.audit(folder), "Medical audit drift")
     results = {}
     diffuse, secondary = [], []
@@ -52,6 +52,8 @@ def inspect(folder, entries):
             target.append((f"{name}   /   {index:02}", left, right))
         results[name] = dict(format=layout.format, payload_bytes=len(data), levels=levels,
                              keep_regions=count, protected_pixels=int(protected.sum()), protected_differences=0)
+    if not sheets:
+        return results
     split = next(i for i, (tag, *_) in enumerate(diffuse) if tag.startswith("item_grizzly_"))
     for number, rows in enumerate((diffuse[:split], diffuse[split:]), 1):
         sheet(folder / f"qa_meds_compare_{number}.png", f"MEDICAL    /    {number:02}", rows)
