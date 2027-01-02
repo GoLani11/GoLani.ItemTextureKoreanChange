@@ -1,0 +1,856 @@
+{"track": "B", "textures": {
+    "scrap_d": {
+      "channels": {"alpha": [], "spec": [], "normal": []},
+      "protect": [[1454, 890, 1552, 946], [1748, 904, 1800, 949], [1484, 1944, 1536, 1998], [1596, 1944, 1648, 1998], [1748, 418, 1968, 552], [1552, 644, 1718, 860], [892, 1910, 1052, 2048], [24, 708, 98, 764], [384, 736, 448, 780], [1850, 1320, 1924, 1380], [588, 1198, 684, 1268], [202, 1736, 354, 1784]],
+      "zones": [
+        {"box": [1476, 2012, 1548, 2030], "text": "아폴로", "color": "132955", "ccw": 180, "style": "heavy"},
+        {"box": [1476, 2030, 1548, 2047], "text": "소유즈", "color": "b31722", "ccw": 180, "style": "bold"},
+        {"box": [1470, 1926, 1545, 1942], "text": "흡연은 건강에\n해롭습니다", "color": "201d20", "ccw": 180, "style": "bold"},
+        {"box": [1588, 2012, 1660, 2030], "text": "아폴로", "color": "132955", "ccw": 180, "style": "heavy"},
+        {"box": [1588, 2030, 1660, 2047], "text": "소유즈", "color": "b31722", "ccw": 180, "style": "bold"},
+        {"box": [1580, 1926, 1662, 1942], "text": "흡연은 건강에\n해롭습니다", "color": "201d20", "ccw": 180, "style": "bold"},
+        {"box": [1483, 1888, 1564, 1922], "text": "소유즈 아폴로\n담배", "color": "fff9ef", "ccw": 180, "style": "bold"},
+        {"box": [1850, 660, 1926, 700], "text": "말보루", "color": "201d20", "ccw": 0, "style": "serif", "plate": "d1c7bb"},
+        {"box": [1850, 603, 1924, 616], "text": "필터 담배", "color": "fff9ef", "ccw": 0, "style": "bold"},
+        {"box": [1966, 660, 2042, 700], "text": "말보루", "color": "201d20", "ccw": 0, "style": "serif", "plate": "dbd4cb"},
+        {"box": [1966, 603, 2040, 616], "text": "필터 담배", "color": "fff9ef", "ccw": 0, "style": "bold"},
+        {"box": [1818, 648, 1839, 695], "text": "말보루", "color": "201d20", "ccw": 270, "style": "serif"},
+        {"box": [1934, 648, 1955, 695], "text": "말보루", "color": "201d20", "ccw": 270, "style": "serif"},
+        {"box": [1980, 734, 2028, 750], "text": "말보루", "color": "201d20", "ccw": 0, "style": "bold"},
+        {"box": [1851, 724, 1927, 745], "text": "윌스턴", "color": "fff9ef", "ccw": 0, "style": "serif"},
+        {"box": [1851, 746, 1927, 758], "text": "라이트", "color": "132955", "ccw": 0, "style": "bold"},
+        {"box": [1851, 790, 1927, 811], "text": "윌스턴", "color": "fff9ef", "ccw": 0, "style": "serif"},
+        {"box": [1851, 812, 1927, 824], "text": "라이트", "color": "132955", "ccw": 0, "style": "bold"},
+        {"box": [1967, 790, 2043, 811], "text": "윌스턴", "color": "fff9ef", "ccw": 0, "style": "serif"},
+        {"box": [1967, 812, 2043, 824], "text": "라이트", "color": "132955", "ccw": 0, "style": "bold"},
+        {"box": [1851, 879, 1927, 900], "text": "윌스턴", "color": "fff9ef", "ccw": 0, "style": "serif"},
+        {"box": [1851, 901, 1927, 913], "text": "라이트", "color": "132955", "ccw": 0, "style": "bold"},
+        {"box": [1850, 776, 1926, 788], "text": "윌스턴 담배", "color": "132955", "ccw": 0, "style": "bold"},
+        {"box": [1968, 852, 2040, 876], "text": "흡연은 건강에\n해롭습니다", "color": "201d20", "ccw": 0, "style": "bold"},
+        {"box": [1977, 1074, 2044, 1088], "text": "킹 사이즈", "color": "201d20", "ccw": 0, "style": "heavy"},
+        {"box": [1986, 1108, 2031, 1137], "text": "스트라이크", "color": "fff2dd", "ccw": 0, "style": "bold", "plate": "a63232"},
+        {"box": [1974, 1162, 2044, 1182], "text": "스트라이크 담배", "color": "201d20", "ccw": 0, "style": "bold"},
+        {"box": [1977, 1234, 2044, 1248], "text": "킹 사이즈", "color": "201d20", "ccw": 0, "style": "heavy"},
+        {"box": [1986, 1268, 2031, 1297], "text": "스트라이크", "color": "fff2dd", "ccw": 0, "style": "bold", "plate": "a63232"},
+        {"box": [1974, 1322, 2044, 1342], "text": "스트라이크 담배", "color": "201d20", "ccw": 0, "style": "bold"},
+        {"box": [107, 247, 181, 268], "text": "잉켄", "color": "fff9ef", "ccw": 0, "style": "bold"},
+        {"box": [374, 265, 452, 287], "text": "케리스", "color": "e8d7ae", "ccw": 0, "style": "bold"},
+        {"box": [384, 288, 442, 322], "text": "클래식\n라거 맥주", "color": "e8d7ae", "ccw": 0, "style": "bold"},
+        {"box": [1783, 340, 1884, 401], "text": "핫로드", "color": "92191d", "ccw": 0, "style": "bold"},
+        {"box": [1800, 401, 1881, 415], "text": "에너지 드링크", "color": "201d20", "ccw": 0, "style": "bold"},
+        {"box": [1821, 323, 1972, 339], "text": "강렬한 에너지", "color": "b31722", "ccw": 0, "style": "bold"},
+        {"box": [1978, 326, 2042, 441], "text": "영양 정보\n열량   140\n나트륨\n탄수화물\n당류\n카페인\n단백질", "color": "fff9ef", "ccw": 0, "style": "bold"},
+        {"box": [25, 582, 96, 655], "text": "사과 주스\n과즙 100%\n개봉 후에는\n냉장 보관\n흔들어 드세요", "color": "201d20", "ccw": 0, "style": "bold"},
+        {"box": [378, 541, 450, 689], "text": "자몽 주스\n과즙 100%\n서늘한 곳에\n보관하세요\n개봉 후에는\n냉장 보관", "color": "fff9ef", "ccw": 0, "style": "bold"},
+        {"box": [733, 553, 804, 696], "text": "사과 주스\n과즙 100%\n잘 흔들어\n드세요\n개봉 후에는\n냉장 보관", "color": "e8d7ae", "ccw": 0, "style": "bold"},
+        {"box": [966, 574, 1036, 608], "text": "가든\n러시아산", "color": "5b521d", "ccw": 0, "style": "bold"},
+        {"box": [966, 662, 1036, 691], "text": "천연 과즙", "color": "5b521d", "ccw": 0, "style": "bold"},
+        {"box": [152, 576, 214, 834], "text": "비\n타", "color": "132955", "ccw": 0, "style": "bold"},
+        {"box": [514, 538, 552, 806], "text": "그\n랜\n드", "color": "e8d7ae", "ccw": 0, "style": "bold"},
+        {"box": [866, 583, 904, 784], "text": "사\n과", "color": "542e19", "ccw": 0, "style": "bold"},
+        {"box": [1450, 484, 1564, 522], "text": "마코미", "color": "fff9ef", "ccw": 0, "style": "bold"},
+        {"box": [1576, 502, 1728, 584], "text": "오트밀\n귀리 플레이크", "color": "89161c", "ccw": 0, "style": "bold"},
+        {"box": [1586, 585, 1721, 605], "text": "바로 먹는 간편식", "color": "201d20", "ccw": 0, "style": "bold"},
+        {"box": [1600, 890, 1728, 944], "text": "원재료명  귀리\n건조하고 서늘한 곳에\n보관하세요", "color": "fff9ef", "ccw": 0, "style": "bold"},
+        {"box": [1736, 570, 1810, 617], "text": "마코미", "color": "fff9ef", "ccw": 0, "style": "bold"},
+        {"box": [1736, 622, 1810, 904], "text": "귀리 가공품\n오트밀\n간편 조리용\n\n원재료명\n귀리 100%\n\n보관 방법\n직사광선을\n피해 주세요\n\n개봉 후에는\n밀봉 보관\n\n제품 문의\n고객상담실", "color": "fff9ef", "ccw": 0, "style": "bold"},
+        {"box": [1266, 889, 1322, 930], "text": "여름날", "color": "164126", "ccw": 0, "style": "bold"},
+        {"box": [1280, 943, 1344, 974], "text": "사워크림", "color": "fff9ef", "ccw": 0, "style": "bold"},
+        {"box": [122, 1092, 234, 1141], "text": "소고기\n통조림", "color": "201d20", "ccw": 0, "style": "bold"},
+        {"box": [1090, 1016, 1155, 1164], "text": "맥스 에너지", "color": "e8d7ae", "ccw": 270, "style": "bold"},
+        {"box": [1266, 1016, 1378, 1126], "text": "호밀빵 과자\n밀가루 · 호밀가루\n소금 · 식물성유지\n우유 함유\n개봉 후 밀봉 보관\n제조일 별도 표기", "color": "201d20", "ccw": 0, "style": "bold"},
+        {"box": [1390, 1032, 1496, 1082], "text": "호밀 러스크", "color": "5f2c0f", "ccw": 0, "style": "bold"},
+        {"box": [1674, 1154, 1788, 1194], "text": "우유", "color": "482910", "ccw": 0, "style": "bold"},
+        {"box": [1822, 1140, 1940, 1204], "text": "살균 우유\n유지방 2.5%", "color": "452d1e", "ccw": 0, "style": "bold"},
+        {"box": [1822, 1207, 1940, 1315], "text": "원유 100%\n냉장 보관\n개봉 후에는\n가급적 빨리\n드세요\n제조일 별도 표기", "color": "201d20", "ccw": 0, "style": "bold"},
+        {"box": [193, 1208, 308, 1252], "text": "토마토소스\n생선 통조림", "color": "fff9ef", "ccw": 0, "style": "bold"},
+        {"box": [1466, 1488, 1578, 1558], "text": "예멜랴", "color": "742121", "ccw": 0, "style": "bold"},
+        {"box": [1687, 1483, 1888, 1598], "text": "고추냉이 맛 빵 과자\n원재료명  호밀빵, 식용유, 소금\n밀 · 대두 함유\n개봉 후에는 밀봉 보관\n영양 정보", "color": "201d20", "ccw": 0, "style": "bold"},
+        {"box": [1504, 1656, 1630, 1678], "text": "고추냉이 맛", "color": "e8d7ae", "ccw": 0, "style": "bold"},
+        {"box": [495, 1465, 590, 1490], "text": "아이스 그린", "color": "e8d7ae", "ccw": 0, "style": "bold"},
+        {"box": [520, 1509, 562, 1538], "text": "녹차", "color": "e8d7ae", "ccw": 0, "style": "bold"},
+        {"box": [785, 1492, 864, 1544], "text": "에스프레소", "color": "fff9ef", "ccw": 0, "style": "bold"},
+        {"box": [1046, 1740, 1122, 1795], "text": "갓 내린\n원두커피", "color": "442615", "ccw": 0, "style": "bold"},
+        {"box": [134, 1842, 254, 1878], "text": "소고기 조림", "color": "e8d7ae", "ccw": 0, "style": "bold"},
+        {"box": [162, 1916, 321, 1967], "text": "청어", "color": "fff9ef", "ccw": 0, "style": "bold"},
+        {"box": [144, 1968, 337, 1986], "text": "소금에 절인 청어", "color": "fff9ef", "ccw": 0, "style": "bold"},
+        {"box": [508, 2008, 618, 2039], "text": "훈제 청어", "color": "e8d7ae", "ccw": 0, "style": "bold"},
+        {"box": [598, 1908, 777, 1963], "text": "슬리커스", "color": "132955", "ccw": 0, "style": "bold"},
+        {"box": [1710, 1874, 1864, 1930], "text": "미네린\n광천수", "color": "fff9ef", "ccw": 0, "style": "bold"},
+        {"box": [1887, 1874, 2039, 1930], "text": "미네린\n생수", "color": "fff9ef", "ccw": 0, "style": "bold"},
+        {"box": [692, 1230, 772, 1261], "text": "곱사연어", "color": "92201b", "ccw": 0, "style": "bold"},
+        {"box": [890, 1230, 970, 1261], "text": "곱사연어", "color": "92201b", "ccw": 0, "style": "bold"},
+        {"box": [46, 1308, 138, 1380], "text": "에코\n채소 퓌레", "color": "481427", "ccw": 0, "style": "bold"},
+        {"box": [234, 1308, 326, 1380], "text": "에코\n채소 퓌레", "color": "481427", "ccw": 0, "style": "bold"},
+        {"box": [98, 1681, 182, 1710], "text": "글로버스", "color": "fff9ef", "ccw": 0, "style": "bold"},
+        {"box": [93, 1713, 181, 1733], "text": "완두콩", "color": "132955", "ccw": 0, "style": "bold"},
+        {"box": [278, 1681, 362, 1710], "text": "글로버스", "color": "fff9ef", "ccw": 0, "style": "bold"},
+        {"box": [273, 1713, 361, 1733], "text": "완두콩", "color": "132955", "ccw": 0, "style": "bold"},
+        {"box": [432, 1696, 522, 1744], "text": "가당 연유", "color": "fff9ef", "ccw": 0, "style": "bold"},
+        {"box": [555, 1696, 645, 1744], "text": "가당 연유", "color": "fff9ef", "ccw": 0, "style": "bold"},
+        {"box": [796, 1298, 842, 1444], "text": "타르콜라", "color": "fff9ef", "ccw": 270, "style": "pen"},
+        {"box": [1450, 1298, 1496, 1444], "text": "타르콜라", "color": "fff9ef", "ccw": 270, "style": "pen"},
+        {"box": [1698, 144, 1746, 296], "text": "러시아", "color": "201d20", "ccw": 270, "style": "bold"},
+        {"box": [1760, 144, 1806, 296], "text": "육군", "color": "201d20", "ccw": 270, "style": "bold"},
+        {"box": [1001, 1261, 1332, 1460], "text": "커피   라떼   마키아토\n에스프레소   모카\n카페라떼   더블샷\n크림   아메리카노\n모카   원두커피\n에스프레소   라떼", "color": "b39671", "ccw": 0, "style": "serif", "plate": "201913"},
+        {"box": [1176, 614, 1274, 818], "text": "군용 건빵\n밀가루 과자", "color": "1f3611", "ccw": 0, "style": "bold", "angle": 45, "repeat": [[29, 16, 115, 52], [51, 70, 165, 107], [109, 127, 209, 165]], "plate": "ac9a6e"},
+        {"box": [1315, 614, 1413, 818], "text": "군용 건빵\n밀가루 과자", "color": "1f3611", "ccw": 0, "style": "bold", "angle": -45, "repeat": [[29, 16, 115, 52], [51, 70, 165, 107], [109, 127, 209, 165]], "plate": "ac9a6e", "mirror": true},
+        {"box": [1752, 310, 1851, 321], "text": "프리미엄 에너지 드링크", "color": "fff9ef", "ccw": 0, "style": "bold", "plate": "161619"},
+        {"box": [1915, 310, 2014, 321], "text": "프리미엄 에너지 드링크", "color": "fff9ef", "ccw": 0, "style": "bold", "plate": "161619"},
+        {"box": [9, 1017, 117, 1048], "text": "소고기 조림\n최상급", "color": "e8d7ae", "ccw": 0, "style": "bold", "plate": "411c1d"},
+        {"box": [251, 1017, 359, 1048], "text": "소고기 조림\n최상급", "color": "e8d7ae", "ccw": 0, "style": "bold", "plate": "411c1d"},
+        {"box": [23, 1682, 80, 1764], "text": "완두콩\n통조림\n소금 함유\n개봉 후\n냉장 보관", "color": "132955", "ccw": 0, "style": "bold", "plate": "c9d8df"},
+        {"box": [204, 1682, 261, 1736], "text": "완두콩/통조림/냉장 보관", "color": "132955", "ccw": 0, "style": "bold", "plate": "c9d8df"},
+        {"box": [139, 1201, 181, 1254], "text": "피시\n하우스", "color": "e8d7ae", "ccw": 0, "style": "bold", "plate": "242535"},
+        {"box": [315, 1201, 355, 1254], "text": "피시\n하우스", "color": "e8d7ae", "ccw": 0, "style": "bold", "plate": "242535"},
+        {"box": [1595, 1482, 1665, 1518], "text": "호밀빵\n과자", "color": "e8d7ae", "ccw": 0, "style": "bold", "plate": "2b3233"},
+        {"box": [1468, 1629, 1557, 1653], "text": "러시아식", "color": "4d1517", "ccw": 0, "style": "bold"},
+        {"box": [784, 1914, 839, 1962], "text": "견과류\n함유", "color": "e8d7ae", "ccw": 0, "style": "bold", "plate": "402114"},
+        {"box": [245, 490, 286, 509], "text": "유기농", "color": "a87612", "ccw": 0, "style": "bold", "plate": "eceae7"},
+        {"box": [1169, 885, 1223, 914], "text": "사워크림\n유제품", "color": "fff9ef", "ccw": 0, "style": "bold", "plate": "3e91b9"},
+        {"box": [1385, 884, 1436, 937], "text": "유제품\n원유 함유\n냉장 보관", "color": "fff9ef", "ccw": 0, "style": "bold", "plate": "3e91b9"},
+        {"box": [33, 1196, 126, 1264], "text": "생선 통조림\n토마토소스\n개봉 후에는\n냉장 보관", "color": "fff9ef", "ccw": 0, "style": "bold", "plate": "9e2417"},
+        {"box": [401, 1453, 443, 1546], "text": "녹차\n찻잎\n100%\n밀봉 보관", "color": "fff9ef", "ccw": 0, "style": "bold", "plate": "153c23"},
+        {"box": [638, 1453, 680, 1546], "text": "녹차\n찻잎\n100%\n밀봉 보관", "color": "fff9ef", "ccw": 0, "style": "bold", "plate": "153c23"}
+      ]
+    },
+    "toothpaste_d": {
+      "channels": {"alpha": [], "spec": [], "normal": []},
+      "protect": [[140, 156, 168, 236]],
+      "zones": [
+        {"box": [32, 110, 76, 240], "text": "시베리아 치약", "color": "fff9ef", "ccw": 270, "style": "bold", "plate": "1c5433"},
+        {"box": [76, 111, 87, 240], "text": "온 가족 구강 관리", "color": "fff9ef", "ccw": 270, "style": "bold"},
+        {"box": [106, 156, 137, 238], "text": "시베리아", "color": "fff9ef", "ccw": 270, "style": "bold"},
+        {"box": [34, 20, 80, 104], "text": "천연 성분 함유\n잇몸 건강과\n충치 예방\n상쾌한 향", "color": "164126", "ccw": 270, "style": "bold"},
+        {"box": [108, 18, 171, 148], "text": "시베리아 치약\n부드러운 세정\n사용 후 뚜껑을 닫아 주세요\n어린이 손이 닿지 않는 곳에 보관", "color": "f2f0ce", "ccw": 270, "style": "bold", "plate": "60793d"}
+      ]
+    },
+    "pachka_bumagi_d": {
+      "channels": {"alpha": [], "spec": [], "normal": []},
+      "protect": [[436, 16, 488, 52], [348, 20, 384, 56], [108, 56, 136, 76], [124, 204, 232, 300], [16, 284, 44, 324]],
+      "zones": [
+        {"box": [383, 90, 443, 390], "text": "스베토고피", "color": "fff9ef", "ccw": 270, "style": "heavy", "outline": "111916", "plate": "135947"},
+        {"box": [443, 149, 473, 363], "text": "A4 복사용지", "color": "fff9ef", "ccw": 270, "style": "bold", "outline": "152c22"},
+        {"box": [356, 125, 383, 180], "text": "신제품", "color": "fff9ef", "ccw": 270, "style": "bold"},
+        {"box": [65, 21, 158, 55], "text": "스베토고피\n복사용지", "color": "fff9ef", "ccw": 0, "style": "bold", "outline": "1e3a2a", "plate": "07523e"},
+        {"box": [10, 21, 42, 115], "text": "스베토고피", "color": "fff9ef", "ccw": 90, "style": "bold"},
+        {"box": [261, 57, 289, 143], "text": "스베토고피", "color": "fff9ef", "ccw": 90, "style": "bold"},
+        {"box": [311, 198, 343, 297], "text": "스베토고피", "color": "fff9ef", "ccw": 90, "style": "bold"},
+        {"box": [69, 79, 124, 320], "text": "고급 복사용지\nA4 규격\n백색 용지\n양면 인쇄용\n\n선명한 인쇄\n고른 표면\n\n복사기\n레이저 프린터\n잉크젯 겸용\n\n보관 방법\n습기를 피해\n평평한 곳에\n보관하세요", "color": "fff9ef", "ccw": 0, "style": "bold", "plate": "08513d"},
+        {"box": [124, 80, 164, 202], "text": "고급 용지\n복사기용\n백색\n양면 인쇄\n보관 시\n습기 주의", "color": "fff9ef", "ccw": 0, "style": "bold", "plate": "09533f"},
+        {"box": [149, 306, 234, 319], "text": "제지 공장", "color": "fff9ef", "ccw": 0, "style": "bold", "plate": "0f1a16"}
+      ]
+    },
+    "item_other_filter_d": {
+      "channels": {"alpha": [], "spec": [], "normal": []},
+      "protect": [[212, 68, 332, 92], [224, 120, 280, 156]],
+      "zones": [
+        {"box": [146, 32, 384, 66], "text": "방독면 정화통 EO-1-16-01", "color": "141609", "ccw": 0, "style": "heavy", "faded": true}
+      ]
+    },
+    "item_barter_household_bleach_D": {
+      "channels": {"alpha": [], "spec": [], "normal": []},
+      "protect": [[46, 196, 112, 294], [176, 380, 233, 408], [490, 440, 510, 484], [352, 392, 456, 432], [452, 490, 484, 510]],
+      "zones": [
+        {"box": [45, 114, 121, 137], "text": "강력 살균", "color": "ffffff", "ccw": 0, "style": "bold", "plate": "4590d1"},
+        {"box": [46, 137, 120, 175], "text": "옥스", "color": "fff9ef", "ccw": 0, "style": "bold", "outline": "1a2587", "plate": "3178c0"},
+        {"box": [51, 296, 160, 354], "text": "찌든 때 제거\n섬유 보호", "color": "b31722", "ccw": 0, "style": "bold", "plate": "d2d5de", "scale": 0.75},
+        {"box": [71, 354, 171, 416], "text": "표백제", "color": "122977", "ccw": 0, "style": "bold", "outline": "ecebf1", "plate": "328adc", "scale": 0.84},
+        {"box": [43, 429, 233, 458], "text": "강력 살균 표백", "color": "f5f4fe", "ccw": 0, "style": "bold", "plate": "428cc9", "outline": "182b81"},
+        {"box": [351, 240, 414, 272], "text": "옥스", "color": "134785", "ccw": 0, "style": "bold", "mirror": true},
+        {"box": [351, 273, 414, 347], "text": "표백제\n세탁용\n사용 전\n표시 사항을\n확인하세요", "color": "134785", "ccw": 0, "style": "bold", "mirror": true},
+        {"box": [351, 347, 429, 388], "text": "다른 세제와\n혼합하지 마세요\n어린이 손이 닿지 않게 보관", "color": "b31722", "ccw": 0, "style": "bold", "mirror": true},
+        {"box": [352, 436, 488, 488], "text": "섬유용 표백제\n세탁 전 옷의 취급 표시를 확인하세요\n서늘한 곳에 보관하세요", "color": "134785", "ccw": 0, "style": "bold", "mirror": true},
+        {"box": [78, 414, 156, 426], "text": "섬유용", "color": "fff9ef", "ccw": 0, "style": "bold", "plate": "b82132", "shear": -0.12}
+      ]
+    },
+    "item_barter_household_wiper_D": {
+      "channels": {"alpha": "all", "spec": [1, 3, 4, 5, 8], "normal": []},
+      "protect": [[112, 460, 162, 500], [12, 446, 104, 460], [196, 205, 226, 224], [174, 277, 196, 302]],
+      "zones": [
+        {"box": [168, 134, 302, 201], "text": "클린", "color": "d62414", "ccw": 180, "style": "heavy", "plate": "f3f3ef", "shear": -0.3, "scale": 0.77, "boundary": [[168, 154], [285, 119], [301, 133], [301, 188], [279, 203], [255, 203], [255, 192], [230, 202], [225, 192], [210, 197], [194, 207], [168, 207]]},
+        {"box": [178, 224, 286, 250], "text": "창문·거울 전용", "color": "fff9ef", "ccw": 180, "style": "bold", "plate": "118ec6", "shear": -0.34},
+        {"box": [155, 113, 271, 138], "text": "유리 세정제", "color": "17678b", "ccw": 180, "style": "bold", "shear": -0.35, "plate": "ecf5f7", "pad": 12, "scale": 0.68},
+        {"box": [6, 261, 92, 287], "text": "클린 유리 세정제\n사용 시 주의사항", "color": "132955", "ccw": 0, "style": "bold"},
+        {"box": [6, 288, 105, 312], "text": "용도에 맞게 사용하세요", "color": "134785", "ccw": 0, "style": "bold"},
+        {"box": [6, 346, 136, 442], "text": "창문 · 거울용\n분사 후 부드러운 천으로\n닦아 주세요\n\n사용 후에는 분사구를 잠그고\n직사광선을 피해 보관하세요", "color": "134785", "ccw": 0, "style": "bold"},
+        {"box": [234, 242, 273, 264], "text": "최고", "color": "fff9ef", "ccw": 180, "style": "bold", "plate": "228bc7", "shear": -0.29, "scale": 0.61},
+        {"box": [157, 110, 205, 127], "text": "레몬", "color": "435211", "ccw": 180, "style": "bold", "plate": "fbeb53", "shear": -0.34, "scale": 0.65},
+        {"box": [6, 312, 125, 346], "text": "눈에 들어가지 않게 주의\n어린이 손이 닿지 않게 보관", "color": "134785", "ccw": 0, "style": "bold"},
+        {"box": [272, 87, 321, 101], "text": "알코올", "color": "fff9ef", "ccw": 180, "style": "bold", "plate": "b52512", "shear": -0.3}
+      ]
+    },
+    "item_barter_household_antiinsect_D": {
+      "channels": {"alpha": [], "spec": [], "normal": []},
+      "protect": [[176, 272, 246, 300], [308, 464, 356, 484]],
+      "zones": [
+        {"box": [161, 165, 257, 244], "text": "페이드", "color": "fff118", "ccw": 0, "style": "heavy", "plate": "120e07", "scale": 0.85},
+        {"box": [151, 300, 269, 327], "text": "개미·바퀴벌레 살충제", "color": "fff9ef", "ccw": 0, "style": "bold", "plate": "c62023"},
+        {"box": [135, 345, 230, 392], "text": "빠른 살충 효과\n산뜻한 향", "color": "201d20", "ccw": 0, "style": "bold", "plate": "e2d5c7"},
+        {"box": [152, 406, 262, 429], "text": "야외용 · 상쾌한 향", "color": "fff9ef", "ccw": 0, "style": "bold"},
+        {"box": [128, 430, 200, 462], "text": "주성분 및 함량\n제품 표시 참조", "color": "fff9ef", "ccw": 0, "style": "bold"},
+        {"box": [203, 444, 288, 487], "text": "주의\n어린이 손이 닿지\n않는 곳에 보관", "color": "fff9ef", "ccw": 0, "style": "bold"},
+        {"box": [16, 148, 82, 176], "text": "사용 방법", "color": "201d20", "ccw": 0, "style": "bold", "plate": "f3d05c"},
+        {"box": [16, 176, 82, 296], "text": "살충제 전용\n실내 사용 후\n충분히 환기하세요\n\n음식물과 식기에는\n직접 분사하지 마세요\n\n사람과 동물에게\n분사하지 마세요", "color": "201d20", "ccw": 0, "style": "bold", "plate": "e4c3a9"},
+        {"box": [16, 296, 82, 326], "text": "사용 시 주의사항", "color": "201d20", "ccw": 0, "style": "bold", "plate": "edd372"},
+        {"box": [16, 326, 82, 462], "text": "화기 주의\n고온에 두지 마세요\n\n사용 후에는\n손을 씻으세요\n\n어린이 손이\n닿지 않는 곳에\n보관하세요\n\n용기 파손 주의", "color": "201d20", "ccw": 0, "style": "bold", "plate": "e7bda9"},
+        {"box": [295, 148, 396, 176], "text": "사용 방법", "color": "201d20", "ccw": 0, "style": "bold", "plate": "f3d05c"},
+        {"box": [295, 176, 396, 296], "text": "살충제 전용\n실내 사용 후\n충분히 환기하세요\n\n음식물과 식기에는\n직접 분사하지 마세요\n\n사람과 동물에게\n분사하지 마세요", "color": "201d20", "ccw": 0, "style": "bold", "plate": "e4c3a9"},
+        {"box": [295, 296, 396, 326], "text": "사용 시 주의사항", "color": "201d20", "ccw": 0, "style": "bold", "plate": "edd372"},
+        {"box": [295, 326, 396, 462], "text": "화기 주의\n고온에 두지 마세요\n\n사용 후에는\n손을 씻으세요\n\n어린이 손이\n닿지 않는 곳에\n보관하세요\n\n용기 파손 주의", "color": "201d20", "ccw": 0, "style": "bold", "plate": "e7bda9"},
+        {"box": [164, 130, 205, 146], "text": "존슨", "color": "201d20", "ccw": 0, "style": "bold", "plate": "f1e5db"},
+        {"box": [169, 146, 232, 153], "text": "가족을 위한 기업", "color": "fff9ef", "ccw": 0, "style": "bold"},
+        {"box": [17, 462, 82, 482], "text": "살충제 전용", "color": "201d20", "ccw": 0, "style": "bold", "plate": "e6bcaa"}
+      ]
+    },
+    "item_barter_household_soda_D": {
+      "channels": {"alpha": [], "spec": [], "normal": []},
+      "protect": [[112, 436, 160, 462], [412, 432, 482, 474], [268, 94, 288, 120]],
+      "zones": [
+        {"box": [42, 230, 154, 266], "text": "탄산수소나트륨", "color": "201d20", "ccw": 0, "style": "bold"},
+        {"box": [34, 277, 160, 375], "text": "식용 베이킹\n소다", "color": "211b25", "ccw": 0, "style": "heavy"},
+        {"box": [240, 230, 352, 266], "text": "탄산수소나트륨", "color": "201d20", "ccw": 0, "style": "bold"},
+        {"box": [232, 277, 358, 375], "text": "식용 베이킹\n소다", "color": "211b25", "ccw": 0, "style": "heavy"},
+        {"box": [406, 218, 479, 250], "text": "식용\n탄산수소나트륨", "color": "201d20", "ccw": 0, "style": "bold"},
+        {"box": [410, 265, 479, 431], "text": "베이킹 소다\n식품첨가물\n\n밀봉하여\n습기가 적은\n곳에 보관\n\n제조사\n바시키르\n소다 회사", "color": "201d20", "ccw": 0, "style": "bold"},
+        {"box": [62, 94, 177, 167], "text": "보관 방법\n습기를 피해 주세요\n제조일 별도 표시", "color": "201d20", "ccw": 90, "style": "bold"},
+        {"box": [187, 94, 266, 167], "text": "식용 베이킹 소다\n탄산수소나트륨\n러시아산", "color": "201d20", "ccw": 90, "style": "bold"}
+      ]
+    },
+    "item_barter_household_alkali_D": {
+      "channels": {"alpha": [], "spec": [0, 1, 2, 3], "normal": []},
+      "protect": [[48, 332, 144, 410], [368, 332, 460, 410]],
+      "zones": [
+        {"box": [45, 419, 127, 452], "text": "알칼리 세정제", "color": "51b3cd", "ccw": 180, "style": "bold", "plate": "212826"},
+        {"box": [45, 302, 146, 318], "text": "열교환기 세척액", "color": "58aacf", "ccw": 180, "style": "bold"},
+        {"box": [364, 419, 446, 452], "text": "알칼리 세정제", "color": "51b3cd", "ccw": 180, "style": "bold", "plate": "212826"},
+        {"box": [364, 302, 465, 318], "text": "열교환기 세척액", "color": "58aacf", "ccw": 180, "style": "bold"},
+        {"box": [226, 328, 289, 416], "text": "알칼리 세정제\n사용 전 주의사항\n표시된 용도로만\n사용하세요\n보호 장비 착용", "color": "201d20", "ccw": 180, "style": "bold"}
+      ]
+    },
+    "Coffee_opened_D": {
+      "channels": {"alpha": [10], "spec": [], "normal": []},
+      "protect": [[160, 72, 248, 160], [528, 72, 612, 160], [446, 568, 508, 626], [0, 56, 48, 88], [356, 56, 408, 88]],
+      "zones": [
+        {"box": [132, 169, 282, 260], "text": "네카페\n클래식", "color": "fff9ef", "ccw": 180, "style": "heavy", "plate": "341f1a"},
+        {"box": [150, 34, 260, 52], "text": "풍부한 향", "color": "e8d7ae", "ccw": 180, "style": "bold"},
+        {"box": [496, 169, 646, 260], "text": "네카페\n클래식", "color": "fff9ef", "ccw": 180, "style": "heavy", "plate": "341f1a"},
+        {"box": [514, 34, 624, 52], "text": "풍부한 향", "color": "e8d7ae", "ccw": 180, "style": "bold"},
+        {"box": [0, 94, 60, 222], "text": "커피 원두\n서늘한 곳에\n밀봉 보관\n제조일 별도 표기", "color": "fff9ef", "ccw": 180, "style": "bold"},
+        {"box": [352, 94, 412, 222], "text": "커피 원두\n서늘한 곳에\n밀봉 보관\n제조일 별도 표기", "color": "fff9ef", "ccw": 180, "style": "bold"},
+        {"box": [272, 450, 458, 490], "text": "마자이카 커피", "color": "132955", "ccw": 180, "style": "serif"},
+        {"box": [280, 410, 448, 450], "text": "프리미엄 원두", "color": "132955", "ccw": 180, "style": "bold"},
+        {"box": [290, 382, 438, 410], "text": "블루 마운틴", "color": "132955", "ccw": 180, "style": "bold"},
+        {"box": [300, 492, 430, 516], "text": "엄선한 원두", "color": "3b3635", "ccw": 180, "style": "bold"},
+        {"box": [72, 348, 172, 600], "text": "프리미엄 커피\n깊고 풍부한 향\n중배전 원두\n\n직사광선을 피해\n밀봉 보관하세요\n개봉 후에는\n빨리 드세요", "color": "fff9ef", "ccw": 180, "style": "bold"},
+        {"box": [290, 582, 442, 608], "text": "아라비카 100%", "color": "342f2c", "ccw": 180, "style": "serif", "arc": -19, "plate": "b8b3ac"},
+        {"box": [308, 538, 432, 562], "text": "커피 회사", "color": "342f2c", "ccw": 180, "style": "serif", "arc": -15, "plate": "afa89f"},
+        {"box": [287, 340, 440, 359], "text": "풍부하고 깊은 향", "color": "342f2c", "ccw": 180, "style": "serif", "arc": 21, "plate": "c0bcb7"}
+      ]
+    },
+    "item_barter_valuable_beardoil_D": {
+      "channels": {"alpha": [], "spec": [], "normal": []},
+      "protect": [[210, 319, 315, 426], [484, 276, 500, 460], [243, 308, 279, 322]],
+      "zones": [
+        {"box": [168, 283, 349, 309], "text": "데들리슬롭 매직 시럽", "color": "f3d796", "ccw": 0, "style": "serif", "arc": 33, "plate": "161b31", "stretch": 1.25, "scale": 0.78},
+        {"box": [207, 436, 317, 462], "text": "수염 오일", "color": "e8d7ae", "ccw": 0, "style": "serif"},
+        {"box": [3, 275, 41, 462], "text": "성분  호호바 오일 · 스위트 아몬드 오일\n살구씨 오일 · 아보카도 오일\n햄프씨드 오일 · 포도씨 오일", "color": "e8d7ae", "ccw": 90, "style": "bold"}
+      ]
+    },
+    "item_barter_other_tea_D": {
+      "channels": {"alpha": "all", "spec": "all", "normal": []},
+      "protect": [[140, 62, 240, 136], [332, 44, 482, 196], [368, 292, 442, 320]],
+      "zones": [
+        {"box": [111, 143, 272, 186], "text": "시그니처 블렌드\n잉글리시 티", "color": "fff9ef", "ccw": 0, "style": "serif"},
+        {"box": [319, 17, 497, 40], "text": "42 시그니처 블렌드", "color": "201d20", "ccw": 0, "style": "serif"},
+        {"box": [340, 200, 479, 218], "text": "잉글리시 티", "color": "201d20", "ccw": 0, "style": "serif"},
+        {"box": [354, 324, 460, 389], "text": "엄선한 홍차 잎을\n정성껏 블렌딩한\n영국식 홍차입니다\n깊고 부드러운 향", "color": "201d20", "ccw": 0, "style": "serif", "mirror": true},
+        {"box": [354, 414, 460, 458], "text": "원재료명  홍차\n서늘하고 건조한 곳에\n밀봉 보관하세요", "color": "201d20", "ccw": 0, "style": "bold", "mirror": true}
+      ]
+    },
+    "item_barter_other_paracord_D": {
+      "channels": {"alpha": "all", "spec": "all", "normal": "all"},
+      "protect": [[712, 52, 878, 88]],
+      "zones": [
+        {"box": [708, 37, 880, 50], "text": "파라코드", "color": "291c14", "ccw": 180, "style": "bold", "stretch": 1.9}
+      ]
+    },
+    "item_barter_household_soap_D": {"no_text": "Unprinted soap"},
+    "item_barter_household_toiletpaper_D": {"no_text": "Paper and roll"},
+    "item_barter_other_airfilter_D": {"no_text": "Housing, fasteners and ribs"},
+    "item_barter_other_waterfilter_D": {"no_text": "Unprinted cartridge"},
+    "item_barter_household_shampoo_D": {
+      "channels": {"alpha": [3], "spec": [0, 1, 2, 3, 4, 5, 7, 8], "normal": []},
+      "protect": [[112, 18, 208, 182], [444, 284, 612, 578], [442, 668, 612, 750], [214, 708, 288, 790], [366, 850, 402, 942], [416, 60, 456, 140]],
+      "zones": [
+        {"box": [226, 42, 260, 157], "text": "샤만 샴푸", "color": "132955", "ccw": 90, "style": "bold"},
+        {"box": [494, 66, 602, 132], "text": "두피 케어\n모발 보호\n사용 후 헹궈 주세요", "color": "164126", "ccw": 90, "style": "bold"},
+        {"box": [634, 66, 672, 134], "text": "샤만 샴푸", "color": "164126", "ccw": 90, "style": "bold"},
+        {"box": [62, 450, 264, 538], "text": "샴푸 사용법\n젖은 모발에\n골고루 바르고\n두피와 모발을\n마사지한 후\n헹궈 주세요", "color": "b1a496", "ccw": 270, "style": "bold", "materialLevels": {"alpha": [214, 0], "spec": [181, 0]}},
+        {"box": [635, 311, 711, 503], "text": "어린이용 샴푸\n눈에 들어가지 않도록 주의\n사용 후 깨끗이 헹궈 주세요", "color": "f2c19b", "ccw": 90, "style": "bold", "plate": "802107"},
+        {"box": [786, 502, 932, 558], "text": "엑스", "color": "f15846", "ccw": 180, "style": "bold"},
+        {"box": [798, 800, 884, 1002], "text": "샤워 젤\n상쾌한 향\n사용 후 깨끗이 헹궈 주세요", "color": "b44237", "ccw": 180, "style": "bold"},
+        {"box": [620, 658, 658, 760], "text": "헤어 케어", "color": "c46928", "ccw": 90, "style": "bold"},
+        {"box": [410, 853, 670, 952], "text": "모발 영양 샴푸\n손상 모발 집중 케어\n눈에 들어가지 않게 주의", "color": "3b3635", "ccw": 90, "style": "bold"},
+        {"box": [196, 870, 316, 938], "text": "비타 맨", "color": "fff9ef", "ccw": 180, "style": "bold"},
+        {"box": [204, 794, 302, 860], "text": "비듬 케어\n남성용 샴푸", "color": "fff9ef", "ccw": 180, "style": "bold"},
+        {"box": [210, 626, 300, 690], "text": "두피 보호\n상쾌한 향", "color": "fff9ef", "ccw": 180, "style": "bold"},
+        {"box": [42, 648, 130, 920], "text": "남성용 샴푸\n두피 청결\n산뜻한 사용감\n샴푸 후 충분히\n헹궈 주세요\n사용 시 주의\n어린이 손이\n닿지 않게 보관", "color": "b3c6d9", "ccw": 180, "style": "bold"}
+      ]
+    },
+    "item_barter_household_toothpaste2_D": {
+      "channels": {"alpha": [], "spec": [], "normal": []},
+      "protect": [[88, 920, 160, 974], [274, 840, 332, 896], [364, 346, 462, 420], [776, 934, 840, 992], [896, 104, 956, 160], [906, 220, 948, 256], [62, 610, 75, 674], [220, 744, 234, 807]],
+      "zones": [
+        {"box": [96, 582, 164, 920], "text": "오르토돈톡스 치약", "color": "003b78", "ccw": 90, "style": "heavy"},
+        {"box": [270, 502, 338, 840], "text": "오르토돈톡스", "color": "003b78", "ccw": 90, "style": "heavy"},
+        {"box": [76, 610, 96, 710], "text": "불소 함유 치약", "color": "201d20", "ccw": 90, "style": "bold"},
+        {"box": [236, 745, 258, 840], "text": "불소 함유 치약", "color": "201d20", "ccw": 90, "style": "bold"},
+        {"box": [58, 354, 364, 410], "text": "탈라컷 치약", "color": "b31722", "ccw": 0, "style": "heavy"},
+        {"box": [788, 732, 832, 932], "text": "탈라컷 치약", "color": "b31722", "ccw": 90, "style": "bold"},
+        {"box": [742, 538, 782, 744], "text": "구강 청결과 잇몸 건강\n개봉 후 밀봉 보관", "color": "3b3635", "ccw": 90, "style": "bold"},
+        {"box": [588, 526, 686, 760], "text": "리스터", "color": "80ac0b", "ccw": 90, "style": "bold"},
+        {"box": [408, 768, 506, 998], "text": "리스터", "color": "80ac0b", "ccw": 270, "style": "bold"},
+        {"box": [390, 520, 462, 746], "text": "충치 예방 · 치석 관리\n민감한 치아용 치약", "color": "fff9ef", "ccw": 270, "style": "bold"},
+        {"box": [642, 790, 700, 986], "text": "충치 예방 · 치석 관리\n민감한 치아용 치약", "color": "fff9ef", "ccw": 90, "style": "bold"},
+        {"box": [136, 192, 256, 238], "text": "3D 미백", "color": "fff9ef", "ccw": 0, "style": "bold"},
+        {"box": [780, 378, 900, 424], "text": "3D 미백", "color": "fff9ef", "ccw": 180, "style": "bold"},
+        {"box": [280, 154, 489, 270], "text": "민감한 치아용\n이중 미백 효과\n상쾌한 민트 향", "color": "fff9ef", "ccw": 0, "style": "bold", "plate": "302954"},
+        {"box": [558, 344, 770, 469], "text": "민감한 치아용\n이중 미백 효과\n상쾌한 민트 향", "color": "fff9ef", "ccw": 180, "style": "bold", "plate": "302954"},
+        {"box": [636, 62, 892, 130], "text": "제품 특징\n부드러운 세정으로 치아 표면의\n착색을 줄여 줍니다", "color": "3b3635", "ccw": 0, "style": "bold"},
+        {"box": [560, 220, 632, 284], "text": "30초\n빠른 효과", "color": "158ac2", "ccw": 0, "style": "bold", "plate": "faf9f8"},
+        {"box": [666, 218, 774, 282], "text": "12가지\n천연 성분", "color": "158ac2", "ccw": 0, "style": "bold", "plate": "faf9f8"},
+        {"box": [800, 220, 872, 284], "text": "12시간\n구강 보호", "color": "158ac2", "ccw": 0, "style": "bold", "plate": "faf9f8"},
+        {"box": [902, 256, 974, 286], "text": "스위스 품질", "color": "b31722", "ccw": 0, "style": "bold", "plate": "faf9f8"}
+      ]
+    },
+    "Item_barter_household_repellent_D": {
+      "channels": {"alpha": "all", "spec": "all", "normal": []},
+      "protect": [[176, 131, 234, 172], [321, 392, 359, 473], [224, 338, 272, 390], [70, 400, 269, 503], [312, 148, 406, 174], [52, 148, 76, 174]],
+      "zones": [
+        {"box": [136, 172, 275, 207], "text": "가든", "color": "091a0c", "ccw": 0, "style": "heavy", "plate": "538838"},
+        {"box": [164, 207, 245, 221], "text": "패밀리", "color": "201d20", "ccw": 0, "style": "bold", "plate": "f7d366"},
+        {"box": [143, 236, 270, 269], "text": "모기 기피 스프레이", "color": "201d20", "ccw": 0, "style": "bold"},
+        {"box": [150, 338, 219, 391], "text": "빠른 건조\n끈적임 없이\n산뜻하게", "color": "201d20", "ccw": 0, "style": "bold"},
+        {"box": [149, 287, 191, 315], "text": "알로에\n베라", "color": "e8d7ae", "ccw": 0, "style": "bold"},
+        {"box": [0, 176, 85, 270], "text": "모기 기피제\n사용 전 잘 흔들어 주세요\n얼굴에 직접 분사하지 마세요\n사용 후에는 깨끗이 씻어 주세요", "color": "201d20", "ccw": 0, "style": "bold"},
+        {"box": [0, 280, 85, 382], "text": "주의사항\n화기와 고온을 피해 주세요\n어린이 손이 닿지 않는 곳에\n보관하세요\n용기를 뚫거나 태우지 마세요", "color": "201d20", "ccw": 0, "style": "bold"},
+        {"box": [319, 176, 405, 270], "text": "모기 기피제\n사용 전 잘 흔들어 주세요\n얼굴에 직접 분사하지 마세요\n사용 후에는 깨끗이 씻어 주세요", "color": "201d20", "ccw": 0, "style": "bold"},
+        {"box": [319, 280, 405, 382], "text": "주의사항\n화기와 고온을 피해 주세요\n어린이 손이 닿지 않는 곳에\n보관하세요\n용기를 뚫거나 태우지 마세요", "color": "201d20", "ccw": 0, "style": "bold"},
+        {"box": [0, 134, 89, 148], "text": "가든 패밀리", "color": "201d20", "ccw": 0, "style": "bold"},
+        {"box": [325, 134, 404, 148], "text": "가든 패밀리", "color": "201d20", "ccw": 0, "style": "bold"}
+      ]
+    },
+    "item_barter_household_pipecleaner_D": {
+      "channels": {"alpha": [], "spec": [], "normal": []},
+      "protect": [[273, 288, 373, 395], [134, 387, 172, 410], [60, 390, 126, 412]],
+      "zones": [
+        {"box": [264, 210, 381, 263], "text": "스모키\n배수구 세정제", "color": "eee5d7", "ccw": 0, "style": "bold", "plate": "292628"},
+        {"box": [273, 266, 375, 282], "text": "막힌 배관 뚫기", "color": "fff9ef", "ccw": 0, "style": "bold"},
+        {"box": [281, 398, 371, 410], "text": "배수구 세척용", "color": "e8d7ae", "ccw": 0, "style": "bold"},
+        {"box": [56, 191, 176, 215], "text": "스모키 배수구 세정제", "color": "201d20", "ccw": 0, "style": "bold"},
+        {"box": [56, 215, 176, 382], "text": "제품 용도\n배수구와 배관의 오염 제거\n\n사용 시 주의사항\n보호 장갑을 착용하세요\n다른 세제와 섞지 마세요\n눈과 피부에 닿지 않게 하세요\n\n보관 방법\n어린이 손이 닿지 않는 곳에\n뚜껑을 닫아 보관하세요", "color": "201d20", "ccw": 0, "style": "bold", "plate": "c5c1b7"}
+      ]
+    },
+    "item_barter_household_chlorine_D": {
+      "channels": {"alpha": [], "spec": [], "normal": []},
+      "protect": [[8, 16, 90, 279]],
+      "zones": [
+        {"box": [143, 193, 369, 236], "text": "클로르카", "color": "b9bbaf", "ccw": 180, "style": "heavy"},
+        {"box": [140, 161, 373, 193], "text": "염소 소독제", "color": "121e2a", "ccw": 180, "style": "bold"},
+        {"box": [188, 135, 329, 161], "text": "살균 · 소독용\n다른 세제와 섞지 마세요", "color": "102434", "ccw": 180, "style": "bold"},
+        {"box": [233, 94, 368, 134], "text": "주의사항\n보호 장갑 착용\n어린이 손이 닿지 않게 보관", "color": "142539", "ccw": 180, "style": "bold"}
+      ]
+    },
+    "item_barter_other_cloth_cordura_D": {"no_text": "Cordura folds"},
+    "item_barter_other_cloth_fleece_D": {"no_text": "Fleece folds"},
+    "item_barter_other_cloth_ripstop_D": {"no_text": "Ripstop folds"},
+    "item_barter_other_cloth_aramid_D": {"no_text": "Aramid folds"},
+    "item_barter_other_lupo_D": {
+      "channels": {"alpha": "all", "spec": "all", "normal": [], "specAlpha": "all"},
+      "protect": [[576, 0, 838, 304], [756, 760, 984, 982]],
+      "zones": [
+        {"box": [904, 166, 954, 472], "text": "닥터 루포의", "color": "edeadf", "ccw": 270, "style": "heavy", "plate": "261d2e"},
+        {"box": [954, 264, 990, 472], "text": "커피 원두", "color": "fff9ef", "ccw": 270, "style": "bold", "plate": "261d2e"},
+        {"box": [878, 14, 998, 156], "text": "엄선한 원두\n수제 로스팅\n강배전", "color": "fff9ef", "ccw": 270, "style": "bold"}
+      ]
+    },
+    "item_barter_ratkiller_D": {
+      "channels": {"alpha": [], "spec": [], "normal": []},
+      "protect": [[44, 332, 211, 415], [267, 416, 443, 462], [396, 390, 443, 414]],
+      "zones": [
+        {"box": [80, 137, 159, 160], "text": "린드마크", "color": "fff9ef", "ccw": 0, "style": "bold", "plate": "a22721"},
+        {"box": [36, 184, 205, 280], "text": "쥐약", "color": "141314", "ccw": 0, "style": "heavy", "plate": "d6d6d4", "scale": 0.86},
+        {"box": [36, 281, 205, 327], "text": "설치류 구제제", "color": "aa2421", "ccw": 0, "style": "bold", "plate": "dfded9"},
+        {"box": [51, 424, 172, 451], "text": "특수 배합", "color": "201d20", "ccw": 0, "style": "bold"},
+        {"box": [273, 136, 439, 156], "text": "린드마크 쥐약", "color": "201d20", "ccw": 0, "style": "bold"},
+        {"box": [269, 156, 441, 386], "text": "설치류 구제용\n유효성분  브로마디올론 0.005%\n\n주의사항\n어린이와 반려동물이\n접근할 수 없도록 하세요\n음식물과 분리하여 보관하세요\n\n사람과 동물이 먹지 않도록\n각별히 주의하세요\n\n제품 문의\n제조사 고객지원실", "color": "201d20", "ccw": 0, "style": "bold", "plate": "dad9d6"},
+        {"box": [271, 392, 374, 411], "text": "린드마크", "color": "fff9ef", "ccw": 0, "style": "bold", "plate": "a73327"},
+        {"box": [49, 473, 191, 482], "text": "주성분  브로마디올론 0.005%", "color": "fff9ef", "ccw": 0, "style": "bold", "plate": "1a1919"}
+      ]
+    },
+    "item_barter_household_salt_D": {
+      "channels": {"alpha": [], "spec": [], "normal": []},
+      "protect": [[64, 430, 112, 472], [60, 214, 114, 268]],
+      "zones": [
+        {"box": [40, 280, 140, 299], "text": "요오드 첨가", "color": "b31722", "ccw": 0, "style": "bold", "plate": "ece3cb"},
+        {"box": [30, 317, 150, 348], "text": "정제 소금", "color": "fff9ef", "ccw": 0, "style": "heavy", "outline": "4a1812", "plate": "b52c19"},
+        {"box": [46, 348, 133, 390], "text": "특급", "color": "fff9ef", "ccw": 0, "style": "heavy", "plate": "b43120"},
+        {"box": [47, 407, 132, 423], "text": "요오드 정제 소금", "color": "b31722", "ccw": 0, "style": "bold", "plate": "ece3cb"},
+        {"box": [264, 210, 440, 262], "text": "피라미드 결정\n식용 천일염", "color": "132955", "ccw": 0, "style": "bold"},
+        {"box": [264, 270, 440, 378], "text": "원재료명  소금 · 요오드\n곱고 깨끗한 소금\n습기를 피해 밀봉 보관하세요\n맛있게 드세요", "color": "132955", "ccw": 0, "style": "bold"}
+      ]
+    },
+    "item_barter_other_grechka_D": {
+      "channels": {"alpha": [], "spec": "all", "normal": [3, 4]},
+      "protect": [[360, 356, 423, 390], [278, 376, 327, 405], [194, 297, 330, 365], [446, 330, 504, 396]],
+      "zones": [
+        {"box": [235, 170, 294, 194], "text": "크라스나", "color": "fff9ef", "ccw": 0, "style": "bold", "plate": "ba1c0d", "scale": 0.77},
+        {"box": [366, 165, 406, 180], "text": "크라스나", "color": "fff9ef", "ccw": 0, "style": "bold", "plate": "b7210d"},
+        {"box": [29, 115, 66, 130], "text": "크라스나", "color": "fff9ef", "ccw": 0, "style": "bold", "plate": "b7210d"},
+        {"box": [191, 230, 307, 277], "text": "메밀쌀\n특급", "color": "fff9ef", "ccw": 0, "style": "bold", "plate": "5c0e18"},
+        {"box": [350, 191, 430, 230], "text": "메밀쌀 특급", "color": "4d190c", "ccw": 0, "style": "bold"},
+        {"box": [344, 246, 426, 354], "text": "조리 안내\n이물질을 골라낸 후\n깨끗이 씻어 주세요\n쌀과 함께 밥을\n지어 드세요\n\n영양 정보", "color": "201d20", "ccw": 0, "style": "bold", "plate": "dfdcd2"},
+        {"box": [441, 117, 502, 248], "text": "메밀쌀\n영양 정보\n열량 140\n탄수화물\n단백질\n지방\n나트륨", "color": "201d20", "ccw": 0, "style": "bold", "plate": "dedcd2"},
+        {"box": [20, 141, 84, 369], "text": "엄선한 메밀쌀\n원재료명\n메밀 100%\n\n보관 방법\n서늘하고\n건조한 곳에\n보관하세요\n\n개봉 후에는\n밀봉 보관\n\n조리 방법\n쌀과 함께\n밥을 지어\n드세요", "color": "412b0f", "ccw": 0, "style": "bold"},
+        {"box": [96, 141, 177, 369], "text": "엄선한 메밀쌀\n원재료명\n메밀 100%\n\n보관 방법\n서늘하고\n건조한 곳에\n보관하세요\n\n개봉 후에는\n밀봉 보관\n\n조리 방법\n쌀과 함께\n밥을 지어\n드세요", "color": "412b0f", "ccw": 0, "style": "bold"},
+        {"box": [441, 255, 501, 328], "text": "조리 방법\n씻은 메밀을\n쌀에 섞어\n익혀 주세요", "color": "201d20", "ccw": 0, "style": "bold"},
+        {"box": [192, 279, 307, 290], "text": "엄선한 메밀쌀", "color": "201d20", "ccw": 0, "style": "bold"}
+      ]
+    },
+    "Item_barter_cucumbers_D": {"no_text": "Pickles and glass"},
+    "Item_barter_household_tree_life_extender_D": {
+      "channels": {"alpha": [], "spec": [], "normal": []},
+      "protect": [[97, 336, 170, 377], [256, 364, 324, 401], [344, 354, 370, 396], [307, 155, 345, 180]],
+      "zones": [
+        {"box": [118, 193, 179, 210], "text": "시시카", "color": "fff9ef", "ccw": 0, "style": "bold", "plate": "bb2315"},
+        {"box": [71, 239, 181, 269], "text": "침엽수 영양제", "color": "fff9ef", "ccw": 0, "style": "bold"},
+        {"box": [71, 269, 181, 292], "text": "전나무 · 소나무용", "color": "f3ce4f", "ccw": 0, "style": "bold"},
+        {"box": [77, 309, 174, 323], "text": "싱싱함을 더 오래", "color": "b31722", "ccw": 0, "style": "bold", "plate": "f1cc47"},
+        {"box": [66, 380, 182, 396], "text": "크리스마스트리 영양제", "color": "fff9ef", "ccw": 0, "style": "bold", "plate": "822b1c"},
+        {"box": [256, 168, 304, 190], "text": "시시카\n사용 방법", "color": "fff9ef", "ccw": 0, "style": "bold"},
+        {"box": [256, 200, 358, 273], "text": "침엽수용 영양제\n제품의 사용 방법을\n확인한 후 사용하세요\n어린이 손이 닿지\n않는 곳에 보관하세요", "color": "201d20", "ccw": 0, "style": "bold", "plate": "e8e3d9"},
+        {"box": [256, 295, 335, 361], "text": "주의사항\n식용으로 사용하지 마세요\n직사광선을 피해\n서늘한 곳에 보관하세요", "color": "201d20", "ccw": 0, "style": "bold"},
+        {"box": [292, 404, 361, 413], "text": "여는 곳", "color": "fff9ef", "ccw": 0, "style": "bold", "plate": "b2321c"},
+        {"box": [258, 153, 288, 162], "text": "시시카", "color": "fff9ef", "ccw": 0, "style": "bold", "plate": "b62b1c"}
+      ]
+    },
+    "Item_barter_other_waterfilter_pentaqua_D": {
+      "channels": {"alpha": [0, 1, 2, 3, 4, 5], "spec": [0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], "normal": []},
+      "protect": [[92, 860, 152, 932], [596, 688, 684, 908], [1888, 704, 2040, 876], [764, 84, 791, 107], [953, 207, 984, 232], [920, 84, 980, 102], [558, 30, 578, 48], [348, 74, 374, 100], [504, 84, 583, 92], [404, 96, 496, 117]],
+      "zones": [
+        {"box": [176, 860, 596, 940], "text": "에버클리어 정수 필터", "color": "21242a", "ccw": 0, "style": "heavy"},
+        {"box": [684, 696, 736, 948], "text": "에버클리어", "color": "21242a", "ccw": 90, "style": "bold"},
+        {"box": [760, 736, 816, 952], "text": "펜타아쿠아", "color": "21242a", "ccw": 90, "style": "bold"},
+        {"box": [340, 696, 592, 852], "text": "교체용 정수 필터\n깨끗하고 맑은 물을 위한\n고성능 여과 카트리지\n사용 전 설명서를 확인하세요", "color": "282831", "ccw": 90, "style": "bold"},
+        {"box": [88, 700, 212, 852], "text": "카트리지\nEV9612-22\n펜타아쿠아", "color": "29272b", "ccw": 90, "style": "bold"},
+        {"box": [8, 692, 76, 980], "text": "교체용 정수 필터", "color": "fff9ef", "ccw": 90, "style": "bold"},
+        {"box": [790, 205, 946, 236], "text": "펜타아쿠아", "color": "201d20", "ccw": 180, "style": "bold"},
+        {"box": [754, 165, 979, 196], "text": "에버클리어 정수 시스템", "color": "201d20", "ccw": 180, "style": "bold"},
+        {"box": [1212, 76, 1252, 236], "text": "전처리 필터", "color": "fff9ef", "ccw": 270, "style": "bold"},
+        {"box": [456, 30, 556, 48], "text": "펜타아쿠아", "color": "fff9ef", "ccw": 180, "style": "bold"},
+        {"box": [504, 96, 586, 119], "text": "사용 온도 범위\n사용 압력 범위", "color": "fff9ef", "ccw": 180, "style": "bold"},
+        {"box": [807, 125, 985, 161], "text": "교체용 정수 필터\n호환 모델을 확인하세요", "color": "201d20", "ccw": 180, "style": "bold"},
+        {"box": [759, 56, 984, 81], "text": "판매원  펜타아쿠아\n제품 문의는 고객지원실로 연락하세요", "color": "201d20", "ccw": 180, "style": "bold"},
+        {"box": [360, 31, 436, 47], "text": "에버클리어", "color": "fff9ef", "ccw": 180, "style": "bold"},
+        {"box": [395, 72, 488, 90], "text": "고급 정수 필터", "color": "fff9ef", "ccw": 180, "style": "bold"},
+        {"box": [504, 72, 564, 82], "text": "돌려서 분리", "color": "fff9ef", "ccw": 180, "style": "bold"}
+      ]
+    },
+    "lighters_d": {
+      "channels": {"alpha": "all", "spec": [], "normal": []},
+      "protect": [[142, 217, 228, 338], [304, 312, 413, 415]],
+      "zones": [
+        {"box": [252, 31, 358, 64], "text": "크리켓", "color": "ffe3ac", "ccw": 0, "style": "heavy"},
+        {"box": [190, 67, 286, 80], "text": "스웨덴제 라이터", "color": "ffd49e", "ccw": 0, "style": "bold"},
+        {"box": [252, 131, 358, 164], "text": "크리켓", "color": "ffe3ac", "ccw": 0, "style": "heavy"},
+        {"box": [190, 167, 286, 180], "text": "스웨덴제 라이터", "color": "ffd49e", "ccw": 0, "style": "bold"},
+        {"box": [405, 4, 432, 53], "text": "크리켓", "color": "aaa598", "ccw": 90, "style": "bold"},
+        {"box": [405, 81, 432, 130], "text": "크리켓", "color": "aaa598", "ccw": 90, "style": "bold"},
+        {"box": [297, 425, 379, 450], "text": "지보 라이터", "color": "554e40", "ccw": 0, "style": "bold"},
+        {"box": [14, 305, 70, 328], "text": "뷰츠", "color": "201d20", "ccw": 0, "style": "bold"}
+      ]
+    },
+    "matches_d": {
+      "channels": {"alpha": "all", "spec": [], "normal": []},
+      "protect": [[104, 41, 276, 272], [424, 24, 477, 211], [410, 222, 479, 267]],
+      "zones": [
+        {"box": [302, 17, 325, 276], "text": "타르코프 성냥", "color": "4a4036", "ccw": 270, "style": "serif"},
+        {"box": [342, 17, 361, 276], "text": "타르코프 성냥 공장", "color": "4b4136", "ccw": 270, "style": "bold"},
+        {"box": [364, 18, 417, 220], "text": "제조사  러시아 타르코프\n건조한 곳에 보관하세요\n어린이 손이 닿지 않게 보관", "color": "463c33", "ccw": 270, "style": "bold"},
+        {"box": [364, 222, 403, 275], "text": "제조사", "color": "201d20", "ccw": 270, "style": "bold"}
+      ]
+    },
+    "dry_fuel_DIF": {"no_text": "Unprinted tablets"},
+    "item_other_powder_d": {
+      "channels": {"alpha": [], "spec": [], "normal": []},
+      "protect": [[46, 128, 111, 188], [300, 363, 338, 387], [313, 156, 410, 192], [332, 228, 398, 244]],
+      "zones": [
+        {"box": [38, 80, 119, 101], "text": "무연 화약", "color": "d0c5ad", "ccw": 0, "style": "bold", "mirror": true},
+        {"box": [27, 101, 127, 125], "text": "수렵용", "color": "132955", "ccw": 0, "style": "bold", "mirror": true},
+        {"box": [27, 189, 132, 220], "text": "솔개", "color": "d4ceb9", "ccw": 0, "style": "heavy", "mirror": true},
+        {"box": [322, 58, 404, 84], "text": "무연 화약\n취급 주의", "color": "233a48", "ccw": 0, "style": "bold", "mirror": true},
+        {"box": [319, 85, 411, 152], "text": "화기 엄금\n직사광선과 습기를 피해\n서늘한 곳에 보관하세요\n어린이 접근 금지", "color": "201d20", "ccw": 0, "style": "bold", "plate": "bcb9b1", "mirror": true},
+        {"box": [320, 196, 410, 222], "text": "제조 번호 및\n제조일 별도 표기", "color": "132955", "ccw": 0, "style": "bold", "mirror": true}
+      ]
+    },
+    "wd40_DIF": {
+      "channels": {"alpha": [], "spec": [], "normal": []},
+      "protect": [[184, 98, 231, 164], [124, 120, 134, 152], [199, 15, 232, 80]],
+      "zones": [
+        {"box": [136, 100, 182, 167], "text": "방청 윤활제\n녹 방지\n습기 제거", "color": "fff9ef", "ccw": 90, "style": "bold"},
+        {"box": [130, 14, 191, 80], "text": "사용 시 주의사항\n화기 주의\n사용 후 환기\n고온을 피해 보관", "color": "132955", "ccw": 90, "style": "bold", "plate": "b3b0a8"}
+      ]
+    },
+    "Ballon_Gas_5_D": {
+      "channels": {"alpha": [0], "spec": [0], "normal": []},
+      "protect": [[129, 359, 182, 400], [433, 77, 466, 98]],
+      "zones": [
+        {"box": [332, 47, 371, 280], "text": "프로판", "color": "e3c0ae", "ccw": 90, "style": "heavy", "stretch": 1.94},
+        {"box": [407, 4, 492, 60], "text": "가연성 가스\n화기 엄금\n충격 주의\n고온을 피해 보관", "color": "54231c", "ccw": 90, "style": "bold", "plate": "80271c"},
+        {"box": [408, 60, 432, 94], "text": "주의", "color": "201d20", "ccw": 90, "style": "bold"}
+      ]
+    },
+    "item_quest_fuelconditioner_D": {
+      "channels": {"alpha": [0, 1, 2, 3, 4, 5, 6, 9, 10], "spec": [0, 1, 3, 4, 5, 6, 9, 10], "normal": []},
+      "protect": [[344, 160, 476, 250], [360, 260, 464, 318], [104, 263, 195, 290], [254, 288, 304, 316], [336, 36, 367, 78]],
+      "zones": [
+        {"box": [126, 34, 208, 74], "text": "클리노\n이온", "color": "b31722", "ccw": 0, "style": "bold", "outline": "fffafa", "plate": "d4d6d2"},
+        {"box": [95, 80, 232, 130], "text": "디젤 연료\n첨가제", "color": "fff9ef", "ccw": 0, "style": "heavy", "plate": "201f22"},
+        {"box": [119, 328, 206, 358], "text": "위험\n인화성 물질", "color": "fff9ef", "ccw": 0, "style": "bold", "plate": "8e8e15"},
+        {"box": [377, 34, 459, 74], "text": "클리노\n이온", "color": "b31722", "ccw": 0, "style": "bold", "outline": "fffafa", "plate": "d4d6d2"},
+        {"box": [346, 80, 483, 130], "text": "디젤 연료\n첨가제", "color": "fff9ef", "ccw": 0, "style": "heavy", "plate": "201f22"},
+        {"box": [370, 322, 457, 358], "text": "위험\n인화성 물질", "color": "fff9ef", "ccw": 0, "style": "bold", "plate": "8e8e15"},
+        {"box": [20, 170, 67, 281], "text": "클리노 이온", "color": "fff9ef", "ccw": 270, "style": "bold"},
+        {"box": [97, 146, 225, 257], "text": "디젤 연료 첨가제\n제품 표시 사항을 확인하세요\n화기와 고온에 주의하세요\n흡입 및 피부 접촉 주의\n어린이 손이 닿지 않게 보관", "color": "201d20", "ccw": 0, "style": "bold", "plate": "c9c9c1"},
+        {"box": [99, 295, 191, 326], "text": "주의사항\n용도 외 사용 금지", "color": "201d20", "ccw": 0, "style": "bold"},
+        {"box": [251, 85, 307, 274], "text": "디젤 연료 전용\n통풍이 잘되는 곳에 보관하세요\n화기 가까이에서 사용하지 마세요\n어린이 손이 닿지 않도록 주의하세요", "color": "201d20", "ccw": 90, "style": "bold"},
+        {"box": [336, 137, 488, 156], "text": "연료 계통 세정 · 결빙 방지", "color": "201d20", "ccw": 0, "style": "bold"}
+      ]
+    },
+    "item_barter_flammable_klean_D": {
+      "channels": {"alpha": [], "spec": [], "normal": []},
+      "protect": [[125, 458, 203, 470]],
+      "zones": [
+        {"box": [85, 171, 197, 234], "text": "전천후", "color": "fff9ef", "ccw": 0, "style": "bold", "shear": 0, "plate": "ab3524", "scale": 0.72, "boundary": [[85, 171], [196, 171], [85, 232]], "align": "left", "inset": [5, 1, 50, 34]},
+        {"box": [89, 212, 225, 250], "text": "#파이어클린", "color": "e1b5a3", "ccw": 0, "style": "bold", "outline": "70251b", "shear": -0.52, "plate": "291f25"},
+        {"box": [93, 266, 233, 358], "text": "총기\n윤활유", "color": "171515", "ccw": 0, "style": "bold", "outline": "fff1de", "shear": -0.52, "plate": "a53224"},
+        {"box": [86, 373, 241, 391], "text": "세정 · 윤활 · 방청", "color": "fff9ef", "ccw": 0, "style": "bold", "shear": -0.53, "plate": "271d21", "pad": 22, "stretch": 0.92},
+        {"box": [103, 406, 242, 455], "text": "마찰과 마모 감소\n세정 및 보호\n뛰어난 침투력", "color": "df533b", "ccw": 0, "style": "bold", "plate": "281d21", "inset": [43, 0, 0, 0], "boundary": [[144, 406], [241, 406], [241, 454], [103, 454], [103, 425]], "scale": 0.85},
+        {"box": [88, 473, 238, 488], "text": "무독성 · 비위험물", "color": "fff9ef", "ccw": 0, "style": "bold", "plate": "a43b2b"}
+      ]
+    },
+    "item_barter_other_30mmround_D": {"no_text": "Projectile components"},
+    "item_barter_flam_gasoline_D": {
+      "channels": {"alpha": [], "spec": [], "normal": []},
+      "protect": [[144, 276, 180, 296], [292, 236, 397, 302]],
+      "zones": [
+        {"box": [142, 249, 182, 274], "text": "인화성\n화기 엄금", "color": "fff9ef", "ccw": 180, "style": "bold"},
+        {"box": [142, 299, 182, 341], "text": "경고\n화기 주의\n고온 주의", "color": "fff9ef", "ccw": 180, "style": "bold"}
+      ]
+    },
+    "item_barter_flam_kerosine_D": {"no_text": "Fuel can with symbol only"},
+    "item_other_powder_d_green": {
+      "channels": {"alpha": [], "spec": [], "normal": []},
+      "protect": [[40, 88, 133, 206], [96, 35, 146, 70], [313, 156, 410, 192], [332, 228, 398, 244]],
+      "zones": [
+        {"box": [46, 72, 124, 85], "text": "무연 화약", "color": "201d20", "ccw": 0, "style": "bold", "mirror": true},
+        {"box": [48, 208, 123, 233], "text": "독수리", "color": "fff2c7", "ccw": 0, "style": "heavy", "mirror": true},
+        {"box": [49, 233, 123, 251], "text": "화약", "color": "fff2c7", "ccw": 0, "style": "bold", "mirror": true},
+        {"box": [322, 58, 404, 84], "text": "무연 화약\n취급 주의", "color": "233a48", "ccw": 0, "style": "bold", "mirror": true},
+        {"box": [319, 85, 411, 152], "text": "화기 엄금\n직사광선과 습기를 피해\n서늘한 곳에 보관하세요\n어린이 접근 금지", "color": "201d20", "ccw": 0, "style": "bold", "plate": "bcb9b1", "mirror": true},
+        {"box": [320, 196, 410, 222], "text": "제조 번호 및\n제조일 별도 표기", "color": "132955", "ccw": 0, "style": "bold", "mirror": true},
+        {"box": [47, 57, 94, 71], "text": "수렵용", "color": "201d20", "ccw": 0, "style": "bold", "mirror": true}
+      ]
+    },
+    "item_other_powder_d_red": {
+      "channels": {"alpha": [], "spec": [], "normal": []},
+      "protect": [[28, 140, 135, 241], [313, 156, 410, 192], [332, 228, 398, 244]],
+      "zones": [
+        {"box": [33, 66, 130, 106], "text": "매", "color": "f5cebf", "ccw": 0, "style": "heavy", "mirror": true},
+        {"box": [48, 106, 131, 133], "text": "수렵용\n무연 화약", "color": "201d20", "ccw": 0, "style": "bold", "mirror": true},
+        {"box": [322, 58, 404, 84], "text": "무연 화약\n취급 주의", "color": "233a48", "ccw": 0, "style": "bold", "mirror": true},
+        {"box": [319, 85, 411, 152], "text": "화기 엄금\n직사광선과 습기를 피해\n서늘한 곳에 보관하세요\n어린이 접근 금지", "color": "201d20", "ccw": 0, "style": "bold", "plate": "bcb9b1", "mirror": true},
+        {"box": [320, 196, 410, 222], "text": "제조 번호 및\n제조일 별도 표기", "color": "132955", "ccw": 0, "style": "bold", "mirror": true}
+      ]
+    },
+    "item_barter_flammable_huntermatches_D": {
+      "channels": {"alpha": [], "spec": [], "normal": []},
+      "protect": [[10, 6, 136, 170], [135, 150, 234, 202]],
+      "zones": [
+        {"box": [152, 10, 171, 138], "text": "수렵용 성냥", "color": "fff9ef", "ccw": 90, "style": "bold", "plate": "30271c", "mirror": false, "flip": true},
+        {"box": [177, 13, 191, 134], "text": "방풍 · 방수", "color": "201d20", "ccw": 90, "style": "bold", "mirror": false, "flip": true},
+        {"box": [194, 14, 244, 131], "text": "화기 주의\n사용 후 불씨를 확인하세요\n어린이 손이 닿지 않게 보관", "color": "201d20", "ccw": 90, "style": "bold", "mirror": false, "flip": true}
+      ]
+    },
+    "item_barter_flammable_huntermatches_plastic_D": {"no_text": "Clear plastic"},
+    "item_barter_flammable_survlighter_D": {
+      "channels": {"alpha": [], "spec": [], "normal": []},
+      "protect": [[252, 44, 310, 100]],
+      "zones": [
+        {"box": [257, 108, 305, 231], "text": "생존용\n방풍 라이터", "color": "241506", "ccw": 90, "style": "bold"}
+      ]
+    },
+    "Item_barter_other_uzrgm_fuse_D": {"no_text": "Fuse model and serial codes only"},
+    "item_barter_flammable_thermite_D": {
+      "channels": {"alpha": "all", "spec": "all", "normal": []},
+      "protect": [[174, 12, 240, 76], [199, 235, 247, 250]],
+      "zones": [
+        {"box": [224, 93, 247, 225], "text": "“액티브”", "color": "201d20", "ccw": 90, "style": "heavy"},
+        {"box": [209, 94, 224, 231], "text": "테르밋 소이탄", "color": "201d20", "ccw": 90, "style": "bold"},
+        {"box": [171, 82, 188, 246], "text": "화기 엄금 · 충격 주의", "color": "201d20", "ccw": 90, "style": "bold"}
+      ]
+    },
+    "item_barter_flammable_trotil_D": {
+      "channels": {"alpha": "all", "spec": "all", "normal": []},
+      "protect": [[88, 46, 112, 108], [152, 8, 349, 241]],
+      "zones": [
+        {"box": [21, 43, 54, 215], "text": "TNT 폭약", "color": "271507", "ccw": 270, "style": "bold", "stretch": 1.75},
+        {"box": [86, 113, 115, 210], "text": "압축형", "color": "2d1508", "ccw": 270, "style": "bold"}
+      ]
+    },
+    "Item_barter_flam_christmas_fuel_D": {
+      "channels": {"alpha": "all", "spec": "all", "normal": "all"},
+      "protect": [[572, 896, 931, 996], [38, 629, 120, 965], [707, 865, 787, 890], [136, 758, 162, 855], [666, 531, 817, 599]],
+      "zones": [
+        {"box": [625, 229, 684, 306], "text": "댄 재키엘\n위스키", "color": "fff9ef", "ccw": 90, "style": "serif"},
+        {"box": [295, 608, 425, 978], "text": "댄 재키엘", "color": "f2e5cd", "ccw": 90, "style": "serif", "outline": "511e12", "holly": true, "stretch": 1.3},
+        {"box": [566, 601, 935, 730], "text": "댄 재키엘", "color": "f2e5cd", "ccw": 0, "style": "serif", "outline": "511e12", "holly": true, "mirror": true, "stretch": 1.3},
+        {"box": [222, 685, 292, 904], "text": "타르코프", "color": "efdece", "ccw": 90, "style": "pen", "outline": "5d180e", "holly": true},
+        {"box": [166, 650, 218, 950], "text": "위스키", "color": "fff9ef", "ccw": 90, "style": "heavy", "stretch": 1.65, "outline": "56190c", "holly": true},
+        {"box": [644, 730, 861, 804], "text": "타르코프", "color": "f2e2d3", "ccw": 0, "style": "pen", "outline": "551d12", "holly": true, "mirror": true},
+        {"box": [592, 808, 900, 863], "text": "위스키", "color": "fff9ef", "ccw": 0, "style": "heavy", "stretch": 1.65, "outline": "57170d", "holly": true, "mirror": true}
+      ]
+    },
+    "Item_barter_flam_amg10_D": {
+      "channels": {"alpha": [], "spec": [], "normal": []},
+      "protect": [[624, 596, 660, 640], [636, 704, 916, 744], [804, 756, 912, 808]],
+      "zones": [
+        {"box": [612, 508, 928, 560], "text": "AMG-10 작동유", "color": "201d20", "ccw": 0, "style": "heavy"},
+        {"box": [668, 600, 914, 640], "text": "운송 및 보관 시 주의사항", "color": "201d20", "ccw": 0, "style": "bold"},
+        {"box": [644, 664, 748, 700], "text": "제조 번호", "color": "201d20", "ccw": 0, "style": "bold"},
+        {"box": [760, 664, 912, 700], "text": "제조일", "color": "201d20", "ccw": 0, "style": "bold"},
+        {"box": [636, 756, 791, 808], "text": "순중량\n총중량", "color": "201d20", "ccw": 0, "style": "bold"},
+        {"box": [612, 812, 940, 860], "text": "주의사항\n직사광선과 습기를 피해 보관하세요", "color": "201d20", "ccw": 0, "style": "bold"},
+        {"box": [628, 884, 920, 916], "text": "제조사  러시아 윤활유 공장", "color": "201d20", "ccw": 0, "style": "bold"}
+      ]
+    },
+    "batareiki_dif": {
+      "channels": {"alpha": [], "spec": [], "normal": []},
+      "protect": [[48, 52, 146, 87], [4, 166, 39, 190], [150, 187, 180, 230]],
+      "zones": [
+        {"box": [46, 42, 113, 52], "text": "고성능 건전지", "color": "201d20", "ccw": 0, "style": "bold"},
+        {"box": [47, 108, 148, 139], "text": "주의 · 극성 확인\n분해 및 단락 금지", "color": "201d20", "ccw": 0, "style": "bold"},
+        {"box": [13, 196, 136, 215], "text": "에너지맥스 건전지", "color": "fff9ef", "ccw": 0, "style": "heavy", "plate": "242222", "mirror": true},
+        {"box": [44, 164, 138, 185], "text": "충전 금지·주의\n올바른 극성으로 사용", "color": "201d20", "ccw": 0, "style": "bold", "mirror": true}
+      ]
+    },
+    "battery_auto_d": {
+      "channels": {"alpha": [], "spec": [], "normal": []},
+      "protect": [[388, 116, 489, 132], [198, 286, 272, 320], [16, 286, 81, 319], [200, 236, 268, 270], [212, 429, 248, 442]],
+      "zones": [
+        {"box": [78, 373, 203, 398], "text": "차량용 배터리", "color": "34579a", "ccw": 0, "style": "heavy", "plate": "cacacc"},
+        {"box": [86, 405, 194, 421], "text": "표준형", "color": "30569f", "ccw": 0, "style": "bold", "plate": "c39f3f"},
+        {"box": [20, 237, 155, 269], "text": "배터리 취급 주의사항\n화기와 스파크에 주의하세요", "color": "201d20", "ccw": 0, "style": "bold", "plate": "d1cfc2"},
+        {"box": [392, 208, 440, 245], "text": "안전 주의\n보호 장비\n착용", "color": "fff9ef", "ccw": 0, "style": "bold"},
+        {"box": [367, 153, 405, 192], "text": "충전 상태\n표시 확인\n점검 필요", "color": "fff9ef", "ccw": 0, "style": "bold"},
+        {"box": [386, 102, 478, 114], "text": "위험 · 화기 엄금", "color": "fff9ef", "ccw": 0, "style": "bold"}
+      ]
+    },
+    "item_energy_accum_d": {
+      "channels": {"alpha": [1, 2], "spec": [], "normal": [0]},
+      "protect": [[153, 118, 213, 134], [168, 39, 205, 97]],
+      "zones": [
+        {"box": [15, 90, 131, 112], "text": "올림피아 리튬이온 배터리", "color": "807a75", "ccw": 0, "style": "bold"},
+        {"box": [156, 18, 207, 36], "text": "올림피아", "color": "201d20", "ccw": 0, "style": "bold"},
+        {"box": [210, 18, 220, 110], "text": "리튬이온 전지", "color": "201d20", "ccw": 90, "style": "bold"},
+        {"box": [155, 41, 168, 111], "text": "화기 엄금", "color": "201d20", "ccw": 270, "style": "bold", "plate": "a8a9a4"}
+      ]
+    },
+    "item_barter_energy_powerbank_DIF": {
+      "channels": {"alpha": "all", "spec": "all", "normal": []},
+      "protect": [[24, 48, 338, 170], [360, 100, 538, 136], [886, 32, 980, 132]],
+      "zones": [
+        {"box": [356, 32, 562, 94], "text": "보조배터리\n입력  5V   출력  5.1V\n정격 용량  10400mAh", "color": "817e78", "ccw": 0, "style": "bold"},
+        {"box": [356, 140, 516, 178], "text": "제조사  샤오미\n중국 제조", "color": "88857e", "ccw": 0, "style": "bold"}
+      ]
+    },
+    "item_barter_energy_batterymilitary_D": {"no_text": "Battery crate"},
+    "item_barter_energy_greenbat_D": {
+      "channels": {"alpha": "all", "spec": "all", "normal": []},
+      "protect": [[144, 42, 183, 80], [164, 107, 184, 210]],
+      "zones": [
+        {"box": [185, 42, 245, 81], "text": "그린뱃\n리튬 배터리", "color": "201d20", "ccw": 0, "style": "bold", "plate": "d8d7c9", "mirror": true},
+        {"box": [147, 30, 246, 40], "text": "그린뱃 전지", "color": "201d20", "ccw": 0, "style": "bold", "plate": "b3b509", "mirror": true},
+        {"box": [192, 87, 232, 247], "text": "주의사항\n분해 · 충전 · 가열 금지\n단락 및 화재 주의", "color": "071f14", "ccw": 270, "style": "bold", "mirror": true}
+      ]
+    },
+    "item_barter_energy_cyclon_D": {
+      "channels": {"alpha": [], "spec": [], "normal": []},
+      "protect": [[306, 124, 330, 220], [264, 234, 306, 278], [8, 368, 67, 478]],
+      "zones": [
+        {"box": [307, 23, 330, 112], "text": "사이클론", "color": "201d20", "ccw": 90, "style": "heavy"},
+        {"box": [266, 22, 304, 224], "text": "밀폐형 축전지\n사용 시 주의사항\n화기 엄금 · 단락 주의\n지정된 충전기만 사용하세요", "color": "3b3635", "ccw": 90, "style": "bold"},
+        {"box": [257, 281, 327, 297], "text": "누액 방지", "color": "201d20", "ccw": 0, "style": "bold"}
+      ]
+    },
+    "item_barter_medical_nacl_D": {
+      "channels": {"alpha": [], "spec": [0, 2, 3, 4, 5, 6], "normal": []},
+      "protect": [[414, 110, 485, 146], [422, 88, 485, 103], [454, 214, 495, 255]],
+      "zones": [
+        {"box": [333, 8, 491, 45], "text": "이스디 제약\n러시아 볼고그라드", "color": "201d20", "ccw": 0, "style": "bold", "plate": "ece9e0"},
+        {"box": [312, 54, 492, 84], "text": "염화나트륨 주사액", "color": "fff9ef", "ccw": 0, "style": "bold", "plate": "b350c4"},
+        {"box": [313, 86, 420, 104], "text": "정맥주사용", "color": "201d20", "ccw": 0, "style": "bold"},
+        {"box": [313, 106, 405, 141], "text": "성분\n염화나트륨 · 주사용수", "color": "201d20", "ccw": 0, "style": "bold"},
+        {"box": [309, 166, 493, 182], "text": "멸균·정맥주사용", "color": "201d20", "ccw": 0, "style": "bold"},
+        {"box": [316, 187, 414, 256], "text": "사용 전 확인사항\n포장이 손상된 경우\n사용하지 마세요\n어린이 손이 닿지\n않는 곳에 보관", "color": "201d20", "ccw": 0, "style": "bold"},
+        {"box": [419, 185, 494, 203], "text": "일회용 · 재사용 금지", "color": "201d20", "ccw": 0, "style": "bold"}
+      ]
+    },
+    "item_barter_medical_h2o2_D": {
+      "channels": {"alpha": [], "spec": [], "normal": []},
+      "protect": [[0, 220, 28, 258], [10, 146, 27, 180]],
+      "zones": [
+        {"box": [85, 78, 108, 244], "text": "과산화수소수 3%", "color": "201d20", "ccw": 90, "style": "heavy"},
+        {"box": [114, 78, 129, 250], "text": "제약 주식회사", "color": "201d20", "ccw": 90, "style": "bold"},
+        {"box": [70, 74, 82, 247], "text": "소독용 · 외용제", "color": "201d20", "ccw": 90, "style": "bold"},
+        {"box": [32, 75, 66, 246], "text": "사용 시 주의사항\n빛을 피해 밀봉 보관하세요\n어린이 손이 닿지 않게 보관", "color": "3b3635", "ccw": 90, "style": "bold"}
+      ]
+    },
+    "item_barter_medical_diagset_d": {
+      "channels": {"alpha": "all", "spec": "all", "normal": "all"},
+      "protect": [[438, 122, 477, 188], [206, 238, 261, 246]],
+      "zones": [
+        {"box": [411, 91, 499, 117], "text": "웰치앨린", "color": "fff9ef", "ccw": 0, "style": "serif"},
+        {"box": [195, 206, 279, 222], "text": "웰치앨린", "color": "fff9ef", "ccw": 0, "style": "bold"},
+        {"box": [189, 222, 287, 236], "text": "검안경 · 미국산", "color": "fff9ef", "ccw": 0, "style": "bold"}
+      ]
+    },
+    "item_barter_medical_bloodset_bottom_DIF": {
+      "channels": {"alpha": [], "spec": [], "normal": []},
+      "protect": [[98, 212, 152, 260], [96, 414, 244, 548], [330, 476, 514, 522], [124, 680, 456, 796], [106, 912, 536, 954]],
+      "zones": [
+        {"box": [154, 208, 508, 264], "text": "BD 바큐테이너", "color": "241335", "ccw": 0, "style": "heavy"},
+        {"box": [96, 266, 399, 334], "text": "안전 잠금식 채혈 세트", "color": "241335", "ccw": 0, "style": "bold", "scale": 0.78},
+        {"box": [96, 338, 520, 410], "text": "채혈 및 단시간 정맥주입용\n멸균·1회용", "color": "241335", "ccw": 0, "style": "bold"},
+        {"box": [358, 558, 518, 614], "text": "비발열성\n의료기기", "color": "241335", "ccw": 0, "style": "bold"},
+        {"box": [152, 830, 528, 902], "text": "제조사  벡톤디킨슨\n미국 뉴저지 · 일본 제조", "color": "241335", "ccw": 0, "style": "bold"}
+      ]
+    },
+    "item_barter_medical_bloodset_top_DIF": {
+      "channels": {"alpha": "all", "spec": [], "normal": []},
+      "protect": [[108, 290, 286, 442]],
+      "zones": [
+        {"box": [114, 470, 156, 686], "text": "BD 바큐테이너\n채혈 세트", "color": "201d20", "ccw": 270, "style": "bold"},
+        {"box": [158, 460, 294, 684], "text": "버튼식 안전 잠금장치\n멸균·1회용\n포장 손상 시 사용 금지\n사용 후 규정에 따라\n폐기하세요", "color": "201d20", "ccw": 270, "style": "bold"}
+      ]
+    },
+    "item_barter_medical_defibrillator_d": {
+      "channels": {"alpha": "all", "spec": "all", "normal": "all"},
+      "protect": [[106, 382, 284, 536], [612, 658, 748, 718]],
+      "zones": [
+        {"box": [104, 330, 292, 378], "text": "하트스타트\n심장 제세동기", "color": "fff9ef", "ccw": 0, "style": "bold"},
+        {"box": [122, 570, 284, 620], "text": "필립스", "color": "fff9ef", "ccw": 0, "style": "heavy"}
+      ]
+    },
+    "item_barter_medical_transilluminator_d": {
+      "channels": {"alpha": "all", "spec": "all", "normal": "all"},
+      "protect": [[112, 228, 144, 246], [344, 123, 376, 141]],
+      "zones": [
+        {"box": [40, 219, 112, 250], "text": "베인라이트", "color": "fff9ef", "ccw": 0, "style": "bold"},
+        {"box": [319, 27, 409, 51], "text": "정맥 투시기", "color": "fff9ef", "ccw": 180, "style": "bold"}
+      ]
+    },
+    "item_barter_medical_pile_D": {
+      "channels": {"alpha": "all", "spec": "all", "normal": [3, 4]},
+      "protect": [[44, 90, 61, 104], [134, 88, 160, 104], [69, 74, 129, 86], [164, 28, 244, 82]],
+      "zones": [
+        {"box": [65, 104, 148, 122], "text": "거즈 붕대", "color": "fff9ef", "ccw": 180, "style": "bold"},
+        {"box": [64, 88, 131, 104], "text": "의료용 비멸균", "color": "fff9ef", "ccw": 180, "style": "bold"},
+        {"box": [48, 61, 150, 70], "text": "면 100% · 무염소 표백", "color": "132955", "ccw": 180, "style": "bold"},
+        {"box": [185, 166, 221, 202], "text": "의약품\n정제\n100 mg", "color": "201d20", "ccw": 0, "style": "bold"},
+        {"box": [113, 209, 148, 242], "text": "의약품\n정제\n100 mg", "color": "201d20", "ccw": 0, "style": "bold"}
+      ]
+    },
+    "item_barter_medical_syringe_1_D": {
+      "channels": {"alpha": [0, 1, 2, 3, 4, 5, 6, 7], "spec": [0, 1, 2, 3, 4, 5, 6, 7], "normal": []},
+      "protect": [[275, 46, 316, 131], [232, 23, 268, 148], [40, 261, 206, 302], [185, 389, 220, 470]],
+      "zones": [
+        {"box": [8, 9, 46, 170], "text": "30 ml", "color": "d9cfc1", "ccw": 270, "style": "bold", "plate": "424751"},
+        {"box": [51, 15, 118, 164], "text": "일회용 주사기\n멸균 · 일회용\n카테터 팁", "color": "233950", "ccw": 270, "style": "bold"},
+        {"box": [121, 22, 226, 159], "text": "사용 시 주의사항\n포장이 손상된 경우 사용 금지\n재사용 금지\n사용 후 안전하게 폐기하세요\n건조한 곳에 보관하세요", "color": "253851", "ccw": 270, "style": "bold"},
+        {"box": [322, 17, 402, 164], "text": "제조사  티팜\n의료기기\n사용 설명서를 확인하세요\n제조일 별도 표시", "color": "243647", "ccw": 270, "style": "bold"},
+        {"box": [409, 10, 452, 169], "text": "약국용", "color": "d5c3b0", "ccw": 270, "style": "bold", "plate": "394451"},
+        {"box": [463, 15, 485, 168], "text": "멸균 일회용 주사기", "color": "263f59", "ccw": 270, "style": "bold"},
+        {"box": [48, 241, 169, 257], "text": "티팜 주식회사", "color": "3a3838", "ccw": 0, "style": "bold"},
+        {"box": [41, 305, 164, 318], "text": "사용 후 폐기", "color": "39383a", "ccw": 0, "style": "bold"},
+        {"box": [8, 374, 41, 502], "text": "30 ml", "color": "c4bdad", "ccw": 270, "style": "bold", "mirror": true},
+        {"box": [47, 383, 177, 495], "text": "일회용 주사기\n멸균 · 재사용 금지\n사용 후 폐기", "color": "8d8b80", "ccw": 270, "style": "bold", "mirror": true},
+        {"box": [257, 382, 337, 495], "text": "티팜 주식회사\n의료기기", "color": "8d8b80", "ccw": 270, "style": "bold", "mirror": true},
+        {"box": [340, 375, 378, 500], "text": "약국용", "color": "c4bdad", "ccw": 270, "style": "bold", "mirror": true}
+      ]
+    },
+    "item_barter_medical_syringe_2_D": {"no_text": "Clear syringe blister"},
+    "item_barter_meds_tools_D": {"no_text": "Instruments and case"},
+    "item_barter_medical_vitamins_D": {
+      "channels": {"alpha": [], "spec": [], "normal": []},
+      "protect": [[172, 48, 199, 132], [47, 66, 156, 100], [53, 33, 74, 48], [5, 166, 46, 195]],
+      "zones": [
+        {"box": [18, 129, 156, 164], "text": "올로로", "color": "201d20", "ccw": 180, "style": "heavy", "plate": "e5e4e0"},
+        {"box": [19, 111, 156, 129], "text": "종합 비타민", "color": "201d20", "ccw": 180, "style": "bold"},
+        {"box": [40, 49, 158, 64], "text": "건강기능식품", "color": "201d20", "ccw": 180, "style": "bold"},
+        {"box": [201, 39, 414, 134], "text": "제조사  올로로\n포장 손상 시 섭취하지 마세요\n어린이 손이 닿지 않는 곳에 보관\n서늘하고 건조한 곳에 보관하세요", "color": "201d20", "ccw": 180, "style": "bold"},
+        {"box": [170, 134, 413, 205], "text": "기타 원료\n구연산 · 천연 향료 · 식물성 유지\n비타민 혼합물 · 착색료\n알레르기 유발 성분은 원료 표시를 확인하세요", "color": "201d20", "ccw": 180, "style": "bold"},
+        {"box": [6, 32, 52, 47], "text": "정", "color": "201d20", "ccw": 180, "style": "bold"}
+      ]
+    },
+    "Item_barter_medical_aquatabs_D": {
+      "channels": {"alpha": [], "spec": [], "normal": []},
+      "protect": [[13, 202, 121, 227], [128, 92, 140, 104], [220, 149, 248, 160], [262, 192, 365, 222], [216, 92, 252, 104]],
+      "zones": [
+        {"box": [130, 120, 251, 148], "text": "아쿠아탭스", "color": "132955", "ccw": 0, "style": "heavy"},
+        {"box": [129, 149, 220, 177], "text": "정수 알약", "color": "134785", "ccw": 0, "style": "bold"},
+        {"box": [128, 190, 250, 227], "text": "식수 소독제\n물에 녹이는 정제", "color": "fff9ef", "ccw": 0, "style": "bold", "plate": "093454"},
+        {"box": [14, 92, 124, 174], "text": "정수용 정제\n제품 정보\n정제형 수질 소독제\n포장에 표시된\n주의사항을 확인하세요", "color": "132955", "ccw": 0, "style": "bold", "plate": "e7e4df"},
+        {"box": [14, 183, 124, 200], "text": "제조일 별도 표시", "color": "132955", "ccw": 0, "style": "bold"},
+        {"box": [256, 92, 363, 158], "text": "성분 및 주의사항\n습기를 피해 보관하세요\n어린이 손이 닿지\n않는 곳에 보관", "color": "132955", "ccw": 0, "style": "bold", "plate": "e4e1de"},
+        {"box": [255, 160, 365, 188], "text": "페덴테크\n제조사 정보", "color": "132955", "ccw": 0, "style": "bold", "plate": "e4e1de"},
+        {"box": [140, 92, 216, 104], "text": "정    중량", "color": "fff9ef", "ccw": 0, "style": "bold", "plate": "158cb8"}
+      ]
+    },
+    "Item_barter_electr_aceso_xpress_D": {
+      "channels": {"alpha": "all", "spec": [0, 1, 2, 3], "normal": []},
+      "protect": [[40, 756, 378, 954], [730, 348, 750, 360], [854, 472, 938, 502]],
+      "zones": [
+        {"box": [4, 202, 182, 266], "text": "아세소 익스프레스", "color": "237fcc", "ccw": 180, "style": "bold"},
+        {"box": [452, 778, 496, 932], "text": "아세소", "color": "2682cd", "ccw": 270, "style": "bold"},
+        {"box": [20, 810, 40, 890], "text": "아바시", "color": "fff9ef", "ccw": 270, "style": "bold"},
+        {"box": [568, 752, 608, 846], "text": "아바시", "color": "fff9ef", "ccw": 270, "style": "bold"},
+        {"box": [736, 362, 944, 413], "text": "사용 시 주의사항\n사용 전 설명서를 읽어 주세요", "color": "201d20", "ccw": 0, "style": "bold", "plate": "c3c2ba"},
+        {"box": [734, 415, 928, 464], "text": "경고 · 감전 위험\n장치를 임의로 분해하지 마세요", "color": "201d20", "ccw": 0, "style": "bold", "plate": "c3c2ba"},
+        {"box": [738, 464, 852, 498], "text": "위험 · 취급 주의\n사용 후 전원 차단", "color": "201d20", "ccw": 0, "style": "bold", "plate": "c2c0bb"},
+        {"box": [862, 464, 937, 472], "text": "설명서 참조", "color": "201d20", "ccw": 0, "style": "bold", "plate": "c2c0bb"}
+      ]
+    },
+    "item_meds_drugs_potassium_iodide_D": {
+      "channels": {"alpha": [], "spec": [], "normal": []},
+      "protect": [[185, 50, 245, 80], [10, 46, 54, 98], [292, 53, 412, 88], [72, 110, 128, 126], [85, 172, 130, 186]],
+      "zones": [
+        {"box": [32, 128, 129, 171], "text": "요오드화 칼륨\n정제", "color": "fff9ef", "ccw": 180, "style": "bold", "plate": "070707"},
+        {"box": [62, 188, 126, 200], "text": "누비 실드", "color": "e6c53d", "ccw": 180, "style": "bold"},
+        {"box": [56, 64, 134, 100], "text": "단기 복용 전용\n요오드화 칼륨\n120정", "color": "201d20", "ccw": 180, "style": "bold"},
+        {"box": [63, 39, 133, 53], "text": "방사선 방호", "color": "201d20", "ccw": 180, "style": "bold"},
+        {"box": [155, 194, 278, 211], "text": "성분 정보", "color": "fff9ef", "ccw": 180, "style": "bold"},
+        {"box": [207, 153, 277, 163], "text": "요오드화 칼륨", "color": "fff9ef", "ccw": 180, "style": "bold"},
+        {"box": [155, 103, 281, 130], "text": "기타 성분\n제품 설명서 참조", "color": "fff9ef", "ccw": 180, "style": "bold"},
+        {"box": [285, 143, 415, 213], "text": "사용 시 주의사항\n복용 전 설명서를 확인하세요\n어린이 손이 닿지 않는 곳에\n보관하세요", "color": "fff9ef", "ccw": 180, "style": "bold"},
+        {"box": [285, 106, 414, 137], "text": "밀봉 보관\n직사광선을 피하세요", "color": "fff9ef", "ccw": 180, "style": "bold"},
+        {"box": [154, 173, 279, 193], "text": "1회 제공량  2정\n총 60회분", "color": "fff9ef", "ccw": 180, "style": "bold", "plate": "101010"},
+        {"box": [153, 131, 280, 143], "text": "일일 기준치 미설정", "color": "fff9ef", "ccw": 180, "style": "bold"},
+        {"box": [154, 164, 277, 173], "text": "1회 제공량당 함량", "color": "fff9ef", "ccw": 180, "style": "bold", "plate": "101010"}
+      ]
+    },
+    "item_quest_bloodsample_D": {"no_text": "Blood sample"},
+    "item_quest_chimicalsample_D": {"no_text": "Tissue sample"}
+  }
+}

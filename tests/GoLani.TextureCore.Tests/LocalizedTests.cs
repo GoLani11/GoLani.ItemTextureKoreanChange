@@ -42,21 +42,30 @@ public class LocalizedTests
     }
 
     [Fact]
-    public void Tier2ResolvesTheMergedAmmoAndTier1Bindings()
+    public void Tier2ResolvesTier1AmmoAndBarterBindings()
     {
         var folder = Path.GetFullPath("../tier2", Root);
         var manifest = ManifestLoader.Load(Path.Combine(folder, "manifest.localized.json"));
         Assert.Equal(RuntimeManifest.Localized, manifest.Mode);
-        Assert.Equal(208, manifest.Textures.Length);
-        Assert.Equal(1414, manifest.Textures.Sum(t => t.Bindings.Length));
+        Assert.Equal(298, manifest.Textures.Length);
+        Assert.Equal(1596, manifest.Textures.Sum(t => t.Bindings.Length));
         var first = ManifestLoader.Load(Path.GetFullPath("../phase2/manifest.localized.json", Root));
         Assert.Equal(first.Textures.Select(t => t.PayloadSha256),
             manifest.Textures.Take(140).Select(t => t.PayloadSha256));
-        var ammo = manifest.Textures.Skip(140).ToArray();
+        var ammo = manifest.Textures.Skip(140).Take(68).ToArray();
+        Assert.Equal(ManifestLoader.Load(Path.Combine(folder, "manifest.ammo.json"))
+            .Textures.Select(t => t.PayloadSha256), ammo.Select(t => t.PayloadSha256));
         Assert.Equal(39, ammo.Count(t => t.Bindings[0].Property == "_MainTex"));
         Assert.Equal(26, ammo.Count(t => t.Bindings[0].Property == "_SpecMap"));
         Assert.Equal(3, ammo.Count(t => t.Bindings[0].Property == "_BumpMap"));
         Assert.Equal(213, ammo.SelectMany(t => t.Bindings).Select(b => b.TemplateId).Distinct().Count());
+        var barter = manifest.Textures.Skip(208).ToArray();
+        Assert.Equal(59, barter.Count(t => t.Bindings[0].Property == "_MainTex"));
+        Assert.Equal(23, barter.Count(t => t.Bindings[0].Property == "_SpecMap"));
+        Assert.Equal(8, barter.Count(t => t.Bindings[0].Property == "_BumpMap"));
+        Assert.Equal(64, barter.SelectMany(t => t.Bindings).Select(b => b.TemplateId).Distinct().Count());
+        Assert.Equal(4, barter.Single(t => t.Name == "scrap_d").Bindings.Select(b => b.TemplateId).Distinct().Count());
+        Assert.Equal(2, barter.Single(t => t.Name == "wd40_DIF").Bindings.Select(b => b.TemplateId).Distinct().Count());
         var matcher = new BindingMatcher(manifest);
         foreach (var entry in manifest.Textures)
         {

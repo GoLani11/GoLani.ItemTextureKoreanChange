@@ -1,6 +1,6 @@
 """Upright atlas readings. Only use images decoded from the two DDS chains."""
 import numpy as np
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageOps
 
 from tools.pbr.normals import vectors
 from tools.phase2.sheets import font
@@ -10,7 +10,13 @@ from tools.tier2.ammo_renderer import upright
 
 
 def pair(images, zone, channel):
-    crops = [upright(im, zone) for im in images]
+    if "angle" in zone:
+        crops = [im.crop(zone["box"]).rotate(zone["angle"], Image.Resampling.BICUBIC, expand=True)
+                 for im in images]
+        if zone.get("mirror"):
+            crops = [ImageOps.mirror(im) for im in crops]
+    else:
+        crops = [upright(im, zone) for im in images]
     if channel == "normal":
         return [byte_image(128+vectors(im)*440) for im in crops]
     if channel == "rgb":
@@ -52,9 +58,9 @@ def sheet(path, title, rows):
             j = heights.index(min(heights))
             layout.append((col*j, heights[j], name, left, right, w, h))
             heights[j] += h+66
-        if max(heights) < 7970:
+        if max(heights) <= 7480:
             break
-    if max(heights) >= 7970:
+    if max(heights) > 7480:
         raise ValueError("Sheet exceeds decoded budget")
     page = Image.new("RGB", (width, max(heights)+20), "#101823")
     draw = ImageDraw.Draw(page)

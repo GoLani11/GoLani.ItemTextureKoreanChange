@@ -44,10 +44,11 @@ def test_immutable_merge_and_same_family_bindings():
     ts = read(OUT / "manifest.localized.json")["textures"]
     first = WORKSPACE / "phase2"
     assert ts[:140] == read(first / "manifest.localized.json")["textures"]
-    assert len(ts) == len({t["file"].casefold() for t in ts}) == 208
+    assert len(ts) == len({t["file"].casefold() for t in ts}) == 298
     for t in ts[:140]:
         assert (first / t["file"]).read_bytes() == (OUT / t["file"]).read_bytes()
-    ammo = ts[140:]
+    ammo = ts[140:208]
+    assert ammo == read(OUT / "manifest.ammo.json")["textures"]
     assert Counter(t["bindings"][0]["property"] for t in ammo) == {
         "_MainTex": 39, "_SpecMap": 26, "_BumpMap": 3}
     assert sum(len(t["bindings"]) for t in ammo) == 753
@@ -65,7 +66,7 @@ def test_every_ammo_mip_alpha_and_artwork():
     owners = {k: specs[t["name"]] for k, t in inv["textures"].items() if t["name"] in specs}
     specs_by_map = {s: spec for k, spec in owners.items() for s in inv["textures"][k]["secondaryMaps"]}
     synced = 0
-    for t in read(OUT / "manifest.localized.json")["textures"][140:]:
+    for t in read(OUT / "manifest.localized.json")["textures"][140:208]:
         prop = t["bindings"][0]["property"]
         main = prop == "_MainTex"
         spec = specs[t["name"]] if main else specs_by_map[f"{t['cab']}:{t['pathId']}"]
@@ -115,7 +116,7 @@ def test_unified_report_and_viewer_budget():
     summary = read(OUT / "qa_report.json")
     assert summary["status"] == "pass"
     assert summary["totals"]["protected_differences"] == 0
-    assert summary["totals"]["textures"] == 208
+    assert summary["totals"]["textures"] == 298
     assert summary["ammo"]["zones"] == 307
     for suffix in ("compare_1", "compare_2", "compare_3", "pbr"):
         with Image.open(OUT / f"qa_ammo_{suffix}.png") as im:

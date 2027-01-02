@@ -38,7 +38,8 @@ def copy_runtime(folder, dll, dest, paths):
     for name, source in files.items():
         target = dest / name
         target.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(source, target)
+        if not target.is_file() or target.read_bytes() != source.read_bytes():
+            shutil.copyfile(source, target)
         if target.read_bytes() != source.read_bytes():
             raise OSError(f"Staged byte mismatch: {name}")
     if (ROOT / "src" / PLUGIN / "PluginConfig.cs").stat().st_mtime > dll.stat().st_mtime:
