@@ -15,13 +15,13 @@ from tools.compositing.crop_manager import ROOT
 from tools.output import output_dir, write_json
 from tools.phase1_build import verify
 from tools.phase2 import qa_phase2
-from tools.tier2 import ammo_sheets, build_ammo, build_barter_a, build_barter_b, state_db
+from tools.tier2 import ammo_sheets, build_ammo, build_barter_a, build_barter_b, build_info_money, state_db
 from tools.tier2.ammo_pbr import selection
 from tools.tier2.ammo_renderer import frozen
 from tools.verification.qa_gate import check_png, payload, read, require
 
 
-def inspect(folder, actual, row, rows, materials):
+def inspect(folder, actual, row, rows, materials, *, info=False):
     name = row.entry["name"]
     prop = row.entry["bindings"][0]["property"]
     expected = dict(row.entry, payloadSha256=sha256(row.data).hexdigest())
@@ -34,7 +34,12 @@ def inspect(folder, actual, row, rows, materials):
     if row.alpha is not None:
         check_png(path.with_suffix(".alpha.mask.png"), row.alpha)
     levels = verify(row.layout, row.raw, data, row.mask, normal=prop == "_BumpMap", alpha_mask=row.alpha,
-                    single_level=name in {"Item_barter_info_diskette_" + suffix for suffix in "DGN"})
+                    single_level=(info and row.layout.mip_count == 1) or name in {"Item_barter_info_diskette_" + suffix for suffix in "DGN"})
+    if info:
+        for level, keep in build_info_money.protected_blocks(row):
+            old, new = (np.frombuffer(buf[level.span], np.uint8).reshape(len(keep), -1)
+                        for buf in (row.raw, data))
+            require(np.array_equal(old[keep], new[keep]), f"Protected mip drift: {name}")
     images = [row.layout.preview(buf) for buf in (row.raw, data)]
     diff = np.asarray(images[0]) != np.asarray(images[1])
     spec = row.spec
@@ -180,6 +185,118 @@ def barter(folder, entries, sheets, builder=build_barter_a):
     return summary, results, states
 
 
+def info_category(name):
+    name = name.lower()
+    if "keycard" in name or name.startswith("key_card"):
+        return "keycards"
+    if name in {"money_d", "item_money_d", "item_barter_valuable_gp_d", "item_barter_valuable_tarcoin_d"}:
+        return "currency"
+    if "recorder_tape" in name:
+        return "cassettes"
+    if "poster" in name or "flyers" in name:
+        return "posters"
+    return "documents"
+
+
+def info_sheets(folder, kind, views):
+    # Fit pages at up to 2x, keeping tall note comparisons together.
+    start, page = 0, 0
+    while start < len(views):
+        heights = [128]*3
+        end = start
+        for _, left, _ in views[start:]:
+            scale = min(2, 630/left.width, 430/left.height)
+            col = heights.index(min(heights))
+            heights[col] += round(left.height*scale) + 66
+            if heights[col] > 7480:
+                break
+            end += 1
+        page += 1
+        suffix = "" if kind == "pbr" and page == 1 else f"_{page}"
+        ammo_sheets.sheet(folder / f"qa_info_money_{kind}{suffix}.png",
+                          f"INFO + MONEY    /    {kind.upper()}    /    {page:02}", views[start:end])
+        start = end
+
+
+def info_money(folder, entries, sheets):
+    audit, inv, specs = build_info_money.inputs(folder)
+    prior = read(build_barter_b.SPEC)["textures"]
+    sources = build_barter_a.objects({"info": audit}, inv)
+    for tex in sources.values():
+        build_ammo.source(folder, tex)
+    results, rows, materials = {}, [], []
+    previous = {build_info_money.key(e) for e in read(folder / "manifest.barter_b.json")["textures"]}
+    states = {"texture": {k: "qa_passed" if k in previous else "no_text" for k in sources}, "item": {}}
+    for e, row in zip(entries, build_info_money.render(folder), strict=True):
+        result = inspect(folder, e, row, rows, materials, info=True)
+        results[Path(e["file"]).stem] = result
+        states["texture"][row.key] = "qa_passed"
+    categories = {}
+    ids = set()
+    for category in sorted({info_category(n) for n in specs}):
+        names = {n for n in specs if info_category(n) == category}
+        localized = {n for n in names if "zones" in specs[n]}
+        reused = {n for n in names if "reuse" in specs[n]}
+        covered = {n for n in reused if "zones" in prior[n]}
+        owners, all_owners = set(), set()
+        for k, a in audit["diffuse"].items():
+            name = a["name"]
+            if name not in names:
+                continue
+            all_owners.update(a["templates"])
+            passed = name in localized | covered
+            require(passed == (states["texture"][k] == "qa_passed"), f"Coverage mismatch: {name}")
+            if passed:
+                owners.update(a["templates"])
+        ids.update(owners)
+        categories[category] = dict(unique=len(names), new=len(localized), reused=len(reused),
+                                    reused_localized=len(covered), localized=len(localized | covered),
+                                    no_text=len(names-localized-covered), templates=len(all_owners),
+                                    localized_templates=len(owners))
+    states["item"] = {k: "qa_passed" if k in ids else "no_text" for k in audit["templates"]}
+    bound = {b["templateId"] for e in entries for b in e["bindings"]}
+    require(ids == bound | {b["templateId"] for e in read(folder / "manifest.barter_b.json")["textures"]
+                             for b in e["bindings"] if b["templateId"] in audit["templates"]},
+            "Info/money template mismatch")
+    counts = Counter(r["property"] for r in results.values())
+    alpha = Counter(r["property"] for r in results.values() if r["syncAlpha"])
+    summary = dict(categories=categories, templates=len(states["item"]), localized_templates=len(ids),
+                   new_templates=len(bound), no_text_templates=len(states["item"])-len(ids),
+                   unique_localized=sum(c["localized"] for c in categories.values()),
+                   no_text=sum(c["no_text"] for c in categories.values()),
+                   diffuse=counts["_MainTex"], spec=counts["_SpecMap"], normal=counts["_BumpMap"],
+                   alpha=alpha["_MainTex"], spec_alpha=alpha["_SpecMap"], zones=len(rows),
+                   dds=len(entries), bindings=sum(len(e["bindings"]) for e in entries),
+                   material_views=len(materials), sources=len(sources))
+    require(len(materials) == summary["spec"]+summary["normal"]+sum(alpha.values()), "Info PBR previews")
+    if sheets:
+        info_sheets(folder, "compare", rows)
+        info_sheets(folder, "pbr", materials)
+    return summary, results, states
+
+
+def complete_queue(folder, *groups):
+    inv = read(folder / "tier2_inventory.json")
+    states = {"item": {}, "texture": {}}
+    for group in groups:
+        for kind, updates in group.items():
+            for k, status in updates.items():
+                require(states[kind].setdefault(k, status) == status, f"Conflicting status: {k}")
+    # Cross-product surfaces and tint masks are excluded from the print pipeline.
+    # Only close known non-diffuse exclusions, never an unclassified main texture.
+    exclusions = Counter()
+    for k, tex in inv["textures"].items():
+        if k not in states["texture"]:
+            tint = tex["properties"] == ["_TintMask"]
+            require(tint or (tex["sharing"] == "cross_product_shared" and
+                    "_MainTex" not in tex["properties"]), f"Unreviewed texture: {k}")
+            exclusions["tint" if tint else "cross_product"] += 1
+            states["texture"][k] = "no_text"
+    require(states["item"].keys() == inv["templates"].keys(), "Incomplete Tier 2 queue")
+    return states, dict(exclusions=exclusions, **{k: Counter(v.values()) for k, v in states.items()})
+
+
+
 def record(folder, states):
     audit = read(folder / "barter_triage.json")
     info = read(folder / "info_money_audit.json")
@@ -224,18 +341,22 @@ def check(folder, *, sheets=True):
                 f"Tier 1 file drift: {e['name']}")
     require(entries[140:208] == read(folder / "manifest.ammo.json")["textures"] and
             entries[208:298] == read(folder / "manifest.barter_a.json")["textures"] and
-            entries[298:] == read(folder / "manifest.barter_b.json")["textures"], "Tier 2 merge drift")
-    new_summary, new, states = barter(folder, entries[298:], sheets, build_barter_b)
+            entries[298:572] == read(folder / "manifest.barter_b.json")["textures"] and
+            entries[572:] == read(folder / "manifest.info_money.json")["textures"], "Tier 2 merge drift")
+    info_summary, info, info_states = info_money(folder, entries[572:], sheets)
+    print("Info/money", info_summary, flush=True)
+    new_summary, new, states = barter(folder, entries[298:572], sheets, build_barter_b)
     print("Barter B", new_summary, flush=True)
     barter_summary, extra, prior = barter(folder, entries[208:298], sheets)
     for kind, updates in prior.items():
         require(all(states[kind].get(k, v) == v for k, v in updates.items()), "Barter queue conflict")
         states[kind].update(updates)
     print("Barter", barter_summary, flush=True)
-    summary, added, _, _, _ = ammo(folder, entries[140:208])
+    summary, added, ammo_states, _, _ = ammo(folder, entries[140:208])
     print("Ammo", summary, flush=True)
+    states, queue = complete_queue(folder, states, ammo_states, info_states)
     report = qa_phase2.check(first, sheets=False)
-    textures = {**report["textures"], **added, **extra, **new}
+    textures = {**report["textures"], **added, **extra, **new, **info}
     levels = [level for t in textures.values() for level in t["levels"]]
     require(len(textures) == len(entries) and len(levels) == sum(t["mipCount"] for t in entries),
             "Missing DDS or mip results")
@@ -248,7 +369,7 @@ def check(folder, *, sheets=True):
         totals[field] = sum(t.get(field, 0) for t in textures.values())
     require(totals["protected_differences"] == 0, "Protected pixel differences")
     return dict(status="pass", totals=totals, ammo=summary, barter_a=barter_summary,
-                barter_b=new_summary, textures=textures), states
+                barter_b=new_summary, info_money=info_summary, queue=queue, textures=textures), states
 
 
 def gate(folder):

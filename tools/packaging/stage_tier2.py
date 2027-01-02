@@ -18,10 +18,17 @@ def stage(folder, dll=DLL, dest=DEST):
         raise FileNotFoundError(f"Missing Release plugin: {dll}")
     report = gate(folder)
     manifest = read(folder / "manifest.localized.json")
-    require(report["totals"]["textures"] == len(manifest["textures"]) and
+    info = report["info_money"]
+    require(report["totals"]["textures"] == len(manifest["textures"]) == 572 + info["dds"] and
+            info["unique_localized"] + info["no_text"] == 223 and
+            sum(report["queue"]["item"].values()) == 930 and
             len(report["barter_a"]["categories"]) + len(report["barter_b"]["categories"]) == 9,
             "Incomplete unified Tier 2 package")
     copy_runtime(folder, dll, dest, [t["file"] for t in manifest["textures"]])
+    size = sum(p.stat().st_size for p in dest.rglob("*.dds"))
+    payload = report["totals"]["payload_bytes"]
+    require(size == payload + 128 * len(manifest["textures"]), "Staged DDS size mismatch")
+    print(f"DDS files {size:,} bytes, payload {payload:,} bytes ({payload / 2**20:.2f} MiB)")
 
 
 if __name__ == "__main__":

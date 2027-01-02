@@ -71,8 +71,8 @@ def test_uv_transforms_and_material_selection():
 def test_barter_b_bindings_protection_and_mips():
     audit, inv, specs = barter.inputs(OUT)
     entries = read(OUT / "manifest.localized.json")["textures"]
-    assert entries[298:] == read(OUT / "manifest.barter_b.json")["textures"]
-    assert len(entries) == len({e["file"].lower() for e in entries}) == 572
+    assert entries[298:572] == read(OUT / "manifest.barter_b.json")["textures"]
+    assert len(entries) == len({e["file"].lower() for e in entries}) == 808
     assert [e["width"] for e in entries if e["name"] == "lighters_d"] == [512, 1024]
     expected = {}
     for group in audit.values():
@@ -91,7 +91,7 @@ def test_barter_b_bindings_protection_and_mips():
                                                    (other["width"], other["height"]))
     assert Counter(prop for prop, _ in expected.values()) == {
         "_MainTex": 124, "_BumpMap": 64, "_SpecMap": 86}
-    for e in entries[298:]:
+    for e in entries[298:572]:
         k = e["cab"] + ":" + e["pathId"]
         prop, spec = expected.pop(k)
         tex = inv["textures"][k]

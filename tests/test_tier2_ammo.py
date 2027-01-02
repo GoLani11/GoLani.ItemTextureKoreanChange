@@ -44,7 +44,7 @@ def test_immutable_merge_and_same_family_bindings():
     ts = read(OUT / "manifest.localized.json")["textures"]
     first = WORKSPACE / "phase2"
     assert ts[:140] == read(first / "manifest.localized.json")["textures"]
-    assert len(ts) == len({t["file"].casefold() for t in ts}) == 572
+    assert len(ts) == len({t["file"].casefold() for t in ts}) == 808
     for t in ts[:140]:
         assert (first / t["file"]).read_bytes() == (OUT / t["file"]).read_bytes()
     ammo = ts[140:208]
@@ -116,7 +116,7 @@ def test_unified_report_and_viewer_budget():
     summary = read(OUT / "qa_report.json")
     assert summary["status"] == "pass"
     assert summary["totals"]["protected_differences"] == 0
-    assert summary["totals"]["textures"] == 572
+    assert summary["totals"]["textures"] == 808
     assert summary["ammo"]["zones"] == 307
     for suffix in ("compare_1", "compare_2", "compare_3", "pbr"):
         with Image.open(OUT / f"qa_ammo_{suffix}.png") as im:

@@ -16,7 +16,7 @@ internal sealed class PluginConfig(ConfigFile config)
         "Log renderer and texture metadata for target items.").Value;
     public bool AutoClearIconCacheOnChange { get; } = config.Bind("General", "AutoClearIconCacheOnChange", true,
         "Clear the game's item icon cache once on first use or when the selected content changes.").Value;
-    public int MaxCacheMegabytes { get; } = config.Bind("General", "MaxCacheMegabytes", 512,
+    public int MaxCacheMegabytes { get; } = config.Bind("General", "MaxCacheMegabytes", 1024,
         "Maximum estimated GPU MiB for replacement mip chains.").Value;
 
     public string? ExpectedMode => Mode switch

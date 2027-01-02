@@ -119,6 +119,26 @@ def lettering(z, box, offsets, fonts):
     return new, mask.astype(bool)
 
 
+def occlusion(rgb, kind, x, y):
+    """Keep whole BC blocks wherever an overlying mark obscures the print."""
+    red, green, blue = rgb.transpose(2, 0, 1)
+    if kind == "marker":
+        marks = blue-red > 13
+    elif kind == "blood":
+        marks = (red-green > 24) & (red-blue > 20)
+    elif kind in ("silhouette", "spill"):
+        # Only solid areas, excluding fine dark letter strokes.
+        dark = np.uint8(rgb.max(2) < (59 if kind == "silhouette" else 50))
+        marks = cv2.morphologyEx(dark, cv2.MORPH_OPEN, np.ones((7, 7), np.uint8))
+    else:
+        raise ValueError(kind)
+    h, w = marks.shape
+    top, left = y % 4, x % 4
+    blocks = np.pad(marks, ((top, -(y+h) % 4), (left, -(x+w) % 4)))
+    blocks = blocks.reshape(len(blocks)//4, 4, -1, 4).any((1, 3))
+    return blocks.repeat(4, 0).repeat(4, 1)[top:top+h, left:left+w]
+
+
 def compose(base, spec, fonts, name):
     canvas = np.float32(base.convert("RGB"))
     lock = frozen(base.size, spec)
@@ -135,6 +155,9 @@ def compose(base, spec, fonts, name):
         mask &= ~lock[area]
         require(not (new[~mask] > .28).any() and (new > .25).any(), f"Clipped print {name}: {z}")
         src = canvas[area]
+        if z.get("preserve"):
+            mask &= ~occlusion(src, z["preserve"], x, y)
+            require((new[mask] > .25).any(), f"Obscured print {name}: {z}")
         color = np.float32(list(bytes.fromhex(z["color"])))
         plate, old = stock(src, color, z, mask)
         if "keyInk" in z:
@@ -144,7 +167,21 @@ def compose(base, spec, fonts, name):
                        "red": (red-green > 20) & (red-blue > 20),
                        "lime": (green > 190) & (blue < 180),
                        "light": src.min(2) > 134, "white": src.min(2) > 195,
-                       "dark": src.max(2) < 135}[z["keyInk"]]
+                       "dark": src.max(2) < 135,
+                       "dim": src.min(2) > 53,
+                       "gold": (red > 130) & (green > 86) & (red-blue > 34),
+                       "golden": (red > 158) & (green > 146) & (red-blue > 58),
+                       "turquoise": (green > 122) & (blue > 121) & (red < 111),
+                       "neon": (red > 155) & (blue > 146) & (green > 80),
+                       "fire": (red > 148) & (red-blue > 26),
+                       "green": (green > 76) & (green-red > 21),
+                       "teal": (green-red > 23) & (blue-red > 15),
+                       "mint": (green > 74) & (green-red > 5),
+                       "cyan": (blue > 98) & (blue-red > 13),
+                       "graffiti": ((red > 127) & (red-green > 54)) |
+                                   ((green > 107) & (green-red > 39)) |
+                                   ((blue > 117) & (blue-red > 60)),
+                       "pink": (red > 80) & (red-green > 24) & (blue-green > 5)}[z["keyInk"]]
             old = np.float32(pigment & mask)
             erase = cv2.dilate(old, np.ones((3, 3), np.uint8)) > 0
             plate = np.float32(cv2.inpaint(np.uint8(src), np.uint8(erase), 3, cv2.INPAINT_NS))

@@ -29,7 +29,7 @@ Use `BepInEx/config/com.golani.itemtexturekoreanchange.cfg` under section
 | CustomManifestPath | empty | v1 JSON, absolute or relative to the plugin folder |
 | VerboseDiagnostics | true | Log target renderer metadata and matched keys |
 | AutoClearIconCacheOnChange | true | Invoke the game's icon clear on the first lookup with a new fingerprint |
-| MaxCacheMegabytes | 64 | Limit estimated resident compressed mip data in MiB |
+| MaxCacheMegabytes | 1024 | Limit estimated resident compressed mip data in MiB |
 
 ObserveOnly uses testpattern bindings for diagnostics. It skips DDS uploads,
 material and property changes, state writes and cache clearing. Previously cached
