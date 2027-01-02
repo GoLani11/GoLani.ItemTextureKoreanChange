@@ -1,0 +1,8287 @@
+{
+  "track": "B",
+  "textures": {
+    "geger_dif": {
+      "protect": [
+        [
+          356,
+          356,
+          416,
+          382
+        ],
+        [
+          270,
+          196,
+          406,
+          342
+        ],
+        [
+          90,
+          196,
+          148,
+          210
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            256,
+            111,
+            302,
+            128
+          ],
+          "text": "임계값",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            378,
+            111,
+            426,
+            128
+          ],
+          "text": "모드",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            318,
+            156,
+            362,
+            170
+          ],
+          "text": "라드-1",
+          "color": "aaa7a5",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            265,
+            358,
+            352,
+            382
+          ],
+          "text": "라드-테스트",
+          "color": "34261b",
+          "ccw": 0,
+          "style": "heavy"
+        },
+        {
+          "box": [
+            264,
+            382,
+            354,
+            395
+          ],
+          "text": "방사선 측정기",
+          "color": "34261b",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            86,
+            102,
+            151,
+            189
+          ],
+          "text": "라드-테스트\n전원 · 배터리\n사용 전 점검",
+          "color": "eeeae5",
+          "ccw": 270,
+          "style": "bold",
+          "plate": "7d5124"
+        }
+      ],
+      "channels": {
+        "alpha": [
+          0,
+          1,
+          3,
+          4,
+          5
+        ],
+        "spec": [],
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "phone_dif": {
+      "protect": [
+        [
+          312,
+          366,
+          425,
+          396
+        ],
+        [
+          325,
+          65,
+          410,
+          155
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            329,
+            306,
+            404,
+            336
+          ],
+          "text": "지폰",
+          "color": "bab9ba",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            300,
+            345,
+            450,
+            364
+          ],
+          "text": "중국에서 조립한 지폰",
+          "color": "838283",
+          "ccw": 0,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": [
+          1
+        ],
+        "spec": [],
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "cooler_CPU_memory_d": {
+      "protect": [
+        [
+          46,
+          64,
+          77,
+          139
+        ],
+        [
+          0,
+          348,
+          150,
+          354
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            217,
+            270,
+            301,
+            295
+          ],
+          "text": "렛미인",
+          "color": "484645",
+          "ccw": 0,
+          "style": "heavy"
+        },
+        {
+          "box": [
+            224,
+            312,
+            305,
+            340
+          ],
+          "text": "4세대\n렛미인 야드로 i7",
+          "color": "484645",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            41,
+            30,
+            78,
+            60
+          ],
+          "text": "메모리",
+          "color": "474444",
+          "ccw": 270,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": [],
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "dvd_rom_d": {
+      "protect": [
+        [
+          286,
+          64,
+          374,
+          87
+        ],
+        [
+          294,
+          156,
+          360,
+          175
+        ],
+        [
+          54,
+          109,
+          95,
+          120
+        ],
+        [
+          192,
+          278,
+          268,
+          310
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            102,
+            80,
+            204,
+            119
+          ],
+          "text": "DVD 드라이브\n레이저 광선 주의",
+          "color": "545154",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            77,
+            123,
+            201,
+            140
+          ],
+          "text": "덮개를 열지 마십시오",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            282,
+            32,
+            314,
+            46
+          ],
+          "text": "티악",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            284,
+            117,
+            369,
+            154
+          ],
+          "text": "인증 제품\n1등급 레이저 기기",
+          "color": "3b3635",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            109,
+            278,
+            173,
+            302
+          ],
+          "text": "매스",
+          "color": "c7c6c2",
+          "ccw": 0,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": [],
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "power_supply_d": {
+      "protect": [
+        [
+          170,
+          286,
+          227,
+          310
+        ],
+        [
+          72,
+          484,
+          96,
+          502
+        ],
+        [
+          122,
+          296,
+          141,
+          307
+        ],
+        [
+          44,
+          332,
+          94,
+          340
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            41,
+            295,
+            117,
+            310
+          ],
+          "text": "전원 공급장치",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            17,
+            367,
+            72,
+            385
+          ],
+          "text": "봉인 훼손 주의",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            12,
+            446,
+            236,
+            478
+          ],
+          "text": "에볼루션 66",
+          "color": "827671",
+          "ccw": 0,
+          "style": "heavy",
+          "stretch": 1.8
+        },
+        {
+          "box": [
+            17,
+            481,
+            69,
+            504
+          ],
+          "text": "주의",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": [
+          2
+        ],
+        "spec": [],
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "video_card_d": {
+      "protect": [
+        [
+          244,
+          46,
+          322,
+          155
+        ],
+        [
+          300,
+          410,
+          322,
+          449
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            246,
+            422,
+            285,
+            439
+          ],
+          "text": "사브",
+          "color": "eeeae5",
+          "ccw": 180,
+          "style": "bold"
+        },
+        {
+          "box": [
+            402,
+            178,
+            419,
+            230
+          ],
+          "text": "사브",
+          "color": "eeeae5",
+          "ccw": 270,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": [],
+        "normal": [
+          1
+        ],
+        "specAlpha": []
+      }
+    },
+    "usb_adapter_DIF": {
+      "protect": [
+        [
+          168,
+          205,
+          228,
+          224
+        ],
+        [
+          235,
+          33,
+          256,
+          82
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            165,
+            164,
+            231,
+            176
+          ],
+          "text": "USB 어댑터",
+          "color": "eeeae5",
+          "ccw": 180,
+          "style": "bold"
+        },
+        {
+          "box": [
+            51,
+            110,
+            78,
+            214
+          ],
+          "text": "콘도르",
+          "color": "5b5542",
+          "ccw": 270,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": [
+          1
+        ],
+        "spec": [],
+        "normal": [
+          1
+        ],
+        "specAlpha": []
+      }
+    },
+    "item_barter_electr_hdd_d": {
+      "protect": [
+        [
+          82,
+          52,
+          180,
+          172
+        ],
+        [
+          270,
+          88,
+          292,
+          144
+        ],
+        [
+          354,
+          82,
+          372,
+          146
+        ],
+        [
+          428,
+          76,
+          452,
+          104
+        ],
+        [
+          460,
+          65,
+          478,
+          167
+        ],
+        [
+          286,
+          121,
+          293,
+          180
+        ],
+        [
+          359,
+          112,
+          366,
+          181
+        ],
+        [
+          433,
+          85,
+          446,
+          102
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            248,
+            139,
+            264,
+            181
+          ],
+          "text": "시게이트",
+          "color": "1a1819",
+          "ccw": 270,
+          "style": "bold"
+        },
+        {
+          "box": [
+            304,
+            68,
+            317,
+            183
+          ],
+          "text": "하드디스크 드라이브",
+          "color": "3b3635",
+          "ccw": 270,
+          "style": "bold"
+        },
+        {
+          "box": [
+            373,
+            70,
+            394,
+            146
+          ],
+          "text": "품질 보증 제품",
+          "color": "3b3635",
+          "ccw": 270,
+          "style": "bold"
+        },
+        {
+          "box": [
+            410,
+            108,
+            420,
+            185
+          ],
+          "text": "주의 · 충격 금지",
+          "color": "3b3635",
+          "ccw": 270,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": [],
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "electr_eslamp_d": {
+      "protect": [
+        [
+          350,
+          60,
+          386,
+          80
+        ],
+        [
+          0,
+          176,
+          512,
+          230
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            86,
+            41,
+            180,
+            68
+          ],
+          "text": "삼손",
+          "color": "302d2a",
+          "ccw": 0,
+          "style": "heavy",
+          "stretch": 1.6
+        },
+        {
+          "box": [
+            307,
+            39,
+            372,
+            58
+          ],
+          "text": "삼손",
+          "color": "302d2a",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            307,
+            58,
+            346,
+            81
+          ],
+          "text": "절전등",
+          "color": "3b3635",
+          "ccw": 0,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": [],
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "electr_uvlamp_d": {
+      "protect": [
+        [
+          350,
+          60,
+          386,
+          80
+        ],
+        [
+          0,
+          176,
+          512,
+          230
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            86,
+            41,
+            180,
+            68
+          ],
+          "text": "삼손",
+          "color": "302d2a",
+          "ccw": 0,
+          "style": "heavy",
+          "stretch": 1.6
+        },
+        {
+          "box": [
+            307,
+            39,
+            372,
+            58
+          ],
+          "text": "삼손",
+          "color": "302d2a",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            307,
+            58,
+            346,
+            81
+          ],
+          "text": "자외선등",
+          "color": "3b3635",
+          "ccw": 0,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": [],
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "item_electr_gasanalyzer_b": {
+      "protect": [
+        [
+          170,
+          136,
+          304,
+          216
+        ],
+        [
+          208,
+          242,
+          266,
+          267
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            217,
+            268,
+            258,
+            286
+          ],
+          "text": "공기",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            144,
+            308,
+            200,
+            348
+          ],
+          "text": "화면(조절)",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            211,
+            308,
+            266,
+            348
+          ],
+          "text": "전원·입력",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            278,
+            308,
+            333,
+            348
+          ],
+          "text": "초기화·무음",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            212,
+            371,
+            270,
+            399
+          ],
+          "text": "(전환)",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": [],
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "item_barter_electr_drill_D": {
+      "protect": [
+        [
+          74,
+          94,
+          94,
+          114
+        ],
+        [
+          426,
+          135,
+          442,
+          214
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            94,
+            92,
+            140,
+            113
+          ],
+          "text": "보르트",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "heavy"
+        },
+        {
+          "box": [
+            444,
+            137,
+            455,
+            220
+          ],
+          "text": "충전식 드릴",
+          "color": "eeeae5",
+          "ccw": 270,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": [
+          0
+        ],
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "item_barter_electr_wirelesstranmitter_d": {
+      "protect": [
+        [
+          120,
+          232,
+          160,
+          295
+        ],
+        [
+          270,
+          448,
+          366,
+          472
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            24,
+            34,
+            40,
+            73
+          ],
+          "text": "전원",
+          "color": "aaa7a5",
+          "ccw": 90,
+          "style": "bold"
+        },
+        {
+          "box": [
+            450,
+            253,
+            467,
+            276
+          ],
+          "text": "출력",
+          "color": "1a1819",
+          "ccw": 270,
+          "style": "bold"
+        },
+        {
+          "box": [
+            447,
+            372,
+            464,
+            396
+          ],
+          "text": "출력",
+          "color": "1a1819",
+          "ccw": 270,
+          "style": "bold"
+        },
+        {
+          "box": [
+            262,
+            365,
+            289,
+            375
+          ],
+          "text": "영상",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "bold",
+          "pad": 1
+        },
+        {
+          "box": [
+            298,
+            365,
+            325,
+            375
+          ],
+          "text": "영상",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "bold",
+          "pad": 1
+        },
+        {
+          "box": [
+            337,
+            365,
+            364,
+            375
+          ],
+          "text": "음성",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "bold",
+          "pad": 1
+        },
+        {
+          "box": [
+            370,
+            365,
+            397,
+            375
+          ],
+          "text": "음성",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "bold",
+          "pad": 1
+        }
+      ],
+      "channels": {
+        "alpha": [
+          0
+        ],
+        "spec": [
+          0
+        ],
+        "normal": [
+          0
+        ],
+        "specAlpha": []
+      }
+    },
+    "item_barter_electr_rfidreader_d": {
+      "protect": [
+        [
+          650,
+          0,
+          801,
+          200
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            164,
+            272,
+            394,
+            325
+          ],
+          "text": "시큐렉스",
+          "color": "413741",
+          "ccw": 0,
+          "style": "heavy",
+          "stretch": 1.5
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "item_barter_electr_flashstorage_d": {
+      "protect": [
+        [
+          0,
+          0,
+          260,
+          168
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            439,
+            173,
+            454,
+            215
+          ],
+          "text": "커비시\n랭글러",
+          "color": "eeeae5",
+          "ccw": 270,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": [],
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "item_barter_electr_virtexprocessor_d": {
+      "protect": [
+        [
+          0,
+          0,
+          260,
+          168
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            396,
+            250,
+            421,
+            326
+          ],
+          "text": "커비시\n랭글러",
+          "color": "eeeae5",
+          "ccw": 270,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "item_barter_electr_capacitors_D": {
+      "protect": [
+        [
+          230,
+          4,
+          290,
+          184
+        ],
+        [
+          157,
+          204,
+          226,
+          356
+        ],
+        [
+          155,
+          384,
+          218,
+          508
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            151,
+            3,
+            170,
+            189
+          ],
+          "text": "고용량 콘덴서 · 저임피던스",
+          "color": "c2bdbc",
+          "ccw": 270,
+          "style": "bold"
+        },
+        {
+          "box": [
+            265,
+            200,
+            282,
+            364
+          ],
+          "text": "고용량 콘덴서 · 저임피던스",
+          "color": "c2bdbc",
+          "ccw": 90,
+          "style": "bold"
+        },
+        {
+          "box": [
+            101,
+            375,
+            117,
+            511
+          ],
+          "text": "고용량 콘덴서 · 저임피던스",
+          "color": "c2bdbc",
+          "ccw": 270,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "item_barter_electr_tetriz_D": {
+      "protect": [
+        [
+          62,
+          50,
+          110,
+          170
+        ],
+        [
+          132,
+          427,
+          160,
+          461
+        ],
+        [
+          80,
+          468,
+          123,
+          480
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            74,
+            34,
+            106,
+            46
+          ],
+          "text": "슈퍼",
+          "color": "3b3635",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            8,
+            369,
+            124,
+            471
+          ],
+          "text": "브릭\n게임",
+          "color": "39383a",
+          "ccw": 0,
+          "style": "bold",
+          "angle": -34,
+          "band": [
+            102,
+            53
+          ],
+          "plate": "b3b3a8"
+        },
+        {
+          "box": [
+            131,
+            379,
+            174,
+            394
+          ],
+          "text": "회전",
+          "color": "3b3635",
+          "ccw": 0,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "item_barter_electr_gphonex_D": {
+      "protect": [
+        [
+          155,
+          354,
+          220,
+          422
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            140,
+            429,
+            240,
+            465
+          ],
+          "text": "지폰",
+          "color": "999797",
+          "ccw": 0,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": [],
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "item_barter_electr_cablemilitary_D": {
+      "protect": [
+        [
+          0,
+          300,
+          120,
+          400
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            400,
+            129,
+            452,
+            167
+          ],
+          "text": "RF 케이블",
+          "color": "878380",
+          "ccw": 0,
+          "style": "bold",
+          "angle": -151,
+          "band": [
+            52,
+            13
+          ]
+        },
+        {
+          "box": [
+            459,
+            231,
+            495,
+            283
+          ],
+          "text": "RF 케이블",
+          "color": "878380",
+          "ccw": 0,
+          "style": "bold",
+          "angle": -64,
+          "band": [
+            49,
+            14
+          ]
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": [],
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "item_barter_electr_engine_D": {
+      "protect": [
+        [
+          178,
+          60,
+          202,
+          80
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            96,
+            58,
+            134,
+            77
+          ],
+          "text": "모델",
+          "color": "666260",
+          "ccw": 0,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "item_barter_electr_lens_D": {
+      "protect": [
+        [
+          161,
+          61,
+          206,
+          74
+        ],
+        [
+          143,
+          84,
+          212,
+          94
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            106,
+            56,
+            161,
+            76
+          ],
+          "text": "닉스코어",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            96,
+            83,
+            142,
+            96
+          ],
+          "text": "AF 닉스",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "item_barter_electr_lcd_Clear_D": {
+      "protect": [
+        [
+          255,
+          183,
+          322,
+          192
+        ],
+        [
+          64,
+          100,
+          160,
+          134
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            253,
+            169,
+            379,
+            180
+          ],
+          "text": "정전식 터치 LCD 5인치",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "bold",
+          "faded": false
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": [],
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "item_barter_electr_lcd_Dirt_D": {
+      "protect": [
+        [
+          255,
+          183,
+          322,
+          192
+        ],
+        [
+          64,
+          100,
+          160,
+          134
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            253,
+            169,
+            379,
+            180
+          ],
+          "text": "정전식 터치 LCD 5인치",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "bold",
+          "faded": true
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "item_barter_electr_relay_D": {
+      "protect": [
+        [
+          48,
+          166,
+          104,
+          235
+        ],
+        [
+          155,
+          187,
+          198,
+          206
+        ],
+        [
+          30,
+          110,
+          54,
+          146
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            149,
+            164,
+            196,
+            180
+          ],
+          "text": "릴레이",
+          "color": "474747",
+          "ccw": 0,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "Item_barter_electr_components_D": {
+      "protect": [
+        [
+          10,
+          130,
+          34,
+          146
+        ],
+        [
+          12,
+          151,
+          85,
+          172
+        ],
+        [
+          36,
+          188,
+          180,
+          251
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            39,
+            131,
+            88,
+            147
+          ],
+          "text": "키안보",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "Item_barter_electr_adv_controller_D": {
+      "protect": [
+        [
+          70,
+          198,
+          136,
+          248
+        ],
+        [
+          170,
+          356,
+          242,
+          405
+        ],
+        [
+          186,
+          110,
+          214,
+          142
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            154,
+            183,
+            217,
+            206
+          ],
+          "text": "ESP 프로그",
+          "color": "eeeae5",
+          "ccw": 180,
+          "style": "bold"
+        },
+        {
+          "box": [
+            48,
+            378,
+            76,
+            396
+          ],
+          "text": "부팅",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            49,
+            484,
+            74,
+            500
+          ],
+          "text": "재설정",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            278,
+            425,
+            339,
+            441
+          ],
+          "text": "프로그램",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "Item_barter_electr_adv_amplifier_D": {
+      "protect": [
+        [
+          22,
+          115,
+          90,
+          145
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            12,
+            187,
+            49,
+            201
+          ],
+          "text": "RF 출력",
+          "color": "999284",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            12,
+            226,
+            49,
+            240
+          ],
+          "text": "RF 출력",
+          "color": "999284",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            87,
+            187,
+            124,
+            201
+          ],
+          "text": "RF 입력",
+          "color": "999284",
+          "ccw": 0,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "Item_barter_electr_adv_converter_D": {
+      "protect": [
+        [
+          134,
+          798,
+          234,
+          904
+        ],
+        [
+          748,
+          738,
+          756,
+          768
+        ],
+        [
+          799,
+          738,
+          809,
+          780
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            136,
+            909,
+            234,
+            934
+          ],
+          "text": "주의",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "heavy"
+        },
+        {
+          "box": [
+            135,
+            938,
+            233,
+            1000
+          ],
+          "text": "고전압 주의\n작업 전 주 전원과\n예비 전원을 모두\n차단하십시오",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            342,
+            590,
+            472,
+            635
+          ],
+          "text": "경고\n표면 고온 주의",
+          "color": "3b3635",
+          "ccw": 180,
+          "style": "bold"
+        },
+        {
+          "box": [
+            775,
+            726,
+            789,
+            820
+          ],
+          "text": "티파 전자",
+          "color": "1a1819",
+          "ccw": 270,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": [
+          2,
+          3
+        ],
+        "spec": [
+          2,
+          3
+        ],
+        "normal": [
+          2,
+          3
+        ],
+        "specAlpha": []
+      }
+    },
+    "Item_barter_electr_adv_ultralink_D": {
+      "protect": [
+        [
+          672,
+          238,
+          688,
+          346
+        ],
+        [
+          460,
+          888,
+          556,
+          932
+        ],
+        [
+          148,
+          174,
+          572,
+          206
+        ],
+        [
+          458,
+          260,
+          535,
+          349
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            181,
+            124,
+            506,
+            166
+          ],
+          "text": "울트라링크",
+          "color": "bab7b4",
+          "ccw": 0,
+          "style": "heavy",
+          "flip": true,
+          "stretch": 1.8
+        },
+        {
+          "box": [
+            183,
+            451,
+            502,
+            496
+          ],
+          "text": "울트라링크",
+          "color": "bab7b4",
+          "ccw": 180,
+          "style": "heavy",
+          "stretch": 1.8
+        },
+        {
+          "box": [
+            301,
+            336,
+            438,
+            366
+          ],
+          "text": "울트라링크",
+          "color": "a3a09e",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            376,
+            214,
+            444,
+            239
+          ],
+          "text": "전원",
+          "color": "aaa7a5",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            462,
+            667,
+            520,
+            830
+          ],
+          "text": "ABS 기술",
+          "color": "aaa7a5",
+          "ccw": 270,
+          "style": "heavy"
+        },
+        {
+          "box": [
+            520,
+            671,
+            548,
+            826
+          ],
+          "text": "테라그룹",
+          "color": "aaa7a5",
+          "ccw": 270,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": [],
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "Item_barter_electr_gary_zont_D": {
+      "protect": [
+        [
+          718,
+          498,
+          778,
+          530
+        ],
+        [
+          661,
+          506,
+          705,
+          534
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            653,
+            482,
+            703,
+            505
+          ],
+          "text": "개리 방산",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "bold",
+          "shear": -0.09
+        },
+        {
+          "box": [
+            633,
+            614,
+            694,
+            745
+          ],
+          "text": "개리\n방산",
+          "color": "1a1819",
+          "ccw": 270,
+          "style": "heavy"
+        },
+        {
+          "box": [
+            569,
+            812,
+            717,
+            844
+          ],
+          "text": "개리 방산\n보조 배터리",
+          "color": "aaa29a",
+          "ccw": 0,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": [
+          1,
+          2
+        ],
+        "spec": [
+          1,
+          2
+        ],
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "Item_barter_electr_cryptocopro_D": {
+      "protect": [
+        [
+          72,
+          134,
+          96,
+          262
+        ],
+        [
+          201,
+          220,
+          224,
+          263
+        ],
+        [
+          258,
+          134,
+          274,
+          262
+        ],
+        [
+          0,
+          300,
+          300,
+          460
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            0,
+            132,
+            34,
+            268
+          ],
+          "text": "주의\n정전기 방지\n취급 시 주의",
+          "color": "1a1819",
+          "ccw": 270,
+          "style": "bold"
+        },
+        {
+          "box": [
+            98,
+            132,
+            162,
+            267
+          ],
+          "text": "정보 통신 기기\n전자파 적합 등록 제품\n설치 전 설명서를 읽고\n전원을 차단하십시오",
+          "color": "3b3635",
+          "ccw": 270,
+          "style": "bold"
+        },
+        {
+          "box": [
+            163,
+            132,
+            196,
+            266
+          ],
+          "text": "이 장치는 전자파 기준을\n준수하며 유해한 간섭을\n일으켜서는 안 됩니다",
+          "color": "3b3635",
+          "ccw": 270,
+          "style": "bold"
+        },
+        {
+          "box": [
+            201,
+            132,
+            238,
+            215
+          ],
+          "text": "시험 완료\n업무용 장치",
+          "color": "3b3635",
+          "ccw": 270,
+          "style": "bold"
+        },
+        {
+          "box": [
+            319,
+            116,
+            355,
+            176
+          ],
+          "text": "리튬 3V\n바르파",
+          "color": "aaa7a5",
+          "ccw": 90,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": [
+          1,
+          2,
+          3
+        ],
+        "spec": [
+          1,
+          2,
+          3
+        ],
+        "normal": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "specAlpha": []
+      }
+    },
+    "Item_barter_electr_server_ram_D": {
+      "protect": [
+        [
+          10,
+          41,
+          190,
+          52
+        ],
+        [
+          156,
+          8,
+          265,
+          38
+        ],
+        [
+          103,
+          202,
+          171,
+          225
+        ],
+        [
+          22,
+          220,
+          94,
+          225
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            9,
+            6,
+            154,
+            39
+          ],
+          "text": "삼성 서버 메모리\nDDR5 ECC",
+          "color": "132955",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            17,
+            200,
+            100,
+            219
+          ],
+          "text": "서버 메모리 ECC",
+          "color": "132955",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            420,
+            76,
+            435,
+            116
+          ],
+          "text": "삼성",
+          "color": "eeeae5",
+          "ccw": 270,
+          "style": "bold"
+        },
+        {
+          "box": [
+            420,
+            132,
+            435,
+            170
+          ],
+          "text": "삼성",
+          "color": "eeeae5",
+          "ccw": 270,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": [
+          2,
+          3
+        ],
+        "spec": [
+          2,
+          3
+        ],
+        "normal": [
+          2,
+          3
+        ],
+        "specAlpha": []
+      }
+    },
+    "izolenta_d": {
+      "protect": [
+        [
+          0,
+          0,
+          164,
+          512
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            172,
+            0,
+            262,
+            512
+          ],
+          "text": "타르크",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "bold",
+          "angle": -45,
+          "repeat": [
+            [
+              295,
+              18,
+              350,
+              40
+            ],
+            [
+              379,
+              17,
+              434,
+              39
+            ],
+            [
+              463,
+              16,
+              518,
+              38
+            ],
+            [
+              316,
+              50,
+              371,
+              72
+            ],
+            [
+              400,
+              49,
+              455,
+              71
+            ],
+            [
+              253,
+              83,
+              308,
+              105
+            ],
+            [
+              337,
+              82,
+              392,
+              104
+            ],
+            [
+              190,
+              116,
+              245,
+              138
+            ],
+            [
+              274,
+              115,
+              329,
+              137
+            ],
+            [
+              358,
+              114,
+              413,
+              136
+            ],
+            [
+              211,
+              148,
+              266,
+              170
+            ],
+            [
+              295,
+              147,
+              350,
+              169
+            ],
+            [
+              148,
+              181,
+              203,
+              203
+            ],
+            [
+              232,
+              180,
+              287,
+              202
+            ],
+            [
+              85,
+              214,
+              140,
+              236
+            ],
+            [
+              169,
+              213,
+              224,
+              235
+            ],
+            [
+              253,
+              212,
+              308,
+              234
+            ],
+            [
+              106,
+              246,
+              161,
+              268
+            ],
+            [
+              190,
+              245,
+              245,
+              267
+            ],
+            [
+              43,
+              279,
+              98,
+              301
+            ],
+            [
+              127,
+              278,
+              182,
+              300
+            ],
+            [
+              -20,
+              312,
+              35,
+              334
+            ],
+            [
+              64,
+              311,
+              119,
+              333
+            ],
+            [
+              148,
+              310,
+              203,
+              332
+            ],
+            [
+              1,
+              344,
+              56,
+              366
+            ],
+            [
+              85,
+              343,
+              140,
+              365
+            ],
+            [
+              -62,
+              377,
+              -7,
+              399
+            ],
+            [
+              22,
+              376,
+              77,
+              398
+            ],
+            [
+              106,
+              375,
+              161,
+              397
+            ],
+            [
+              -41,
+              409,
+              14,
+              431
+            ],
+            [
+              43,
+              408,
+              98,
+              430
+            ],
+            [
+              -104,
+              442,
+              -49,
+              464
+            ],
+            [
+              -20,
+              441,
+              35,
+              463
+            ]
+          ],
+          "repeatSize": 426,
+          "plate": "ac9c80"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": [],
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "montaj_skotch_d": {
+      "protect": [
+        [
+          0,
+          0,
+          406,
+          512
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            414,
+            0,
+            508,
+            512
+          ],
+          "text": "타르크\n프리미엄",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "bold",
+          "angle": -45,
+          "repeat": [
+            [
+              432,
+              17,
+              489,
+              48
+            ],
+            [
+              362,
+              19,
+              419,
+              50
+            ],
+            [
+              292,
+              21,
+              349,
+              52
+            ],
+            [
+              362,
+              62,
+              419,
+              93
+            ],
+            [
+              292,
+              64,
+              349,
+              95
+            ],
+            [
+              222,
+              66,
+              279,
+              97
+            ],
+            [
+              362,
+              105,
+              419,
+              136
+            ],
+            [
+              292,
+              107,
+              349,
+              138
+            ],
+            [
+              222,
+              109,
+              279,
+              140
+            ],
+            [
+              291,
+              150,
+              348,
+              181
+            ],
+            [
+              221,
+              152,
+              278,
+              183
+            ],
+            [
+              151,
+              154,
+              208,
+              185
+            ],
+            [
+              291,
+              193,
+              348,
+              224
+            ],
+            [
+              221,
+              195,
+              278,
+              226
+            ],
+            [
+              151,
+              197,
+              208,
+              228
+            ],
+            [
+              221,
+              238,
+              278,
+              269
+            ],
+            [
+              151,
+              240,
+              208,
+              271
+            ],
+            [
+              81,
+              242,
+              138,
+              273
+            ],
+            [
+              150,
+              283,
+              207,
+              314
+            ],
+            [
+              80,
+              285,
+              137,
+              316
+            ],
+            [
+              10,
+              286,
+              67,
+              317
+            ],
+            [
+              150,
+              326,
+              207,
+              357
+            ],
+            [
+              80,
+              328,
+              137,
+              359
+            ],
+            [
+              10,
+              330,
+              67,
+              361
+            ],
+            [
+              80,
+              371,
+              137,
+              402
+            ],
+            [
+              10,
+              372,
+              67,
+              403
+            ],
+            [
+              -60,
+              374,
+              -3,
+              405
+            ],
+            [
+              9,
+              416,
+              66,
+              447
+            ],
+            [
+              -61,
+              417,
+              -4,
+              448
+            ],
+            [
+              -131,
+              419,
+              -74,
+              450
+            ],
+            [
+              9,
+              458,
+              66,
+              489
+            ],
+            [
+              -61,
+              460,
+              -4,
+              491
+            ],
+            [
+              -131,
+              462,
+              -74,
+              493
+            ]
+          ],
+          "repeatSize": 430,
+          "plate": "dedbd8"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": [],
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "nails_pack_DIF": {
+      "protect": [
+        [
+          403,
+          50,
+          484,
+          106
+        ],
+        [
+          131,
+          90,
+          178,
+          142
+        ],
+        [
+          131,
+          330,
+          180,
+          376
+        ],
+        [
+          398,
+          278,
+          456,
+          415
+        ],
+        [
+          130,
+          232,
+          201,
+          240
+        ],
+        [
+          130,
+          456,
+          196,
+          462
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            24,
+            81,
+            81,
+            97
+          ],
+          "text": "스탠리",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            89,
+            79,
+            111,
+            161
+          ],
+          "text": "보스티치",
+          "color": "ded7c9",
+          "ccw": 270,
+          "style": "bold"
+        },
+        {
+          "box": [
+            24,
+            193,
+            81,
+            209
+          ],
+          "text": "스탠리",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            89,
+            191,
+            111,
+            273
+          ],
+          "text": "보스티치",
+          "color": "ded7c9",
+          "ccw": 270,
+          "style": "bold"
+        },
+        {
+          "box": [
+            24,
+            309,
+            81,
+            325
+          ],
+          "text": "스탠리",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            89,
+            307,
+            111,
+            389
+          ],
+          "text": "보스티치",
+          "color": "ded7c9",
+          "ccw": 270,
+          "style": "bold"
+        },
+        {
+          "box": [
+            24,
+            415,
+            81,
+            431
+          ],
+          "text": "스탠리",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            89,
+            413,
+            111,
+            495
+          ],
+          "text": "보스티치",
+          "color": "ded7c9",
+          "ccw": 270,
+          "style": "bold"
+        },
+        {
+          "box": [
+            194,
+            82,
+            390,
+            100
+          ],
+          "text": "마감용 못 18GA",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            194,
+            100,
+            390,
+            125
+          ],
+          "text": "단단한 목재 바닥 마감용",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            196,
+            131,
+            383,
+            144
+          ],
+          "text": "보스티치 전용 못",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "bold",
+          "plate": "31292a"
+        },
+        {
+          "box": [
+            296,
+            146,
+            389,
+            158
+          ],
+          "text": "수량 1000개",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            194,
+            314,
+            390,
+            332
+          ],
+          "text": "마감용 못 18GA",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            194,
+            332,
+            390,
+            357
+          ],
+          "text": "단단한 목재 바닥 마감용",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            196,
+            363,
+            383,
+            376
+          ],
+          "text": "보스티치 전용 못",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "bold",
+          "plate": "31292a"
+        },
+        {
+          "box": [
+            296,
+            378,
+            389,
+            390
+          ],
+          "text": "수량 1000개",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            129,
+            207,
+            283,
+            224
+          ],
+          "text": "마감용 못 18GA",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            337,
+            257,
+            391,
+            274
+          ],
+          "text": "1000개",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            302,
+            215,
+            364,
+            239
+          ],
+          "text": "보스티치",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "bold",
+          "angle": -10,
+          "band": [
+            60,
+            13
+          ]
+        },
+        {
+          "box": [
+            129,
+            432,
+            283,
+            449
+          ],
+          "text": "마감용 못 18GA",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            337,
+            482,
+            391,
+            499
+          ],
+          "text": "1000개",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            302,
+            440,
+            364,
+            464
+          ],
+          "text": "보스티치",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "bold",
+          "angle": -10,
+          "band": [
+            60,
+            13
+          ]
+        },
+        {
+          "box": [
+            434,
+            202,
+            494,
+            219
+          ],
+          "text": "스탠리",
+          "color": "1a1819",
+          "ccw": 180,
+          "style": "bold"
+        },
+        {
+          "box": [
+            412,
+            226,
+            495,
+            251
+          ],
+          "text": "보스티치",
+          "color": "eeeae5",
+          "ccw": 180,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          15,
+          16,
+          19
+        ],
+        "spec": [],
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "polyurethane_foam_DIF": {
+      "protect": [
+        [
+          201,
+          445,
+          240,
+          487
+        ],
+        [
+          343,
+          432,
+          380,
+          474
+        ],
+        [
+          434,
+          169,
+          463,
+          222
+        ],
+        [
+          100,
+          0,
+          440,
+          118
+        ],
+        [
+          434,
+          172,
+          462,
+          222
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            32,
+            153,
+            78,
+            412
+          ],
+          "text": "제노모프",
+          "color": "433e39",
+          "ccw": 270,
+          "style": "heavy",
+          "plate": "d2ccc1"
+        },
+        {
+          "box": [
+            36,
+            417,
+            76,
+            498
+          ],
+          "text": "시공용\n단열 폼",
+          "color": "eeeae5",
+          "ccw": 270,
+          "style": "bold"
+        },
+        {
+          "box": [
+            85,
+            155,
+            103,
+            497
+          ],
+          "text": "폴리우레탄 단열 폼",
+          "color": "3b3635",
+          "ccw": 270,
+          "style": "bold",
+          "stretch": 2
+        },
+        {
+          "box": [
+            426,
+            234,
+            468,
+            468
+          ],
+          "text": "슈스트릴로",
+          "color": "eeeae5",
+          "ccw": 270,
+          "style": "heavy",
+          "stretch": 1.6
+        },
+        {
+          "box": [
+            469,
+            244,
+            494,
+            465
+          ],
+          "text": "폴리우레탄 단열 폼",
+          "color": "eeeae5",
+          "ccw": 270,
+          "style": "bold"
+        },
+        {
+          "box": [
+            159,
+            168,
+            240,
+            436
+          ],
+          "text": "사용 방법\n먼지와 기름을\n제거한 뒤\n용기를 흔들어\n사용하십시오.\n\n틈새를 가볍게\n채운 뒤 충분히\n굳혀 주십시오.\n\n주의 사항\n환기가 잘되는\n곳에서 작업하고\n불꽃과 열기를\n피하십시오.\n\n보관 방법\n직사광선이 없는\n시원한 곳에\n보관하십시오.",
+          "color": "d1ccc2",
+          "ccw": 0,
+          "style": "bold",
+          "scale": 0.88
+        },
+        {
+          "box": [
+            299,
+            154,
+            380,
+            422
+          ],
+          "text": "사용 방법\n먼지와 기름을\n제거한 뒤\n용기를 흔들어\n사용하십시오.\n\n틈새를 가볍게\n채운 뒤 충분히\n굳혀 주십시오.\n\n주의 사항\n환기가 잘되는\n곳에서 작업하고\n불꽃과 열기를\n피하십시오.\n\n보관 방법\n직사광선이 없는\n시원한 곳에\n보관하십시오.",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "bold",
+          "scale": 0.88
+        }
+      ],
+      "channels": {
+        "alpha": [
+          0,
+          3,
+          6
+        ],
+        "spec": [],
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "item_barter_building_screw_D": {
+      "protect": [
+        [
+          38,
+          74,
+          174,
+          111
+        ],
+        [
+          322,
+          67,
+          454,
+          111
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            79,
+            151,
+            175,
+            181
+          ],
+          "text": "나사못 세트",
+          "color": "e1e3db",
+          "ccw": 0,
+          "style": "bold",
+          "plate": "5079aa"
+        },
+        {
+          "box": [
+            326,
+            151,
+            422,
+            181
+          ],
+          "text": "나사못 세트",
+          "color": "e1e3db",
+          "ccw": 0,
+          "style": "bold",
+          "plate": "5079aa"
+        }
+      ],
+      "channels": {
+        "alpha": [],
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "item_barter_building_poxeram_D": {
+      "protect": [
+        [
+          102,
+          56,
+          157,
+          82
+        ],
+        [
+          106,
+          217,
+          149,
+          238
+        ],
+        [
+          32,
+          205,
+          50,
+          229
+        ],
+        [
+          184,
+          0,
+          256,
+          255
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            2,
+            5,
+            85,
+            202
+          ],
+          "text": "폭세람 10분",
+          "color": "921010",
+          "ccw": 90,
+          "style": "heavy",
+          "plate": "c7c1b9"
+        },
+        {
+          "box": [
+            105,
+            91,
+            151,
+            202
+          ],
+          "text": "초강력 에폭시 접착제\n두 성분을 섞어 바른 뒤\n단단히 눌러 주세요",
+          "color": "751416",
+          "ccw": 270,
+          "style": "bold"
+        },
+        {
+          "box": [
+            160,
+            36,
+            171,
+            167
+          ],
+          "text": "피부 접촉 주의 · 환기 필수",
+          "color": "751416",
+          "ccw": 270,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "tools_d": {
+      "protect": [
+        [
+          373,
+          107,
+          456,
+          114
+        ],
+        [
+          205,
+          50,
+          300,
+          95
+        ],
+        [
+          410,
+          80,
+          428,
+          93
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            387,
+            28,
+            451,
+            46
+          ],
+          "text": "줄자",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "bold",
+          "mirror": true
+        },
+        {
+          "box": [
+            380,
+            50,
+            461,
+            65
+          ],
+          "text": "건축용",
+          "color": "fce37a",
+          "ccw": 0,
+          "style": "bold",
+          "mirror": true
+        },
+        {
+          "box": [
+            396,
+            65,
+            443,
+            78
+          ],
+          "text": "자동 잠금",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "bold",
+          "mirror": true
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": [],
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "item_barter_valuable_kresalo_D": {
+      "protect": [
+        [
+          0,
+          0,
+          512,
+          380
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            118,
+            460,
+            280,
+            493
+          ],
+          "text": "데이즈루 1708",
+          "color": "4b2118",
+          "ccw": 0,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "item_barter_tools_advwrench_D": {
+      "protect": [
+        [
+          744,
+          211,
+          805,
+          283
+        ],
+        [
+          558,
+          238,
+          646,
+          239
+        ],
+        [
+          558,
+          277,
+          646,
+          279
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            550,
+            211,
+            656,
+            234
+          ],
+          "text": "데드라",
+          "color": "e4c7a6",
+          "ccw": 0,
+          "style": "bold",
+          "mirror": true
+        },
+        {
+          "box": [
+            550,
+            250,
+            656,
+            274
+          ],
+          "text": "파이프 렌치",
+          "color": "e4c7a6",
+          "ccw": 0,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "item_barter_tools_cablecutter_D": {
+      "protect": [
+        [
+          0,
+          0,
+          70,
+          300
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            121,
+            225,
+            140,
+            273
+          ],
+          "text": "크니펙스",
+          "color": "97938a",
+          "ccw": 90,
+          "style": "bold"
+        },
+        {
+          "box": [
+            162,
+            205,
+            180,
+            286
+          ],
+          "text": "강선 절단 금지",
+          "color": "99938c",
+          "ccw": 90,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "item_barter_tools_sewing_D": {
+      "protect": [
+        [
+          0,
+          0,
+          512,
+          365
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            193,
+            410,
+            480,
+            477
+          ],
+          "text": "크라사브칙",
+          "color": "d4bf9c",
+          "ccw": 0,
+          "style": "serif",
+          "stretch": 1.28
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "item_barter_tools_files_D": {
+      "protect": [
+        [
+          32,
+          40,
+          74,
+          76
+        ],
+        [
+          32,
+          83,
+          64,
+          116
+        ],
+        [
+          25,
+          265,
+          260,
+          300
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            78,
+            39,
+            256,
+            78
+          ],
+          "text": "마스터",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "heavy",
+          "stretch": 2
+        },
+        {
+          "box": [
+            72,
+            82,
+            271,
+            98
+          ],
+          "text": "정밀 줄 세트 · 5종",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            72,
+            100,
+            236,
+            118
+          ],
+          "text": "보강 손잡이 · 5종",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            32,
+            126,
+            81,
+            141
+          ],
+          "text": "5종",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "item_barter_hultafors_db5000_D": {
+      "protect": [
+        [
+          0,
+          193,
+          152,
+          233
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            39,
+            149,
+            191,
+            181
+          ],
+          "text": "브레이크스루",
+          "color": "c69c64",
+          "ccw": 0,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": [],
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "item_barter_hultafors_db5000_LOD_D": {
+      "protect": [
+        [
+          0,
+          54,
+          76,
+          94
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            29,
+            22,
+            105,
+            42
+          ],
+          "text": "브레이크스루",
+          "color": "c69c64",
+          "ccw": 180,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": [],
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "Item_barter_tools_plumber_wrench_D": {
+      "protect": [
+        [
+          30,
+          350,
+          58,
+          751
+        ],
+        [
+          153,
+          328,
+          173,
+          671
+        ],
+        [
+          327,
+          140,
+          880,
+          817
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            75,
+            263,
+            139,
+            475
+          ],
+          "text": "인섹",
+          "color": "dfd9d2",
+          "ccw": 90,
+          "style": "heavy",
+          "stretch": 1.5
+        },
+        {
+          "box": [
+            183,
+            784,
+            252,
+            1004
+          ],
+          "text": "인섹",
+          "color": "dfd9d2",
+          "ccw": 270,
+          "style": "heavy",
+          "stretch": 1.5
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "SSD_DIF": {
+      "protect": [
+        [
+          108,
+          70,
+          221,
+          82
+        ],
+        [
+          186,
+          87,
+          261,
+          113
+        ],
+        [
+          110,
+          114,
+          126,
+          124
+        ],
+        [
+          111,
+          134,
+          258,
+          146
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            406,
+            76,
+            447,
+            174
+          ],
+          "text": "삼성\n솔리드 스테이트 드라이브",
+          "color": "eeeae5",
+          "ccw": 270,
+          "style": "bold"
+        },
+        {
+          "box": [
+            108,
+            55,
+            172,
+            68
+          ],
+          "text": "삼성 SSD",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            110,
+            83,
+            181,
+            108
+          ],
+          "text": "모델 번호\n정격 전압",
+          "color": "aaa7a5",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            128,
+            116,
+            262,
+            130
+          ],
+          "text": "제품 번호 · 일련번호",
+          "color": "aaa7a5",
+          "ccw": 0,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": [],
+        "spec": [],
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "flash_card_d": {
+      "protect": [
+        [
+          281,
+          100,
+          310,
+          140
+        ],
+        [
+          433,
+          288,
+          460,
+          316
+        ],
+        [
+          50,
+          453,
+          99,
+          486
+        ],
+        [
+          265,
+          453,
+          305,
+          486
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            319,
+            66,
+            355,
+            160
+          ],
+          "text": "아이언키\n보안 저장 장치",
+          "color": "83827f",
+          "ccw": 270,
+          "style": "bold"
+        },
+        {
+          "box": [
+            401,
+            243,
+            497,
+            279
+          ],
+          "text": "아이언키\n보안 저장 장치",
+          "color": "858581",
+          "ccw": 180,
+          "style": "bold"
+        },
+        {
+          "box": [
+            38,
+            314,
+            123,
+            342
+          ],
+          "text": "슬라이더 X2",
+          "color": "eeeae5",
+          "ccw": 180,
+          "style": "bold"
+        },
+        {
+          "box": [
+            38,
+            342,
+            123,
+            357
+          ],
+          "text": "플래시 보이저",
+          "color": "cec775",
+          "ccw": 180,
+          "style": "bold"
+        },
+        {
+          "box": [
+            47,
+            423,
+            105,
+            450
+          ],
+          "text": "래피드",
+          "color": "eeeae5",
+          "ccw": 180,
+          "style": "bold"
+        },
+        {
+          "box": [
+            258,
+            423,
+            316,
+            450
+          ],
+          "text": "래피드",
+          "color": "eeeae5",
+          "ccw": 180,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": [
+          0,
+          1,
+          4,
+          5
+        ],
+        "spec": [],
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "notebook_d": {
+      "protect": [
+        [
+          167,
+          72,
+          268,
+          233
+        ],
+        [
+          277,
+          67,
+          295,
+          91
+        ],
+        [
+          132,
+          193,
+          175,
+          228
+        ],
+        [
+          169,
+          317,
+          248,
+          373
+        ],
+        [
+          216,
+          414,
+          291,
+          461
+        ],
+        [
+          452,
+          304,
+          467,
+          336
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            47,
+            67,
+            119,
+            187
+          ],
+          "text": "라다\n칼리나 II",
+          "color": "eeeae5",
+          "ccw": 270,
+          "style": "heavy"
+        },
+        {
+          "box": [
+            88,
+            193,
+            130,
+            233
+          ],
+          "text": "정비\n안내",
+          "color": "eeeae5",
+          "ccw": 270,
+          "style": "bold"
+        },
+        {
+          "box": [
+            60,
+            245,
+            293,
+            285
+          ],
+          "text": "라다 칼리나 II",
+          "color": "dedede",
+          "ccw": 0,
+          "style": "heavy",
+          "stretch": 1.6
+        },
+        {
+          "box": [
+            49,
+            293,
+            120,
+            402
+          ],
+          "text": "내 차를 위한\n자가 정비 안내\n점검부터 수리까지",
+          "color": "eeeae5",
+          "ccw": 270,
+          "style": "bold"
+        },
+        {
+          "box": [
+            254,
+            299,
+            299,
+            401
+          ],
+          "text": "초보 운전자를\n위한 실전 안내서",
+          "color": "1a1819",
+          "ccw": 270,
+          "style": "bold"
+        },
+        {
+          "box": [
+            47,
+            410,
+            181,
+            466
+          ],
+          "text": "라다\n칼리나 II",
+          "color": "eeeae5",
+          "ccw": 180,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": [],
+        "spec": [],
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "zheton_army_d": {
+      "protect": [
+        [
+          72,
+          148,
+          410,
+          223
+        ],
+        [
+          100,
+          404,
+          251,
+          425
+        ],
+        [
+          275,
+          311,
+          327,
+          389
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            84,
+            24,
+            376,
+            102
+          ],
+          "text": "러시아 연방군",
+          "color": "343235",
+          "ccw": 0,
+          "style": "bold",
+          "stretch": 1.12,
+          "relief": "stamp",
+          "scale": 0.9
+        },
+        {
+          "box": [
+            95,
+            284,
+            277,
+            359
+          ],
+          "text": "브라운 찰스\n윌리엄",
+          "color": "464348",
+          "ccw": 0,
+          "style": "bold",
+          "align": "left",
+          "relief": "stamp",
+          "scale": 0.9,
+          "stretch": 1.12
+        },
+        {
+          "box": [
+            94,
+            359,
+            210,
+            395
+          ],
+          "text": "미 해군",
+          "color": "464348",
+          "ccw": 0,
+          "style": "bold",
+          "align": "left",
+          "relief": "stamp",
+          "scale": 0.9,
+          "stretch": 1.12
+        },
+        {
+          "box": [
+            96,
+            432,
+            295,
+            469
+          ],
+          "text": "B형 양성 · 알레르기 없음",
+          "color": "464348",
+          "ccw": 0,
+          "style": "bold",
+          "align": "left",
+          "relief": "stamp",
+          "scale": 0.9,
+          "stretch": 1.12
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": [],
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "dogtag_t2_d": {
+      "protect": [
+        [
+          72,
+          148,
+          410,
+          223
+        ],
+        [
+          100,
+          404,
+          251,
+          425
+        ],
+        [
+          275,
+          311,
+          327,
+          389
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            84,
+            24,
+            376,
+            102
+          ],
+          "text": "러시아 연방군",
+          "color": "343235",
+          "ccw": 0,
+          "style": "bold",
+          "stretch": 1.12,
+          "relief": "stamp",
+          "scale": 0.9
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "Item_barter_dogtags_eod_D": {
+      "protect": [
+        [
+          320,
+          451,
+          1252,
+          810
+        ],
+        [
+          1130,
+          1240,
+          1590,
+          1710
+        ],
+        [
+          390,
+          1631,
+          1020,
+          1740
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            335,
+            145,
+            1300,
+            384
+          ],
+          "text": "러시아 연방군",
+          "color": "201d20",
+          "ccw": 0,
+          "style": "bold",
+          "stretch": 1.12,
+          "relief": "stamp",
+          "scale": 0.9
+        },
+        {
+          "box": [
+            370,
+            1154,
+            1090,
+            1454
+          ],
+          "text": "브라운 찰스\n윌리엄",
+          "color": "201d20",
+          "ccw": 0,
+          "style": "heavy",
+          "align": "left",
+          "pad": 18,
+          "relief": "stamp",
+          "scale": 0.9,
+          "stretch": 1.12
+        },
+        {
+          "box": [
+            370,
+            1456,
+            825,
+            1605
+          ],
+          "text": "미 해군",
+          "color": "201d20",
+          "ccw": 0,
+          "style": "heavy",
+          "align": "left",
+          "pad": 18,
+          "relief": "stamp",
+          "scale": 0.9,
+          "stretch": 1.12
+        },
+        {
+          "box": [
+            370,
+            1753,
+            1100,
+            1906
+          ],
+          "text": "B형 양성 · 알레르기 없음",
+          "color": "201d20",
+          "ccw": 0,
+          "style": "bold",
+          "align": "left",
+          "pad": 18,
+          "relief": "stamp",
+          "scale": 0.9,
+          "stretch": 1.12
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "Item_barter_dogtags_tue_D": {
+      "protect": [
+        [
+          320,
+          451,
+          1252,
+          810
+        ],
+        [
+          1130,
+          1240,
+          1590,
+          1710
+        ],
+        [
+          390,
+          1631,
+          1020,
+          1740
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            335,
+            145,
+            1300,
+            384
+          ],
+          "text": "러시아 연방군",
+          "color": "201d20",
+          "ccw": 0,
+          "style": "bold",
+          "stretch": 1.12,
+          "relief": "stamp",
+          "scale": 0.9
+        },
+        {
+          "box": [
+            370,
+            1154,
+            1090,
+            1454
+          ],
+          "text": "브라운 찰스\n윌리엄",
+          "color": "201d20",
+          "ccw": 0,
+          "style": "heavy",
+          "align": "left",
+          "pad": 18,
+          "relief": "stamp",
+          "scale": 0.9,
+          "stretch": 1.12
+        },
+        {
+          "box": [
+            370,
+            1456,
+            825,
+            1605
+          ],
+          "text": "미 해군",
+          "color": "201d20",
+          "ccw": 0,
+          "style": "heavy",
+          "align": "left",
+          "pad": 18,
+          "relief": "stamp",
+          "scale": 0.9,
+          "stretch": 1.12
+        },
+        {
+          "box": [
+            370,
+            1753,
+            1100,
+            1906
+          ],
+          "text": "B형 양성 · 알레르기 없음",
+          "color": "201d20",
+          "ccw": 0,
+          "style": "bold",
+          "align": "left",
+          "pad": 18,
+          "relief": "stamp",
+          "scale": 0.9,
+          "stretch": 1.12
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "item_barter_info_securedtape_D": {
+      "protect": [
+        [
+          201,
+          376,
+          224,
+          463
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            212,
+            215,
+            224,
+            282
+          ],
+          "text": "보안 데이터",
+          "color": "eeeae5",
+          "ccw": 90,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": [],
+        "spec": [],
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "item_info_book_bakeezy_D": {
+      "protect": [
+        [
+          41,
+          714,
+          416,
+          930
+        ],
+        [
+          610,
+          327,
+          812,
+          514
+        ],
+        [
+          48,
+          205,
+          88,
+          245
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            121,
+            207,
+            405,
+            256
+          ],
+          "text": "메타 레시피",
+          "color": "b0a99d",
+          "ccw": 0,
+          "style": "serif"
+        },
+        {
+          "box": [
+            493,
+            205,
+            699,
+            258
+          ],
+          "text": "베이크이지",
+          "color": "952827",
+          "ccw": 0,
+          "style": "serif"
+        },
+        {
+          "box": [
+            47,
+            364,
+            411,
+            593
+          ],
+          "text": "베이크\n이지",
+          "color": "a61e22",
+          "ccw": 0,
+          "style": "serif",
+          "plate": "c7c2be"
+        },
+        {
+          "box": [
+            49,
+            594,
+            411,
+            638
+          ],
+          "text": "메타 레시피",
+          "color": "242225",
+          "ccw": 0,
+          "style": "serif"
+        },
+        {
+          "box": [
+            161,
+            642,
+            407,
+            703
+          ],
+          "text": "초보 플레이어를 위한\n저렴하고 간편한 요리 101가지",
+          "color": "434046",
+          "ccw": 0,
+          "style": "bold",
+          "align": "right",
+          "keyInk": "dark"
+        },
+        {
+          "box": [
+            491,
+            562,
+            917,
+            990
+          ],
+          "text": "새로운 걸 알려 드리고 함께 웃는 재미로\n방송하는 베이크이지입니다. 예전에는 여러\n슈팅 게임에서 준프로로 활약했고 요즘은\n주로 이스케이프 프롬 타르코프를 합니다.\n\n타르코프 공식 홈페이지 순위표에서\n다섯 손가락 안에 들기도 했죠. 트위치에서\n자주 생방송을 하니 언제든 놀러 오세요.\n궁금한 건 무엇이든 물어보셔도 좋습니다.\n\n트위치와 유튜브 구독도 잊지 마세요.\n인스타그램과 트위터, 디스코드에서도\n만나요! :)",
+          "color": "b4ac97",
+          "ccw": 0,
+          "style": "bold",
+          "align": "left",
+          "stretch": 1,
+          "keyInk": "light",
+          "scale": 0.84
+        }
+      ],
+      "channels": {
+        "alpha": [
+          0,
+          5
+        ],
+        "spec": [
+          0,
+          5
+        ],
+        "normal": [
+          0,
+          1,
+          5
+        ],
+        "specAlpha": []
+      }
+    },
+    "item_barter_info_maps_D": {
+      "protect": [
+        [
+          0,
+          22,
+          206,
+          234
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            0,
+            240,
+            90,
+            257
+          ],
+          "text": "해안 지대",
+          "color": "3b3635",
+          "ccw": 180,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": [],
+        "spec": [],
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "item_barter_info_militaryflash_D": {
+      "protect": [
+        [
+          116,
+          97,
+          124,
+          187
+        ],
+        [
+          172,
+          97,
+          180,
+          187
+        ],
+        [
+          91,
+          141,
+          101,
+          183
+        ],
+        [
+          160,
+          131,
+          168,
+          156
+        ],
+        [
+          93,
+          139,
+          98,
+          186
+        ],
+        [
+          163,
+          129,
+          167,
+          153
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            90,
+            218,
+            103,
+            248
+          ],
+          "text": "품번",
+          "color": "eeeae5",
+          "ccw": 270,
+          "style": "bold"
+        },
+        {
+          "box": [
+            104,
+            194,
+            115,
+            249
+          ],
+          "text": "일련번호",
+          "color": "eeeae5",
+          "ccw": 270,
+          "style": "bold"
+        },
+        {
+          "box": [
+            116,
+            194,
+            129,
+            249
+          ],
+          "text": "바코드",
+          "color": "eeeae5",
+          "ccw": 270,
+          "style": "bold"
+        },
+        {
+          "box": [
+            158,
+            193,
+            171,
+            249
+          ],
+          "text": "일련번호",
+          "color": "eeeae5",
+          "ccw": 270,
+          "style": "bold"
+        },
+        {
+          "box": [
+            172,
+            194,
+            184,
+            249
+          ],
+          "text": "바코드",
+          "color": "eeeae5",
+          "ccw": 270,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": [],
+        "spec": [],
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "Item_barter_info_tgdocs_D": {
+      "protect": [
+        [
+          550,
+          112,
+          603,
+          180
+        ],
+        [
+          270,
+          415,
+          291,
+          436
+        ],
+        [
+          710,
+          0,
+          1024,
+          512
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            441,
+            128,
+            545,
+            148
+          ],
+          "text": "테라그룹",
+          "color": "d2d1cf",
+          "ccw": 180,
+          "style": "bold"
+        },
+        {
+          "box": [
+            441,
+            148,
+            545,
+            191
+          ],
+          "text": "SBV",
+          "color": "d2d1cf",
+          "ccw": 180,
+          "style": "bold"
+        },
+        {
+          "box": [
+            51,
+            405,
+            264,
+            448
+          ],
+          "text": "테라그룹",
+          "color": "d2d1cf",
+          "ccw": 180,
+          "style": "bold",
+          "stretch": 1.6
+        }
+      ],
+      "channels": {
+        "alpha": [],
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "Item_barter_info_book_circuits_D": {
+      "protect": [
+        [
+          760,
+          190,
+          958,
+          267
+        ],
+        [
+          269,
+          912,
+          298,
+          938
+        ],
+        [
+          39,
+          348,
+          56,
+          931
+        ],
+        [
+          128,
+          435,
+          355,
+          460
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            135,
+            198,
+            613,
+            256
+          ],
+          "text": "탄소 범용 마이크로칩",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "bold",
+          "stretch": 1.3,
+          "keyInk": "light"
+        },
+        {
+          "box": [
+            68,
+            320,
+            309,
+            354
+          ],
+          "text": "슈퍼 하이퍼 메가 디스플레이 32",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "bold",
+          "align": "left"
+        },
+        {
+          "box": [
+            68,
+            472,
+            256,
+            508
+          ],
+          "text": "엘렌 골로바치",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "bold",
+          "align": "left"
+        },
+        {
+          "box": [
+            66,
+            526,
+            312,
+            728
+          ],
+          "text": "탄소 범용\n마이크로칩",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "bold",
+          "align": "left",
+          "keyInk": "light"
+        },
+        {
+          "box": [
+            69,
+            794,
+            204,
+            830
+          ],
+          "text": "축약판",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "serif"
+        },
+        {
+          "box": [
+            302,
+            906,
+            432,
+            948
+          ],
+          "text": "어텀마이저",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "serif"
+        },
+        {
+          "box": [
+            485,
+            482,
+            940,
+            989
+          ],
+          "text": "이 책은 프린터 소모품을 다시 쓸 수 있게\n해 주는 범용 칩을 소개한다. 칩 본체에는\n둥근 홈이 파여 있어 윗덮개를 끼웠다가\n필요할 때 손쉽게 분리할 수 있다.\n\n본체 안쪽에는 큰 공간이 하나 있다.\n바닥을 여러 군데 더 깊이 파서 작은\n공간을 여럿 만들었다.\n\n큰 공간에는 젤라틴을 채운다. 작은 공간에는\n은 섬유와 면섬유, 전분, 염화 칼륨 결정,\n탄산 칼슘, 살리신, 구연산 철 암모늄 나트륨,\n콜산염 등을 각각 따로 넣는다.\n\n그 밖에도 온갖 난해한 용어가 가득하다.",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "bold",
+          "align": "left",
+          "stretch": 1,
+          "keyInk": "light",
+          "scale": 0.86
+        }
+      ],
+      "channels": {
+        "alpha": [
+          0,
+          6
+        ],
+        "spec": [
+          0,
+          6
+        ],
+        "normal": [
+          0,
+          6
+        ],
+        "specAlpha": []
+      }
+    },
+    "Item_barter_info_book_ematerials_D": {
+      "protect": [
+        [
+          31,
+          347,
+          102,
+          365
+        ],
+        [
+          40,
+          512,
+          431,
+          919
+        ],
+        [
+          765,
+          182,
+          914,
+          268
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            69,
+            204,
+            609,
+            253
+          ],
+          "text": "첨단 전자 공학 소재",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "heavy",
+          "stretch": 1.65
+        },
+        {
+          "box": [
+            126,
+            332,
+            435,
+            389
+          ],
+          "text": "첨단",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "heavy",
+          "align": "right"
+        },
+        {
+          "box": [
+            129,
+            390,
+            435,
+            439
+          ],
+          "text": "전자 공학",
+          "color": "a2cbd0",
+          "ccw": 0,
+          "style": "bold",
+          "align": "right",
+          "plate": "333230"
+        },
+        {
+          "box": [
+            268,
+            440,
+            435,
+            494
+          ],
+          "text": "소재",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "heavy",
+          "align": "right"
+        },
+        {
+          "box": [
+            66,
+            925,
+            161,
+            962
+          ],
+          "text": "오이출판",
+          "color": "fff9e8",
+          "ccw": 0,
+          "style": "bold",
+          "keyInk": "white"
+        },
+        {
+          "box": [
+            501,
+            406,
+            913,
+            876
+          ],
+          "text": "페펜은 표면이 원자 수준에서 매끄럽고\n깨끗해 4차원 반도체의 전기 접점에\n적합하다. 페르미 준위 고정 효과가 줄고\n정전기 도핑으로 접점의 일함수를\n조절하기도 쉽다. 특히 화학적으로 안정되고\n다른 물질이 잘 스며들지 않아 접점의\n열화를 막는 완충층으로도 탁월하다.\n\n하지만 반도체 채널에 보호막을 입히려면\n채널보다 저항이 큰 물질이 필요하다.\n순수한 페펜은 전기가 너무 잘 통해\n보호막으로 쓸 수 없다.\n\n이하 어쩌고저쩌고.",
+          "color": "f2e5d8",
+          "ccw": 0,
+          "style": "bold",
+          "align": "left",
+          "stretch": 1,
+          "keyInk": "light",
+          "scale": 0.86
+        }
+      ],
+      "channels": {
+        "alpha": [
+          0,
+          5
+        ],
+        "spec": [
+          0,
+          5
+        ],
+        "normal": [
+          0,
+          5
+        ],
+        "specAlpha": []
+      }
+    },
+    "Item_barter_tarko_Bear_02_D": {
+      "protect": [
+        [
+          337,
+          706,
+          418,
+          799
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            422,
+            611,
+            481,
+            873
+          ],
+          "text": "베어\n민간 군사 기업",
+          "color": "999390",
+          "ccw": 270,
+          "style": "heavy"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "item_barter_tarko_Usec_02_D": {
+      "protect": [
+        [
+          0,
+          0,
+          480,
+          780
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            551,
+            882,
+            693,
+            948
+          ],
+          "text": "유섹",
+          "color": "3b3635",
+          "ccw": 0,
+          "style": "heavy",
+          "angle": 171,
+          "band": [
+            136,
+            45
+          ]
+        },
+        {
+          "box": [
+            895,
+            302,
+            943,
+            620
+          ],
+          "text": "펠터",
+          "color": "55595b",
+          "ccw": 270,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "Item_barter_tarko_Scav_02_D": {
+      "protect": [
+        [
+          225,
+          250,
+          380,
+          458
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            105,
+            222,
+            181,
+            380
+          ],
+          "text": "사후 세계",
+          "color": "937826",
+          "ccw": 0,
+          "style": "pen",
+          "angle": -100,
+          "band": [
+            151,
+            50
+          ]
+        },
+        {
+          "box": [
+            582,
+            23,
+            694,
+            153
+          ],
+          "text": "사후 세계",
+          "color": "937826",
+          "ccw": 0,
+          "style": "pen",
+          "angle": 54,
+          "band": [
+            127,
+            45
+          ]
+        }
+      ],
+      "channels": {
+        "alpha": [],
+        "spec": [],
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "Item_barter_tarko_Scav_03_D": {
+      "protect": [
+        [
+          191,
+          100,
+          800,
+          502
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            58,
+            748,
+            92,
+            802
+          ],
+          "text": "이데아",
+          "color": "9f9d79",
+          "ccw": 0,
+          "style": "bold",
+          "angle": 112,
+          "band": [
+            50,
+            16
+          ]
+        },
+        {
+          "box": [
+            42,
+            853,
+            84,
+            905
+          ],
+          "text": "이데아",
+          "color": "9f9d79",
+          "ccw": 0,
+          "style": "bold",
+          "angle": 58,
+          "band": [
+            50,
+            16
+          ]
+        },
+        {
+          "box": [
+            101,
+            773,
+            119,
+            823
+          ],
+          "text": "이데아",
+          "color": "9f9d79",
+          "ccw": 0,
+          "style": "bold",
+          "angle": -90,
+          "band": [
+            50,
+            16
+          ]
+        },
+        {
+          "box": [
+            101,
+            891,
+            119,
+            941
+          ],
+          "text": "이데아",
+          "color": "9f9d79",
+          "ccw": 0,
+          "style": "bold",
+          "angle": -90,
+          "band": [
+            50,
+            16
+          ]
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "Item_barter_tarko_Killa_D": {
+      "protect": [
+        [
+          1655,
+          530,
+          1800,
+          1090
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            1829,
+            644,
+            1888,
+            804
+          ],
+          "text": "킬라",
+          "color": "eeeae5",
+          "ccw": 90,
+          "style": "heavy"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "Item_barter_tarko_Tagilla_D": {
+      "protect": [
+        [
+          593,
+          1488,
+          672,
+          1680
+        ],
+        [
+          463,
+          1506,
+          570,
+          1630
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            678,
+            1460,
+            767,
+            1730
+          ],
+          "text": "죽여라",
+          "color": "ddd8d2",
+          "ccw": 270,
+          "style": "heavy",
+          "faded": true
+        },
+        {
+          "box": [
+            407,
+            548,
+            589,
+            718
+          ],
+          "text": "러시아",
+          "color": "c79959",
+          "ccw": 0,
+          "style": "heavy",
+          "angle": -144,
+          "band": [
+            154,
+            97
+          ]
+        }
+      ],
+      "channels": {
+        "alpha": [
+          0
+        ],
+        "spec": "all",
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "item_quest_Parcel_D": {
+      "protect": [
+        [
+          251,
+          239,
+          356,
+          257
+        ],
+        [
+          269,
+          157,
+          330,
+          166
+        ],
+        [
+          62,
+          113,
+          141,
+          135
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            84,
+            151,
+            159,
+            170
+          ],
+          "text": "세관 신고서",
+          "color": "3b3635",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            85,
+            212,
+            150,
+            228
+          ],
+          "text": "부품",
+          "color": "132955",
+          "ccw": 0,
+          "style": "pen",
+          "align": "left"
+        },
+        {
+          "box": [
+            225,
+            156,
+            263,
+            169
+          ],
+          "text": "등기 번호",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            241,
+            191,
+            359,
+            220
+          ],
+          "text": "러시아 노르빈스크주 타르코프\n제2 터미널 26창고 8구역",
+          "color": "3b3635",
+          "ccw": 0,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": [],
+        "spec": [],
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "keys_d": {
+      "protect": [
+        [
+          80,
+          0,
+          173,
+          131
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            29,
+            37,
+            71,
+            54
+          ],
+          "text": "오펙스",
+          "color": "777575",
+          "ccw": 0,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": [],
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "item_barter_info_labrys_D": {
+      "protect": [
+        [
+          10,
+          244,
+          21,
+          494
+        ],
+        [
+          36,
+          493,
+          310,
+          499
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            30,
+            368,
+            309,
+            447
+          ],
+          "text": "라브리스",
+          "color": "8c7941",
+          "ccw": 180,
+          "style": "serif",
+          "stretch": 1.5
+        },
+        {
+          "box": [
+            83,
+            302,
+            251,
+            360
+          ],
+          "text": "건설 및 물류",
+          "color": "8c7941",
+          "ccw": 180,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "Item_barter_dogtags_prestige_01_D": {
+      "protect": [
+        [
+          43,
+          388,
+          300,
+          449
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            42,
+            365,
+            302,
+            382
+          ],
+          "text": "B형 양성 · 알레르기 없음",
+          "color": "778556",
+          "ccw": 180,
+          "style": "bold",
+          "plate": "181917"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "Item_barter_dogtags_PrestigePVE_01_D": {
+      "protect": [
+        [
+          43,
+          388,
+          300,
+          449
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            42,
+            365,
+            302,
+            382
+          ],
+          "text": "B형 양성 · 알레르기 없음",
+          "color": "778556",
+          "ccw": 180,
+          "style": "bold",
+          "plate": "181917"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "Item_barter_dogtags_prestige_02_D": {
+      "protect": [
+        [
+          82,
+          146,
+          168,
+          452
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            174,
+            143,
+            195,
+            455
+          ],
+          "text": "B형 양성 · 알레르기 없음",
+          "color": "1a1819",
+          "ccw": 270,
+          "style": "bold",
+          "plate": "b2b2b2"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "Item_barter_dogtags_PrestigePVE_02_D": {
+      "protect": [
+        [
+          82,
+          146,
+          168,
+          452
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            174,
+            143,
+            195,
+            455
+          ],
+          "text": "B형 양성 · 알레르기 없음",
+          "color": "1a1819",
+          "ccw": 270,
+          "style": "bold",
+          "plate": "b2b2b2"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "Item_barter_dogtags_prestige_03_D": {
+      "protect": [
+        [
+          328,
+          146,
+          412,
+          452
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            420,
+            143,
+            441,
+            455
+          ],
+          "text": "B형 양성 · 알레르기 없음",
+          "color": "d6b768",
+          "ccw": 270,
+          "style": "bold",
+          "plate": "191714"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "Item_barter_dogtags_PrestigePVE_03_D": {
+      "protect": [
+        [
+          328,
+          146,
+          412,
+          452
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            420,
+            143,
+            441,
+            455
+          ],
+          "text": "B형 양성 · 알레르기 없음",
+          "color": "d6b768",
+          "ccw": 270,
+          "style": "bold",
+          "plate": "191714"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "Item_barter_dogtags_prestige_04_D": {
+      "protect": [
+        [
+          65,
+          356,
+          340,
+          431
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            65,
+            330,
+            340,
+            349
+          ],
+          "text": "B형 양성 · 알레르기 없음",
+          "color": "919093",
+          "ccw": 180,
+          "style": "bold",
+          "plate": "242322"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "Item_barter_dogtags_PrestigePVE_04_D": {
+      "protect": [
+        [
+          65,
+          356,
+          340,
+          431
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            65,
+            330,
+            340,
+            349
+          ],
+          "text": "B형 양성 · 알레르기 없음",
+          "color": "919093",
+          "ccw": 180,
+          "style": "bold",
+          "plate": "242322"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "Item_barter_dogtags_prestige_05_D": {
+      "protect": [
+        [
+          65,
+          362,
+          340,
+          436
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            65,
+            336,
+            340,
+            355
+          ],
+          "text": "B형 양성 · 알레르기 없음",
+          "color": "e0c076",
+          "ccw": 180,
+          "style": "bold",
+          "plate": "242322"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "Item_barter_dogtags_PrestigePVE_05_D": {
+      "protect": [
+        [
+          65,
+          362,
+          340,
+          436
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            65,
+            336,
+            340,
+            355
+          ],
+          "text": "B형 양성 · 알레르기 없음",
+          "color": "e0c076",
+          "ccw": 180,
+          "style": "bold",
+          "plate": "242322"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "Item_barter_dogtags_preorder_01_D": {
+      "protect": [
+        [
+          79,
+          340,
+          349,
+          426
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            77,
+            432,
+            352,
+            454
+          ],
+          "text": "B형 양성 · 알레르기 없음",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "bold",
+          "plate": "b4bdc3"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "Item_barter_dogtags_preorder_02_D": {
+      "protect": [
+        [
+          180,
+          88,
+          365,
+          164
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            200,
+            61,
+            369,
+            82
+          ],
+          "text": "B형 양성 · 알레르기 없음",
+          "color": "a09e9d",
+          "ccw": 180,
+          "style": "bold",
+          "plate": "302d2b"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "Item_barter_dogtags_double_D": {
+      "protect": [
+        [
+          48,
+          410,
+          312,
+          455
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            48,
+            311,
+            315,
+            331
+          ],
+          "text": "B형 양성 · 알레르기 없음",
+          "color": "292625",
+          "ccw": 0,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "Item_barter_dogtags_story_01_and_survived_D": {
+      "protect": [
+        [
+          9,
+          270,
+          224,
+          478
+        ],
+        [
+          400,
+          360,
+          437,
+          402
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            297,
+            285,
+            383,
+            483
+          ],
+          "text": "...그리고\n살아남았다",
+          "color": "a19989",
+          "ccw": 90,
+          "style": "heavy"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "Item_barter_dogtags_story_02_in_the_darkness_D": {
+      "protect": [
+        [
+          105,
+          289,
+          330,
+          473
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            336,
+            289,
+            406,
+            494
+          ],
+          "text": "어둠 속으로\n떨어지다",
+          "color": "1a1819",
+          "ccw": 270,
+          "style": "pen"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "Item_barter_dogtags_story_03_didnt_escape_from_yourself_D": {
+      "protect": [
+        [
+          118,
+          275,
+          332,
+          485
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            335,
+            309,
+            402,
+            451
+          ],
+          "text": "자신에게선",
+          "color": "1a1819",
+          "ccw": 90,
+          "style": "pen",
+          "plate": "51535a"
+        },
+        {
+          "box": [
+            26,
+            309,
+            112,
+            468
+          ],
+          "text": "도망치지/못했다",
+          "color": "1a1819",
+          "ccw": 90,
+          "style": "pen",
+          "plate": "51535a"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "Item_barter_dogtags_story_04_for_humanity_D": {
+      "protect": [
+        [
+          78,
+          0,
+          364,
+          197
+        ],
+        [
+          13,
+          276,
+          433,
+          506
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            61,
+            200,
+            391,
+            238
+          ],
+          "text": "...인류를 위하여",
+          "color": "e3a66d",
+          "ccw": 0,
+          "style": "heavy",
+          "outline": "301e15",
+          "stretch": 1.67
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "Item_barter_dogtags_square_D": {
+      "protect": [
+        [
+          80,
+          94,
+          114,
+          132
+        ],
+        [
+          385,
+          110,
+          424,
+          145
+        ],
+        [
+          130,
+          185,
+          180,
+          208
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            287,
+            141,
+            421,
+            245
+          ],
+          "text": "타르코프",
+          "color": "101012",
+          "ccw": 0,
+          "style": "bold",
+          "angle": -149,
+          "band": [
+            129,
+            43
+          ]
+        },
+        {
+          "box": [
+            49,
+            115,
+            221,
+            227
+          ],
+          "text": "B형 양성 · 알레르기 없음",
+          "color": "8e8373",
+          "ccw": 0,
+          "style": "bold",
+          "angle": -31,
+          "band": [
+            190,
+            16
+          ]
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "Item_barter_dogtags_melted_D": {
+      "protect": [
+        [
+          123,
+          220,
+          397,
+          278
+        ],
+        [
+          150,
+          372,
+          428,
+          451
+        ],
+        [
+          114,
+          327,
+          218,
+          376
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            182,
+            143,
+            428,
+            207
+          ],
+          "text": "타르코프",
+          "color": "928f89",
+          "ccw": 0,
+          "style": "heavy"
+        },
+        {
+          "box": [
+            243,
+            345,
+            430,
+            365
+          ],
+          "text": "B형 양성 · 알레르기 없음",
+          "color": "3b3635",
+          "ccw": 180,
+          "style": "bold",
+          "plate": "868482",
+          "mirror": false,
+          "flip": false
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "Item_barter_tarko_tank_D": {
+      "protect": [
+        [
+          10,
+          0,
+          500,
+          270
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            67,
+            385,
+            94,
+            478
+          ],
+          "text": "타르뱅크",
+          "color": "132955",
+          "ccw": 90,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": [],
+        "spec": [],
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "Item_barter_tarko_elvisvista_D": {
+      "protect": [
+        [
+          802,
+          236,
+          876,
+          373
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            791,
+            375,
+            909,
+            411
+          ],
+          "text": "엘비스비스타",
+          "color": "aaa7a5",
+          "ccw": 180,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "Item_container_arena_battlepass_s2_D": {
+      "protect": [
+        [
+          1690,
+          369,
+          1745,
+          396
+        ],
+        [
+          1801,
+          373,
+          1841,
+          381
+        ],
+        [
+          1912,
+          376,
+          1950,
+          398
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            1749,
+            347,
+            1889,
+            371
+          ],
+          "text": "개전의 명분",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            1712,
+            398,
+            1925,
+            434
+          ],
+          "text": "시즌 2",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "heavy"
+        },
+        {
+          "box": [
+            1736,
+            450,
+            1903,
+            485
+          ],
+          "text": "시즌 우승자에게\n챔피언에게 바칩니다",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "Item_barter_info_diskette_D": {
+      "protect": [
+        [
+          49,
+          25,
+          151,
+          78
+        ],
+        [
+          310,
+          129,
+          421,
+          171
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            42,
+            194,
+            194,
+            240
+          ],
+          "text": "타르코프 헬프",
+          "color": "107b6a",
+          "ccw": 0,
+          "style": "pen"
+        }
+      ],
+      "channels": {
+        "alpha": [],
+        "spec": [],
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "Item_container_arena_battlepass_s3_BEAR_D": {
+      "protect": [
+        [
+          467,
+          202,
+          505,
+          234
+        ],
+        [
+          438,
+          266,
+          554,
+          304
+        ],
+        [
+          477,
+          324,
+          598,
+          425
+        ],
+        [
+          0,
+          330,
+          304,
+          595
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            534,
+            447,
+            663,
+            484
+          ],
+          "text": "시즌 3",
+          "color": "363639",
+          "ccw": 180,
+          "style": "pen"
+        },
+        {
+          "box": [
+            534,
+            982,
+            663,
+            1019
+          ],
+          "text": "시즌 3",
+          "color": "363639",
+          "ccw": 180,
+          "style": "pen"
+        },
+        {
+          "box": [
+            513,
+            191,
+            602,
+            217
+          ],
+          "text": "위험",
+          "color": "d8dfde",
+          "ccw": 0,
+          "style": "bold",
+          "align": "left"
+        },
+        {
+          "box": [
+            513,
+            217,
+            602,
+            249
+          ],
+          "text": "오염 물질\n접촉 금지",
+          "color": "d8dfde",
+          "ccw": 0,
+          "style": "bold",
+          "align": "left"
+        },
+        {
+          "box": [
+            859,
+            642,
+            987,
+            770
+          ],
+          "text": "베어",
+          "color": "bf5556",
+          "ccw": 0,
+          "style": "heavy",
+          "angle": 45,
+          "band": [
+            145,
+            34
+          ],
+          "keyInk": "red"
+        }
+      ],
+      "channels": {
+        "alpha": [
+          0,
+          1
+        ],
+        "spec": [
+          0,
+          1
+        ],
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "Item_container_arena_battlepass_s3_USEC_D": {
+      "protect": [
+        [
+          467,
+          202,
+          505,
+          234
+        ],
+        [
+          438,
+          266,
+          554,
+          304
+        ],
+        [
+          477,
+          324,
+          598,
+          425
+        ],
+        [
+          0,
+          330,
+          304,
+          595
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            534,
+            447,
+            663,
+            484
+          ],
+          "text": "시즌 3",
+          "color": "363639",
+          "ccw": 180,
+          "style": "pen"
+        },
+        {
+          "box": [
+            534,
+            982,
+            663,
+            1019
+          ],
+          "text": "시즌 3",
+          "color": "363639",
+          "ccw": 180,
+          "style": "pen"
+        },
+        {
+          "box": [
+            513,
+            191,
+            602,
+            217
+          ],
+          "text": "위험",
+          "color": "344650",
+          "ccw": 0,
+          "style": "bold",
+          "align": "left"
+        },
+        {
+          "box": [
+            513,
+            217,
+            602,
+            249
+          ],
+          "text": "오염 물질\n접촉 금지",
+          "color": "344650",
+          "ccw": 0,
+          "style": "bold",
+          "align": "left"
+        },
+        {
+          "box": [
+            859,
+            642,
+            987,
+            770
+          ],
+          "text": "유섹",
+          "color": "bf5556",
+          "ccw": 0,
+          "style": "heavy",
+          "angle": 45,
+          "band": [
+            145,
+            34
+          ],
+          "keyInk": "red"
+        }
+      ],
+      "channels": {
+        "alpha": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "spec": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "item_barter_valuable_rolex_D": {
+      "protect": [
+        [
+          264,
+          57,
+          283,
+          68
+        ],
+        [
+          315,
+          84,
+          330,
+          94
+        ],
+        [
+          235,
+          88,
+          291,
+          117
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            248,
+            69,
+            307,
+            81
+          ],
+          "text": "롤러",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "item_barter_valuable_bitcoin_D": {
+      "protect": [
+        [
+          70,
+          58,
+          183,
+          192
+        ],
+        [
+          48,
+          110,
+          68,
+          147
+        ],
+        [
+          192,
+          107,
+          208,
+          143
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            12,
+            10,
+            244,
+            246
+          ],
+          "text": "자유  ·  평등  ·  진실",
+          "color": "5a320b",
+          "ccw": 0,
+          "style": "bold",
+          "ring": [
+            100,
+            17,
+            0,
+            254
+          ],
+          "stretch": 2
+        },
+        {
+          "box": [
+            12,
+            10,
+            244,
+            246
+          ],
+          "text": "암호화폐를 신뢰하라",
+          "color": "5a320b",
+          "ccw": 0,
+          "style": "bold",
+          "ring": [
+            100,
+            12,
+            180,
+            81
+          ],
+          "stretch": 3
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "item_barter_other_dobby_D": {
+      "protect": [
+        [
+          512,
+          228,
+          847,
+          501
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            573,
+            510,
+            805,
+            574
+          ],
+          "text": "자유다",
+          "color": "a5754c",
+          "ccw": 0,
+          "style": "pen"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "item_barter_valuable_prokill_D": {
+      "protect": [
+        [
+          218,
+          329,
+          258,
+          362
+        ],
+        [
+          81,
+          98,
+          345,
+          313
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            128,
+            326,
+            213,
+            369
+          ],
+          "text": "프로",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "heavy"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "item_barter_valuable_nyball_violet_D": {
+      "protect": [
+        [
+          48,
+          56,
+          208,
+          120
+        ],
+        [
+          252,
+          139,
+          284,
+          192
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            106,
+            143,
+            210,
+            215
+          ],
+          "text": "배틀\n스테이트\n게임즈",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "heavy",
+          "shear": -0.09
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": [],
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "item_barter_valuable_raven_D": {
+      "protect": [
+        [
+          14,
+          79,
+          254,
+          418
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            66,
+            13,
+            271,
+            42
+          ],
+          "text": "마크스트롬",
+          "color": "1a1819",
+          "ccw": 180,
+          "style": "serif",
+          "stretch": 1.6
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "Item_barter_other_bage_ng_D": {
+      "protect": [
+        [
+          87,
+          406,
+          356,
+          705
+        ],
+        [
+          427,
+          509,
+          481,
+          664
+        ],
+        [
+          86,
+          804,
+          336,
+          834
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            132,
+            60,
+            226,
+            104
+          ],
+          "text": "공식\n취재 기자",
+          "color": "ca9641",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            241,
+            50,
+            458,
+            115
+          ],
+          "text": "프레스",
+          "color": "d49b4c",
+          "ccw": 0,
+          "style": "heavy"
+        },
+        {
+          "box": [
+            694,
+            63,
+            788,
+            107
+          ],
+          "text": "공식\n취재 기자",
+          "color": "ca9641",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            793,
+            54,
+            1005,
+            116
+          ],
+          "text": "프레스",
+          "color": "d49b4c",
+          "ccw": 0,
+          "style": "heavy"
+        },
+        {
+          "box": [
+            13,
+            400,
+            67,
+            845
+          ],
+          "text": "공식 취재 기자",
+          "color": "962d2b",
+          "ccw": 270,
+          "style": "heavy",
+          "stretch": 1.4
+        },
+        {
+          "box": [
+            388,
+            418,
+            521,
+            476
+          ],
+          "text": "유효",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "heavy"
+        },
+        {
+          "box": [
+            72,
+            723,
+            513,
+            791
+          ],
+          "text": "노이스가이 타르코프",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "heavy"
+        },
+        {
+          "box": [
+            55,
+            883,
+            487,
+            1001
+          ],
+          "text": "기자증",
+          "color": "fffaf2",
+          "ccw": 0,
+          "style": "heavy",
+          "stretch": 1.45
+        }
+      ],
+      "channels": {
+        "alpha": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "spec": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "item_barter_valuable_egg_D": {
+      "protect": [
+        [
+          0,
+          0,
+          245,
+          256
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            306,
+            31,
+            484,
+            209
+          ],
+          "text": "메예",
+          "color": "976714",
+          "ccw": 0,
+          "style": "pen",
+          "angle": 135,
+          "band": [
+            183,
+            66
+          ]
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "item_info_videocassette_cyborg_D": {
+      "protect": [
+        [
+          196,
+          386,
+          242,
+          440
+        ],
+        [
+          82,
+          96,
+          280,
+          190
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            117,
+            393,
+            195,
+            426
+          ],
+          "text": "속편",
+          "color": "908b7d",
+          "ccw": 180,
+          "style": "bold"
+        },
+        {
+          "box": [
+            244,
+            395,
+            290,
+            429
+          ],
+          "text": "영화",
+          "color": "908b7d",
+          "ccw": 180,
+          "style": "bold"
+        },
+        {
+          "box": [
+            418,
+            277,
+            449,
+            467
+          ],
+          "text": "사이보그 살인자",
+          "color": "344664",
+          "ccw": 90,
+          "style": "pen"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": [
+          0,
+          1
+        ],
+        "specAlpha": []
+      }
+    },
+    "item_key_danexert_D": {
+      "protect": [
+        [
+          64,
+          10,
+          431,
+          126
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            0,
+            153,
+            462,
+            190
+          ],
+          "text": "다넥서트",
+          "color": "393735",
+          "ccw": 0,
+          "style": "heavy",
+          "stretch": 2.5,
+          "plate": "c0bdb7"
+        },
+        {
+          "box": [
+            27,
+            208,
+            489,
+            245
+          ],
+          "text": "다넥서트",
+          "color": "999590",
+          "ccw": 0,
+          "style": "heavy",
+          "stretch": 2.5,
+          "plate": "272726"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "Item_barter_mr_kerman_D": {
+      "protect": [
+        [
+          333,
+          193,
+          361,
+          276
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            314,
+            280,
+            377,
+            379
+          ],
+          "text": "5월",
+          "color": "685f54",
+          "ccw": 270,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "Item_barter_valuable_sneaker_D": {
+      "protect": [
+        [
+          111,
+          1321,
+          146,
+          1351
+        ],
+        [
+          425,
+          190,
+          922,
+          1003
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            1014,
+            17,
+            1381,
+            139
+          ],
+          "text": "언번",
+          "color": "29202f",
+          "ccw": 180,
+          "style": "heavy",
+          "plate": "272426",
+          "outline": "7a71c9"
+        },
+        {
+          "box": [
+            101,
+            1694,
+            140,
+            1917
+          ],
+          "text": "슈퍼펑크",
+          "color": "b3a3a8",
+          "ccw": 270,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "Item_facecover_minotaur_d": {
+      "protect": [
+        [
+          336,
+          42,
+          744,
+          350
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            116,
+            538,
+            302,
+            832
+          ],
+          "text": "자베이",
+          "color": "746d68",
+          "ccw": 0,
+          "style": "heavy",
+          "angle": 72,
+          "band": [
+            275,
+            105
+          ],
+          "faded": true
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": [],
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "Item_barter_other_orange_D": {
+      "protect": [
+        [
+          0,
+          0,
+          512,
+          252
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            140,
+            315,
+            208,
+            387
+          ],
+          "text": "타록",
+          "color": "fff14c",
+          "ccw": 0,
+          "style": "bold",
+          "angle": 131,
+          "band": [
+            74,
+            24
+          ],
+          "plate": "353236",
+          "keyInk": "yellow",
+          "scale": 1.15
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "Item_barter_dumbbell_golden_D": {
+      "protect": [
+        [
+          887,
+          450,
+          909,
+          585
+        ],
+        [
+          954,
+          454,
+          974,
+          585
+        ],
+        [
+          69,
+          463,
+          89,
+          508
+        ],
+        [
+          123,
+          464,
+          135,
+          510
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            91,
+            418,
+            120,
+            527
+          ],
+          "text": "마조니",
+          "color": "1a1819",
+          "ccw": 270,
+          "style": "heavy"
+        },
+        {
+          "box": [
+            142,
+            454,
+            162,
+            522
+          ],
+          "text": "독일",
+          "color": "392414",
+          "ccw": 270,
+          "style": "bold"
+        },
+        {
+          "box": [
+            917,
+            395,
+            951,
+            628
+          ],
+          "text": "마조니",
+          "color": "1a1819",
+          "ccw": 90,
+          "style": "heavy",
+          "stretch": 2
+        },
+        {
+          "box": [
+            867,
+            438,
+            884,
+            589
+          ],
+          "text": "독일제",
+          "color": "362114",
+          "ccw": 90,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "Item_barter_valuable_cdcase_D": {
+      "protect": [
+        [
+          344,
+          26,
+          392,
+          141
+        ],
+        [
+          18,
+          25,
+          136,
+          74
+        ],
+        [
+          693,
+          225,
+          727,
+          293
+        ],
+        [
+          772,
+          295,
+          864,
+          369
+        ],
+        [
+          765,
+          152,
+          870,
+          222
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            16,
+            86,
+            71,
+            493
+          ],
+          "text": "데스몬드 필락",
+          "color": "edd933",
+          "ccw": 270,
+          "style": "heavy",
+          "stretch": 1.35
+        },
+        {
+          "box": [
+            72,
+            78,
+            339,
+            490
+          ],
+          "text": "01    탈출 아니면 죽음 (오리지널 믹스)\n02    기숙사 (200 BPM)\n03    마지막으로 움직인 자\n04    광신도의 주파수 (손상됨)\n05    9999 킬뎃\n06    터미널 질주\n07    연구소 출입 거부 (절반 속도)\n08    마크방\n09    일대일\n10    표적이 된 자의 저주\n11    머리, 눈",
+          "color": "e5d731",
+          "ccw": 270,
+          "style": "bold",
+          "align": "left",
+          "stretch": 1,
+          "plate": "171346"
+        },
+        {
+          "box": [
+            346,
+            147,
+            419,
+            393
+          ],
+          "text": "음향 설계와 작곡 · 데스몬드 필락\n현장 녹음 · 연구소와 등대\n특별히 고마운 분들 · 탈출에 성공한 모두",
+          "color": "1a1819",
+          "ccw": 270,
+          "style": "bold",
+          "align": "left"
+        },
+        {
+          "box": [
+            928,
+            194,
+            963,
+            375
+          ],
+          "text": "데스몬드 필락",
+          "color": "eeeae5",
+          "ccw": 270,
+          "style": "bold"
+        },
+        {
+          "box": [
+            977,
+            179,
+            1011,
+            362
+          ],
+          "text": "데스몬드 필락",
+          "color": "afa673",
+          "ccw": 270,
+          "style": "bold",
+          "plate": "26283b"
+        },
+        {
+          "box": [
+            569,
+            102,
+            709,
+            482
+          ],
+          "text": "데스몬드 필락",
+          "color": "fff97d",
+          "ccw": 0,
+          "style": "heavy",
+          "angle": 76,
+          "band": [
+            379,
+            48
+          ],
+          "keyInk": "yellow",
+          "outline": "50459b",
+          "stretch": 1.5
+        },
+        {
+          "box": [
+            543,
+            138,
+            659,
+            468
+          ],
+          "text": "드럼 앤 베이스",
+          "color": "c4fd61",
+          "ccw": 0,
+          "style": "bold",
+          "angle": 76,
+          "band": [
+            329,
+            37
+          ],
+          "keyInk": "lime",
+          "outline": "7233b2",
+          "stretch": 1.48
+        }
+      ],
+      "channels": {
+        "alpha": [
+          2,
+          3,
+          4
+        ],
+        "spec": [
+          2,
+          3,
+          4
+        ],
+        "normal": [
+          3,
+          4
+        ],
+        "specAlpha": []
+      }
+    },
+    "Item_barter_icebreaker_box_D": {
+      "protect": [
+        [
+          152,
+          128,
+          851,
+          296
+        ],
+        [
+          31,
+          34,
+          99,
+          67
+        ],
+        [
+          28,
+          190,
+          102,
+          221
+        ],
+        [
+          1043,
+          55,
+          1516,
+          350
+        ],
+        [
+          49,
+          470,
+          86,
+          509
+        ],
+        [
+          900,
+          519,
+          970,
+          535
+        ],
+        [
+          1688,
+          463,
+          2026,
+          1004
+        ],
+        [
+          312,
+          544,
+          740,
+          765
+        ],
+        [
+          1086,
+          701,
+          1256,
+          822
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            22,
+            73,
+            117,
+            137
+          ],
+          "text": "축척",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            861,
+            9,
+            993,
+            408
+          ],
+          "text": "보레아스 쇄빙선\n러시아 원자력 쇄빙선\n프로젝트 891017",
+          "color": "1a1819",
+          "ccw": 90,
+          "style": "bold"
+        },
+        {
+          "box": [
+            89,
+            498,
+            133,
+            528
+          ],
+          "text": "아톰",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            155,
+            465,
+            683,
+            512
+          ],
+          "text": "보레아스 쇄빙선   러시아 원자력 쇄빙선 프로젝트 891017",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "heavy"
+        },
+        {
+          "box": [
+            901,
+            465,
+            972,
+            512
+          ],
+          "text": "축척",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            401,
+            945,
+            974,
+            992
+          ],
+          "text": "러시아 원자력 쇄빙선 프로젝트 891017  «보레아스»",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "heavy"
+        },
+        {
+          "box": [
+            1057,
+            446,
+            1660,
+            503
+          ],
+          "text": "보레아스 쇄빙선   러시아 원자력 쇄빙선 프로젝트 891017",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "heavy"
+        },
+        {
+          "box": [
+            1053,
+            521,
+            1141,
+            542
+          ],
+          "text": "축척",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            1148,
+            511,
+            1669,
+            690
+          ],
+          "text": "원자력 쇄빙선 보레아스는 러시아의 프로젝트 891017로 건조된 첫 번째 선박입니다.\n주요 임무는 북극해 항로를 개척하고 북극 탐사대를 지원하는 일입니다.\n배가 물에 잠기는 깊이를 조절할 수 있어 시베리아의 얕은 강과 북극해의 깊은 바다를\n모두 오갈 수 있습니다. 덕분에 한 척으로 두 쇄빙선의 일을 해냅니다.\n\n보레아스는 세계에서 가장 크고 강력한 원자력 쇄빙선입니다.\n선체 폭이 34미터에 달해 10만 톤급 유조선도 단독으로 호위할 수 있으며\n두께 3미터의 얼음까지 깨고 나아갑니다.",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "bold",
+          "align": "left",
+          "stretch": 1,
+          "keyInk": "light"
+        },
+        {
+          "box": [
+            1284,
+            940,
+            1665,
+            993
+          ],
+          "text": "러시아 원자력 쇄빙선 보레아스\n프로젝트 891017",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            232,
+            787,
+            310,
+            811
+          ],
+          "text": "보레아스",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            407,
+            774,
+            647,
+            824
+          ],
+          "text": "로스아톰플로트",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "bold",
+          "angle": -6.8,
+          "band": [
+            238,
+            20
+          ],
+          "stretch": 2,
+          "keyInk": "light"
+        },
+        {
+          "box": [
+            1193,
+            885,
+            1252,
+            901
+          ],
+          "text": "보레아스",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            1336,
+            848,
+            1486,
+            904
+          ],
+          "text": "로스아톰플로트",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "bold",
+          "angle": -16,
+          "band": [
+            150,
+            14
+          ],
+          "stretch": 2,
+          "keyInk": "light"
+        }
+      ],
+      "channels": {
+        "alpha": [],
+        "spec": [],
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "item_barter_valuable_kc130_model_D": {
+      "protect": [
+        [
+          295,
+          123,
+          348,
+          146
+        ],
+        [
+          557,
+          252,
+          610,
+          275
+        ],
+        [
+          395,
+          64,
+          478,
+          98
+        ],
+        [
+          815,
+          321,
+          999,
+          428
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            152,
+            38,
+            257,
+            77
+          ],
+          "text": "미 해병대",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            652,
+            242,
+            759,
+            278
+          ],
+          "text": "미 해병대",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "bold",
+          "shear": -0.04
+        },
+        {
+          "box": [
+            498,
+            166,
+            642,
+            184
+          ],
+          "text": "미 해병대",
+          "color": "1a1819",
+          "ccw": 0,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "Item_barter_icebreaker_statue_D": {
+      "protect": [
+        [
+          181,
+          277,
+          206,
+          543
+        ],
+        [
+          510,
+          248,
+          811,
+          482
+        ],
+        [
+          87,
+          934,
+          610,
+          984
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            223,
+            263,
+            248,
+            659
+          ],
+          "text": "로스아톰플로트",
+          "color": "eeeae5",
+          "ccw": 270,
+          "style": "bold",
+          "stretch": 2.9
+        },
+        {
+          "box": [
+            101,
+            906,
+            493,
+            931
+          ],
+          "text": "로스아톰플로트",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "bold",
+          "stretch": 2.9
+        },
+        {
+          "box": [
+            581,
+            883,
+            639,
+            900
+          ],
+          "text": "보레아스",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "bold"
+        },
+        {
+          "box": [
+            873,
+            510,
+            928,
+            527
+          ],
+          "text": "보레아스",
+          "color": "eeeae5",
+          "ccw": 0,
+          "style": "bold"
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": [],
+        "specAlpha": []
+      }
+    },
+    "lighters_d": {
+      "reuse": "tier2_barter_a.json"
+    },
+    "vilka_troinik_d": {
+      "no_text": "Part numbers, electrical standards or scales only"
+    },
+    "magnet_d": {
+      "no_text": "No readable text on hardware or material surface"
+    },
+    "item_barter_electr_modem_d": {
+      "no_text": "Circuitry and component codes, no readable brand or label"
+    },
+    "item_barter_electr_powercord_D": {
+      "no_text": "Part numbers, electrical standards or scales only"
+    },
+    "loot_electrik_wires_D": {
+      "no_text": "Part numbers, electrical standards or scales only"
+    },
+    "item_barter_electr_militaryboard_D": {
+      "no_text": "Circuitry and component codes, no readable brand or label"
+    },
+    "item_barter_electr_phaseantenna_D": {
+      "no_text": "No readable text on hardware or material surface"
+    },
+    "item_barter_electr_thermalmodule_D": {
+      "no_text": "Circuitry and component codes, no readable brand or label"
+    },
+    "item_barter_electr_gyrotachometer_D": {
+      "no_text": "No readable text on hardware or material surface"
+    },
+    "item_barter_electr_powerfilter_D": {
+      "no_text": "Circuitry and component codes, no readable brand or label"
+    },
+    "item_barter_electr_lbulb_glass_D": {
+      "no_text": "No readable text on hardware or material surface"
+    },
+    "item_barter_electr_lbulb_D": {
+      "no_text": "No readable text on hardware or material surface"
+    },
+    "item_barter_electr_helix_D": {
+      "no_text": "No readable text on hardware or material surface"
+    },
+    "Item_barter_container_parls_D": {
+      "no_text": "Circuitry and component codes, no readable brand or label"
+    },
+    "Item_barter_electr_countermeasure_D": {
+      "no_text": "Circuitry and component codes, no readable brand or label"
+    },
+    "Item_quest_mysterious_device_D": {
+      "no_text": "Circuitry and component codes, no readable brand or label"
+    },
+    "screw_nut_bolt_d": {
+      "no_text": "No readable text on hardware or material surface"
+    },
+    "item_barter_building_hose_D": {
+      "no_text": "No readable text on hardware or material surface"
+    },
+    "item_barter_building_plexiglass_D": {
+      "no_text": "No readable text on hardware or material surface"
+    },
+    "pressure_Glass_D": {
+      "no_text": "No readable text on hardware or material surface"
+    },
+    "pressure_D": {
+      "no_text": "Part numbers, electrical standards or scales only"
+    },
+    "item_barter_building_thermometer_D": {
+      "no_text": "Part numbers, electrical standards or scales only"
+    },
+    "item_barter_building_silicontube_D": {
+      "no_text": "No readable text on hardware or material surface"
+    },
+    "item_barter_building_kektape_D": {
+      "no_text": "No readable text on hardware or material surface"
+    },
+    "item_barter_other_hosemilitary_D": {
+      "no_text": "No readable text on hardware or material surface"
+    },
+    "Item_barter_building_metalparts_D": {
+      "no_text": "Part numbers, electrical standards or scales only"
+    },
+    "tool_belt_d": {
+      "no_text": "No readable text on hardware or material surface"
+    },
+    "Instruments_2_D": {
+      "no_text": "No readable text on hardware or material surface"
+    },
+    "item_barter_tools_handdrill_D": {
+      "no_text": "No readable text on hardware or material surface"
+    },
+    "item_barter_other_weaponparts_D": {
+      "no_text": "No readable text on hardware or material surface"
+    },
+    "item_barter_tools_ratchetwrench_D": {
+      "no_text": "No readable text on hardware or material surface"
+    },
+    "item_barter_tools_awl_D": {
+      "no_text": "No readable text on hardware or material surface"
+    },
+    "SAS_DIF": {
+      "no_text": "Part numbers, electrical standards or scales only"
+    },
+    "item_info_intelligence_D": {
+      "no_text": "No readable text on hardware or material surface"
+    },
+    "Item_barter_tarko_Stand_D": {
+      "no_text": "Figurine or stand without prominent readable words"
+    },
+    "Item_barter_tarko_Sectary_D": {
+      "no_text": "Figurine or stand without prominent readable words"
+    },
+    "Item_barter_tarko_Scav_01_D": {
+      "no_text": "Figurine or stand without prominent readable words"
+    },
+    "Item_barter_tarko_Santa_D": {
+      "no_text": "Figurine or stand without prominent readable words"
+    },
+    "item_container_trackcase_D_loot": {
+      "no_text": "Case hardware and symbols only, no legible packaging"
+    },
+    "item_container_weaponcase_D": {
+      "no_text": "Case hardware and symbols only, no legible packaging"
+    },
+    "item_container_junkbox_D": {
+      "no_text": "Case hardware and symbols only, no legible packaging"
+    },
+    "Item_barter_tarko_Bear_01_D": {
+      "no_text": "Figurine or stand without prominent readable words"
+    },
+    "item_container_money_D_loot": {
+      "no_text": "Case hardware and symbols only, no legible packaging"
+    },
+    "Item_barter_tarko_Reshala_D": {
+      "no_text": "Figurine or stand without prominent readable words"
+    },
+    "Case_dif": {
+      "no_text": "No readable text on hardware or material surface"
+    },
+    "Item_barter_tarko_stand_02_D": {
+      "no_text": "Figurine or stand without prominent readable words"
+    },
+    "Item_barter_tarko_spike_mask_D": {
+      "no_text": "Figurine or stand without prominent readable words"
+    },
+    "Item_barter_tarko_dream_killer_D": {
+      "no_text": "Figurine or stand without prominent readable words"
+    },
+    "Item_barter_tarko_blood_lord_D": {
+      "no_text": "Figurine or stand without prominent readable words"
+    },
+    "Item_barter_tarko_alien_beast_D": {
+      "no_text": "Figurine or stand without prominent readable words"
+    },
+    "Item_barter_tarko_triangle_face_D": {
+      "no_text": "Figurine or stand without prominent readable words"
+    },
+    "Item_barter_tarko_prestige_03_D": {
+      "no_text": "Figurine or stand without prominent readable words"
+    },
+    "Item_container_arena_battlepass_s1_01_D": {
+      "no_text": "Case hardware and symbols only, no legible packaging"
+    },
+    "Item_container_arena_battlepass_s1_02_D": {
+      "no_text": "Case hardware and symbols only, no legible packaging"
+    },
+    "Item_barter_dogtags_prestige_06_D": {
+      "no_text": "Icon, ID or heavily worn, illegible medical strip"
+    },
+    "Item_barter_tarko_prestige_06_D": {
+      "no_text": "Figurine or stand without prominent readable words"
+    },
+    "Item_barter_tarko_Prapor_D": {
+      "no_text": "Figurine or stand without prominent readable words"
+    },
+    "Item_barter_tarko_Therapist_D": {
+      "no_text": "Figurine or stand without prominent readable words"
+    },
+    "Item_barter_tarko_Fence_D": {
+      "no_text": "Figurine or stand without prominent readable words"
+    },
+    "Item_barter_tarko_Skier_D": {
+      "no_text": "Figurine or stand without prominent readable words"
+    },
+    "Item_barter_tarko_Peacekeeper_D": {
+      "no_text": "Figurine or stand without prominent readable words"
+    },
+    "Item_barter_tarko_Mechanic_D": {
+      "no_text": "Figurine or stand without prominent readable words"
+    },
+    "Item_barter_tarko_Ragman_D": {
+      "no_text": "Figurine or stand without prominent readable words"
+    },
+    "Item_barter_tarko_Jaeger_D": {
+      "no_text": "Figurine or stand without prominent readable words"
+    },
+    "Item_barter_tarko_Lightkeeper_D": {
+      "no_text": "Figurine or stand without prominent readable words"
+    },
+    "Item_barter_tarko_Ref_D": {
+      "no_text": "Figurine or stand without prominent readable words"
+    },
+    "Item_barter_tarko_btr_D": {
+      "no_text": "Figurine or stand without prominent readable words"
+    },
+    "Item_barter_tarko_cat_D": {
+      "no_text": "Figurine or stand without prominent readable words"
+    },
+    "Item_barter_tarko_prestige_09_D": {
+      "no_text": "Figurine or stand without prominent readable words"
+    },
+    "Item_barter_tarko_scav_06_D": {
+      "no_text": "Figurine or stand without prominent readable words"
+    },
+    "Item_barter_tarko_duck_D": {
+      "no_text": "Figurine or stand without prominent readable words"
+    },
+    "Item_barter_dogtags_blackdivision_ferrum_D": {
+      "protect": [
+        [
+          53,
+          398,
+          289,
+          443
+        ],
+        [
+          52,
+          358,
+          292,
+          381
+        ],
+        [
+          42,
+          98,
+          337,
+          260
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            53,
+            462,
+            290,
+            482
+          ],
+          "text": "B형 양성 · 알레르기 없음",
+          "color": "695b4c",
+          "ccw": 0,
+          "style": "bold",
+          "materialLevels": {
+            "alpha": [
+              39,
+              68
+            ],
+            "spec": [
+              74,
+              151
+            ]
+          }
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "Item_barter_dogtags_blackdivision_green_D": {
+      "protect": [
+        [
+          53,
+          398,
+          289,
+          443
+        ],
+        [
+          52,
+          358,
+          292,
+          381
+        ],
+        [
+          42,
+          98,
+          337,
+          260
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            53,
+            462,
+            290,
+            482
+          ],
+          "text": "B형 양성 · 알레르기 없음",
+          "color": "695b4c",
+          "ccw": 0,
+          "style": "bold",
+          "materialLevels": {
+            "alpha": [
+              39,
+              68
+            ],
+            "spec": [
+              74,
+              151
+            ]
+          }
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "Item_barter_dogtags_blackdivision_red_D": {
+      "protect": [
+        [
+          53,
+          398,
+          289,
+          443
+        ],
+        [
+          52,
+          358,
+          292,
+          381
+        ],
+        [
+          42,
+          98,
+          337,
+          260
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            53,
+            462,
+            290,
+            482
+          ],
+          "text": "B형 양성 · 알레르기 없음",
+          "color": "695b4c",
+          "ccw": 0,
+          "style": "bold",
+          "materialLevels": {
+            "alpha": [
+              39,
+              68
+            ],
+            "spec": [
+              74,
+              151
+            ]
+          }
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "Item_barter_dogtags_blackdivision_old_D": {
+      "protect": [
+        [
+          270,
+          236,
+          314,
+          451
+        ],
+        [
+          329,
+          233,
+          349,
+          452
+        ],
+        [
+          218,
+          311,
+          269,
+          388
+        ]
+      ],
+      "zones": [
+        {
+          "box": [
+            234,
+            230,
+            255,
+            301
+          ],
+          "text": "B형 양성",
+          "color": "685a4b",
+          "ccw": 90,
+          "style": "bold",
+          "materialLevels": {
+            "alpha": [
+              39,
+              68
+            ],
+            "spec": [
+              74,
+              151
+            ]
+          }
+        },
+        {
+          "box": [
+            234,
+            408,
+            256,
+            456
+          ],
+          "text": "무교",
+          "color": "685a4b",
+          "ccw": 90,
+          "style": "bold",
+          "materialLevels": {
+            "alpha": [
+              39,
+              68
+            ],
+            "spec": [
+              74,
+              151
+            ]
+          }
+        }
+      ],
+      "channels": {
+        "alpha": "all",
+        "spec": "all",
+        "normal": "all",
+        "specAlpha": []
+      }
+    },
+    "Item_barter_tarko_PrestigePVE_9_D": {
+      "no_text": "Figurine or stand without prominent readable words"
+    },
+    "Item_barter_tarko_PrestigePVE_06_D": {
+      "no_text": "Figurine or stand without prominent readable words"
+    },
+    "Item_barter_tarko_PrestigePVE_03_D": {
+      "no_text": "Figurine or stand without prominent readable words"
+    },
+    "Item_barter_dogtags_PrestigePVE_06_D": {
+      "no_text": "Icon, ID or heavily worn, illegible medical strip"
+    },
+    "item_quest_chemcontainer_D": {
+      "no_text": "Case hardware and symbols only, no legible packaging"
+    },
+    "Item_barter_tarko_black_division_01_D": {
+      "no_text": "Figurine or stand without prominent readable words"
+    },
+    "Item_barter_tarko_black_division_02_D": {
+      "no_text": "Figurine or stand without prominent readable words"
+    },
+    "Item_barter_tarko_wedge_D": {
+      "no_text": "Figurine or stand without prominent readable words"
+    },
+    "chain_d": {
+      "no_text": "Decorative surface or symbol, no readable inscription"
+    },
+    "horse_statue_d": {
+      "no_text": "Decorative surface or symbol, no readable inscription"
+    },
+    "Antique_teapot_D": {
+      "no_text": "Decorative surface or symbol, no readable inscription"
+    },
+    "Old_vase_D": {
+      "no_text": "Decorative surface or symbol, no readable inscription"
+    },
+    "item_barter_valuable_lion_D": {
+      "no_text": "Decorative surface or symbol, no readable inscription"
+    },
+    "item_barter_valuable_woodclock_D": {
+      "no_text": "Decorative surface or symbol, no readable inscription"
+    },
+    "item_barter_valuable_cat_D": {
+      "no_text": "Decorative surface or symbol, no readable inscription"
+    },
+    "item_barter_valuable_rolex_Glass_D": {
+      "no_text": "Decorative surface or symbol, no readable inscription"
+    },
+    "item_barter_valuable_1gphone_D": {
+      "no_text": "Decorative surface or symbol, no readable inscription"
+    },
+    "item_barter_valuable_chicken_D": {
+      "no_text": "Decorative surface or symbol, no readable inscription"
+    },
+    "item_barter_valuable_elibadge_D": {
+      "no_text": "Decorative surface or symbol, no readable inscription"
+    },
+    "item_barter_valuable_skullring_D": {
+      "no_text": "Decorative surface or symbol, no readable inscription"
+    },
+    "item_barter_valuable_nyball_red_D": {
+      "no_text": "Decorative surface or symbol, no readable inscription"
+    },
+    "item_barter_valuable_nyball_silver_D": {
+      "no_text": "Decorative surface or symbol, no readable inscription"
+    },
+    "item_barter_other_mediator_D": {
+      "no_text": "Decorative surface or symbol, no readable inscription"
+    },
+    "item_barter_aquafps_D": {
+      "no_text": "Decorative surface or symbol, no readable inscription"
+    },
+    "item_barter_other_teddyb_D": {
+      "no_text": "Decorative surface or symbol, no readable inscription"
+    },
+    "item_barter_valuable_parrot_D": {
+      "no_text": "Decorative surface or symbol, no readable inscription"
+    },
+    "NepChrome": {
+      "no_text": "Decorative surface or symbol, no readable inscription"
+    },
+    "Item_barter_valuable_kunai_D": {
+      "no_text": "Decorative surface or symbol, no readable inscription"
+    },
+    "Item_facecover_minotaur_glass_d": {
+      "no_text": "Decorative surface or symbol, no readable inscription"
+    }
+  }
+}

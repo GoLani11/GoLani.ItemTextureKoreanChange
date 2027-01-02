@@ -20,10 +20,10 @@ from tools.typography.renderer import font_paths, recycle_badge, render
 from jsonschema import validate
 
 
-def verify(layout, original, patched, mask, *, normal=False, alpha_mask=None):
+def verify(layout, original, patched, mask, *, normal=False, alpha_mask=None, single_level=False):
     """Independently project edited pixels to Unity block rows on every mip."""
     layout.validate(patched)
-    if layout.mip_count != max(layout.width, layout.height).bit_length():
+    if layout.mip_count != (1 if single_level else max(layout.width, layout.height).bit_length()):
         raise ValueError("Expected a complete chain")
     y, x = np.nonzero(np.asarray(mask)[::-1])
     if alpha_mask is not None:

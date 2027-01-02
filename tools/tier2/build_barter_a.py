@@ -61,7 +61,10 @@ def cache(folder, windows):
 
 
 def render(folder):
-    audit, inv, specs = inputs(folder)
+    yield from render_batch(folder, *inputs(folder))
+
+
+def render_batch(folder, audit, inv, specs, *, family_aliases=False):
     fonts = faces(folder.parent / "phase1")
     textures = inv["textures"]
     bindings = defaultdict(list)
@@ -72,11 +75,16 @@ def render(folder):
         tex = textures[key]
         name = tex["name"]
         slots = bindings[key, prop]
-        require(set(owners) == {b["templateId"] for b in slots}, f"Unsafe binding {name}")
+        bound = {b["templateId"] for b in slots}
+        if family_aliases and tex["sharing"] == "same_family_shared":
+            require(set(owners) <= bound, f"Missing family binding {name}")
+            owners = bound
+        require(set(owners) == bound, f"Unsafe binding {name}")
         if tex["sharing"] == "cross_product_shared":
             # The external quest alias shares the prefab. Never bind its template.
-            require(name == "Item_barter_flam_amg10_D" and prop == "_MainTex" and
-                    owners == ["699f09de81a6c812900a77b7"], f"Cross-product binding {name}")
+            require(prop == "_MainTex" and (family_aliases or
+                    (name == "Item_barter_flam_amg10_D" and owners == ["699f09de81a6c812900a77b7"])),
+                    f"Cross-product binding {name}")
         else:
             require(set(owners) == set(tex["sharedByTemplates"]), f"Missing owner {name}")
         return {**{f: tex[f] for f in FIELDS}, "file": f"localized/{name}.dds",
@@ -87,6 +95,8 @@ def render(folder):
             tex = textures[key]
             name = tex["name"]
             spec = specs[name]
+            if "no_text" in spec and tex["format"] == "RGB24":
+                continue
             layout, raw = source(folder, cached(tex))
             base = layout.preview(raw)
             check_png(folder / a["preview"], base.convert("RGB"))
@@ -116,13 +126,19 @@ def render(folder):
 
 
 def build(folder):
+    return write_batch(folder, render(folder), "a")
+
+
+def write_batch(folder, products, batch):
     dest = folder / "localized"
     dest.mkdir(exist_ok=True)
     reserved = {e["file"].casefold() for root, filename in
                 [(folder.parent / "phase2", "manifest.localized.json"), (folder, "manifest.ammo.json")]
                 for e in read(root / filename)["textures"]}
     entries = []
-    for row in render(folder):
+    if batch == "b":
+        reserved.update(e["file"].casefold() for e in read(folder / "manifest.barter_a.json")["textures"])
+    for row in products:
         e = row.entry
         path = folder / e["file"]
         require(e["file"].casefold() not in reserved and row.data != row.raw, f"Invalid output {path}")
@@ -133,8 +149,8 @@ def build(folder):
             row.alpha.save(path.with_suffix(".alpha.mask.png"))
         preview(row.layout, row.data, e["bindings"][0]["property"]).save(path.with_suffix(".rgb.png"))
         entries.append(dict(e, payloadSha256=sha256(row.data).hexdigest()))
-    write_json(folder / "manifest.barter_a.json", dict(version=1, mode="localized", textures=entries))
-    print(f"Barter A: {len(entries)} DDS")
+    write_json(folder / f"manifest.barter_{batch}.json", dict(version=1, mode="localized", textures=entries))
+    print(f"Barter {batch.upper()}: {len(entries)} DDS")
     return entries
 
 

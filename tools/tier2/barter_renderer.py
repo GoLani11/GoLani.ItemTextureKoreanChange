@@ -70,17 +70,38 @@ def lettering(z, box, offsets, fonts):
     x, y, r, b = box
     mask = np.zeros((b-y, r-x), np.uint8)
     new = np.zeros(mask.shape, np.float32)
-    if "repeat" in z:
+    if "ring" in z:
+        radius, height, direction, span = z["ring"]
+        width = round(radius*np.deg2rad(span))
+        local = coverage(dict(z, box=[0, 0, width, height]), fonts)
+        v, u = np.indices(mask.shape, dtype=np.float32)
+        u -= (r-x-1)/2
+        v -= (b-y-1)/2
+        # The lower inscription runs left to right around the inside rim.
+        sign = -1 if direction == 180 else 1
+        a = np.arctan2(u, -v*sign)*radius+(width-1)/2
+        d = (height-1)/2+(radius-np.hypot(u, v))*sign
+        mask[:] = (a >= 0) & (a < width) & (d >= 0) & (d < height)
+        new[:] = cv2.remap(local, a, d, cv2.INTER_LINEAR)*mask
+    elif "band" in z:
+        width, height = z["band"]
+        local = coverage(dict(z, box=[0, 0, width, height]), fonts)
+        matrix = cv2.getRotationMatrix2D(((width-1)/2, (height-1)/2), -z["angle"], 1)
+        matrix[:, 2] += [(r-x-width)/2, (b-y-height)/2]
+        new[:] = cv2.warpAffine(local, matrix, (r-x, b-y))
+        mask[:] = cv2.warpAffine(np.ones_like(local), matrix, (r-x, b-y)) > 0
+    elif "repeat" in z:
         # The two biscuit wrappers use opposite hands of a 45 degree repeat.
         # Compose all the fragments together to preserve stars along the seams.
         angle = z["angle"]
         matrix = cv2.getRotationMatrix2D(((r-x-1)/2, (b-y-1)/2), angle, 1)
         u, v = np.indices(mask.shape, dtype=np.float32)[::-1]
         a, d = matrix @ np.stack([u.ravel(), v.ravel(), np.ones(u.size)])
-        a = a.reshape(u.shape) + (214-(r-x))/2
-        d = d.reshape(u.shape) + (214-(b-y))/2
+        extent = z.get("repeatSize", 214)
+        a = a.reshape(u.shape) + (extent-(r-x))/2
+        d = d.reshape(u.shape) + (extent-(b-y))/2
         if z.get("mirror"):
-            a = 213-a
+            a = extent-1-a
         for left, top, right, bottom in z["repeat"]:
             local = coverage(dict(z, box=[left, top, right, bottom], mirror=False), fonts)
             band = (a >= left) & (a < right) & (d >= top) & (d < bottom)
@@ -116,6 +137,18 @@ def compose(base, spec, fonts, name):
         src = canvas[area]
         color = np.float32(list(bytes.fromhex(z["color"])))
         plate, old = stock(src, color, z, mask)
+        if "keyInk" in z:
+            # Isolate overprint on illustrated covers and hull photographs.
+            red, green, blue = src.transpose(2, 0, 1)
+            pigment = {"yellow": (red > 190) & (green > 183) & (blue < 191),
+                       "red": (red-green > 20) & (red-blue > 20),
+                       "lime": (green > 190) & (blue < 180),
+                       "light": src.min(2) > 134, "white": src.min(2) > 195,
+                       "dark": src.max(2) < 135}[z["keyInk"]]
+            old = np.float32(pigment & mask)
+            erase = cv2.dilate(old, np.ones((3, 3), np.uint8)) > 0
+            plate = np.float32(cv2.inpaint(np.uint8(src), np.uint8(erase), 3, cv2.INPAINT_NS))
+            mask &= erase | (cv2.dilate(new, np.ones((3, 3), np.uint8)) > .01)
         # Resample fine paper texture without copying recognizable type.
         gray = cv2.cvtColor(src, cv2.COLOR_RGB2GRAY)
         grain = (gray-blur(gray, .85))[mask & (old < .12)]
@@ -124,7 +157,7 @@ def compose(base, spec, fonts, name):
         ink = new * (.72 if z.get("faded") else .97) * (1-np.minimum(.24, abs(noise)/60))
         # Keep a sample of the original grain and scratches where there is
         # no old ink, and carry the same roughness across replacement type.
-        if "plate" not in z and not z.get("holly"):
+        if "plate" not in z and not z.get("holly") and "keyInk" not in z:
             clean = cv2.erode(np.float32(old < .14), np.ones((3, 3), np.uint8))
             plate = plate + (src-plate)*clean[:, :, None]*.85
         if name == "scrap_d":
@@ -137,6 +170,9 @@ def compose(base, spec, fonts, name):
             edge = cv2.dilate(ink, np.ones((3, 3), np.uint8))
             plate += (outline-plate)*edge[:, :, None]
         out = plate + (color-plate)*ink[:, :, None]
+        if z.get("relief") == "stamp":
+            bevel = gradients(blur(ink, 1.2)).sum(2)
+            out += (bevel*7)[:, :, None]
         src[mask] = out[mask]
         hit[area] |= mask
         prints.append(Print(area, old, ink, mask))
@@ -225,6 +261,9 @@ def normal(layout, raw, image, prints, spec):
         direction = np.float32([1, -1]) * (sign if axis == 0 else -sign)
         slopes = direction * np.clip(abs(slopes), .014, .2)
         body = blur(src, 4)
+        if spec["zones"][i].get("relief") == "stamp":
+            # A short blur alone leaves both sides of wide stamped strokes.
+            body = blur(src, max(5, min(src.shape[:2])/9))
         if spec["zones"][i].get("holly"):
             # The broad raised can ribs have far greater slope than the print.
             ribs = np.max(abs(src-blur(src, 6)), axis=2) > .16

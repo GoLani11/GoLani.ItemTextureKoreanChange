@@ -1,4 +1,4 @@
-"""Extend the immutable Tier 1 and ammo packages with Barter A."""
+"""Extend the immutable Tier 1 and ammo packages with both Barter batches."""
 import shutil
 import sys
 from pathlib import Path
@@ -9,7 +9,7 @@ if __package__ in (None, ""):
 from jsonschema import validate
 from tools.compositing.crop_manager import ROOT
 from tools.output import output_dir, write_json
-from tools.tier2 import build_barter_a
+from tools.tier2 import build_barter_a, build_barter_b
 from tools.verification.qa_gate import read, require
 
 
@@ -20,7 +20,7 @@ def build(folder):
     require(len(original) == 140, "Tier 1 package incomplete")
     ammo = read(folder / "manifest.ammo.json")["textures"]
     require(len(ammo) == 68, "Ammo package incomplete")
-    barter = build_barter_a.build(folder)
+    barter = build_barter_a.build(folder) + build_barter_b.build(folder)
     merged = dict(manifest, textures=original + ammo + barter)
     validate(merged, read(ROOT / "schemas/runtime.schema.json"))
     files = {e["file"].casefold() for e in merged["textures"]}

@@ -15,7 +15,7 @@ from tools.compositing.crop_manager import ROOT
 from tools.output import output_dir, write_json
 from tools.phase1_build import verify
 from tools.phase2 import qa_phase2
-from tools.tier2 import ammo_sheets, build_ammo, build_barter_a, state_db
+from tools.tier2 import ammo_sheets, build_ammo, build_barter_a, build_barter_b, state_db
 from tools.tier2.ammo_pbr import selection
 from tools.tier2.ammo_renderer import frozen
 from tools.verification.qa_gate import check_png, payload, read, require
@@ -33,7 +33,8 @@ def inspect(folder, actual, row, rows, materials):
     check_png(path.with_suffix(".rgb.png"), build_ammo.preview(row.layout, data, prop))
     if row.alpha is not None:
         check_png(path.with_suffix(".alpha.mask.png"), row.alpha)
-    levels = verify(row.layout, row.raw, data, row.mask, normal=prop == "_BumpMap", alpha_mask=row.alpha)
+    levels = verify(row.layout, row.raw, data, row.mask, normal=prop == "_BumpMap", alpha_mask=row.alpha,
+                    single_level=name in {"Item_barter_info_diskette_" + suffix for suffix in "DGN"})
     images = [row.layout.preview(buf) for buf in (row.raw, data)]
     diff = np.asarray(images[0]) != np.asarray(images[1])
     spec = row.spec
@@ -70,7 +71,7 @@ def inspect(folder, actual, row, rows, materials):
     protected = locked.repeat(4, 0).repeat(4, 1) | frozen(row.mask.size, spec)
     differences = int(diff[protected].any(axis=1).sum())
     require(differences == 0, f"Protected pixel drift: {name}")
-    ammo_sheets.collect(rows, materials, actual, spec, images)
+    ammo_sheets.collect(rows, materials, dict(actual, name=path.stem), spec, images)
     return dict(format=row.layout.format, levels=levels, payload_bytes=len(data),
                 keep_regions=len(spec["protect"]), protected_pixels=int(protected.sum()),
                 protected_differences=differences, syncAlpha=row.alpha is not None,
@@ -108,45 +109,70 @@ def ammo(folder, entries):
     return summary, results, states, rows, materials
 
 
-def barter(folder, entries, sheets):
-    audit, inv, specs = build_barter_a.inputs(folder)
-    sources = build_barter_a.objects(audit, inv)
-    require(len(sources) == 218, "Incomplete barter source set")
+def barter(folder, entries, sheets, builder=build_barter_a):
+    second = builder is build_barter_b
+    audit, inv, specs = builder.inputs(folder)
+    sources = builder.objects(audit, inv)
+    require(len(sources) == (728 if second else 218), "Incomplete barter source set")
     states = {"texture": {}, "item": {}}
     results, rows, materials = {}, [], []
-    for key, tex in sources.items():
-        build_ammo.source(folder, tex)
+    for key, tex in build_barter_a.objects(audit, inv).items():
+        if key in sources:
+            build_ammo.source(folder, tex)
+        else:
+            require(second and tex["format"] in {"RGB24", "RGBA32"}, "Unexpected non-BC asset")
         if tex["sharing"] != "cross_product_shared":
             states["texture"][key] = "no_text"
     by_category = {}
     for category, group in audit.items():
-        localized, owners = set(), set()
+        localized, owners, names = set(), set(), set()
         for key, a in group["diffuse"].items():
             if "no_text" in specs[a["name"]]:
                 states["texture"][key] = "no_text"
             else:
                 localized.add(key)
+                names.add(a["name"])
                 owners.update(a["templates"])
         for item in group["templates"]:
             states["item"][item] = "qa_passed" if item in owners else "no_text"
         by_category[category] = dict(diffuse=len(localized), localized_templates=len(owners),
                                      no_text=len(group["diffuse"])-len(localized),
                                      no_text_templates=len(group["templates"])-len(owners))
-    for e, row in zip(entries, build_barter_a.render(folder), strict=True):
-        results[e["name"]] = inspect(folder, e, row, rows, materials)
+        if second:
+            by_category[category].update(unique_localized=len(names),
+                                         unique_no_text=group["summary"]["uniqueDiffuse"]-len(names),
+                                         reused=int("lighters_d" in names))
+    for e, row in zip(entries, builder.render(folder), strict=True):
+        results[Path(e["file"]).stem] = inspect(folder, e, row, rows, materials)
         states["texture"][row.key] = "qa_passed"
     ids = {b["templateId"] for e in entries for b in e["bindings"]}
+    aliases = ids - states["item"].keys()
+    for key in aliases:
+        item = inv["templates"][key]
+        require(second and item["category"] == "info_money" and
+                set(item["packaging"]) <= states["texture"].keys(), f"Unexpected alias: {key}")
+        states["item"][key] = "qa_passed"
     require(ids == {k for k, v in states["item"].items() if v == "qa_passed"}, "Barter owners")
     counts = Counter(r["property"] for r in results.values())
     alpha = Counter(r["property"] for r in results.values() if r["syncAlpha"])
     summary = dict(categories=by_category, sources=len(sources), templates=len(states["item"]),
                    localized_templates=len(ids), no_text_templates=len(states["item"])-len(ids),
-                   diffuse=counts["_MainTex"], no_text=78-counts["_MainTex"],
+                   diffuse=counts["_MainTex"], no_text=sum(g["no_text"] for g in by_category.values()),
                    spec=counts["_SpecMap"], normal=counts["_BumpMap"], alpha=alpha["_MainTex"],
                    spec_alpha=alpha["_SpecMap"], zones=len(rows), dds=len(entries),
                    bindings=sum(len(e["bindings"]) for e in entries))
     require(len(materials) == summary["spec"]+summary["normal"]+sum(alpha.values()), "PBR previews")
-    if sheets:
+    if second:
+        summary["additional_info_templates"] = len(aliases)
+        summary["material_views"] = len(materials)
+        if sheets:
+            for kind, views, pages in (("compare", rows, 4), ("pbr", materials, 2)):
+                for n in range(1, pages+1):
+                    suffix = "" if kind == "pbr" and n == 1 else f"_{n}"
+                    ammo_sheets.sheet(folder / f"qa_barter_b_{kind}{suffix}.png",
+                                      f"BARTER B    /    {kind.upper()}    /    {n:02}",
+                                      views[(n-1)*len(views)//pages:n*len(views)//pages])
+    elif sheets:
         for i in range(4):
             ammo_sheets.sheet(folder / f"qa_barter_a_compare_{i+1}.png", f"BARTER A    /    {i+1:02}",
                               rows[i*len(rows)//4:(i+1)*len(rows)//4])
@@ -156,6 +182,7 @@ def barter(folder, entries, sheets):
 
 def record(folder, states):
     audit = read(folder / "barter_triage.json")
+    info = read(folder / "info_money_audit.json")
     inventory = read(folder / "tier2_inventory.json")
     with closing(state_db.connect(folder / "tier2_state.sqlite")) as db, db:
         for kind, updates in states.items():
@@ -171,13 +198,14 @@ def record(folder, states):
                         state_db.transition(db, kind, key, "ready_track_b")
                     state_db.transition(db, kind, key, target)
                 if kind == "item":
-                    for category in build_barter_a.CATEGORIES:
-                        items = audit["categories"][category]["templates"]
+                    for group in (*audit["categories"].values(), info):
+                        items = group["templates"]
                         if key in items:
                             items[key]["status"] = target
                 inventory["templates" if kind == "item" else "textures"][key]["status"] = target
     write_json(folder / "tier2_inventory.json", inventory)
     write_json(folder / "barter_triage.json", audit)
+    write_json(folder / "info_money_audit.json", info)
 
 
 def check(folder, *, sheets=True):
@@ -195,13 +223,19 @@ def check(folder, *, sheets=True):
         require((first / e["file"]).read_bytes() == (folder / e["file"]).read_bytes(),
                 f"Tier 1 file drift: {e['name']}")
     require(entries[140:208] == read(folder / "manifest.ammo.json")["textures"] and
-            entries[208:] == read(folder / "manifest.barter_a.json")["textures"], "Tier 2 merge drift")
-    barter_summary, extra, states = barter(folder, entries[208:], sheets)
+            entries[208:298] == read(folder / "manifest.barter_a.json")["textures"] and
+            entries[298:] == read(folder / "manifest.barter_b.json")["textures"], "Tier 2 merge drift")
+    new_summary, new, states = barter(folder, entries[298:], sheets, build_barter_b)
+    print("Barter B", new_summary, flush=True)
+    barter_summary, extra, prior = barter(folder, entries[208:298], sheets)
+    for kind, updates in prior.items():
+        require(all(states[kind].get(k, v) == v for k, v in updates.items()), "Barter queue conflict")
+        states[kind].update(updates)
     print("Barter", barter_summary, flush=True)
     summary, added, _, _, _ = ammo(folder, entries[140:208])
     print("Ammo", summary, flush=True)
     report = qa_phase2.check(first, sheets=False)
-    textures = {**report["textures"], **added, **extra}
+    textures = {**report["textures"], **added, **extra, **new}
     levels = [level for t in textures.values() for level in t["levels"]]
     require(len(textures) == len(entries) and len(levels) == sum(t["mipCount"] for t in entries),
             "Missing DDS or mip results")
@@ -213,7 +247,8 @@ def check(folder, *, sheets=True):
     for field in ("protected_pixels", "protected_differences", "keep_regions"):
         totals[field] = sum(t.get(field, 0) for t in textures.values())
     require(totals["protected_differences"] == 0, "Protected pixel differences")
-    return dict(status="pass", totals=totals, ammo=summary, barter_a=barter_summary, textures=textures), states
+    return dict(status="pass", totals=totals, ammo=summary, barter_a=barter_summary,
+                barter_b=new_summary, textures=textures), states
 
 
 def gate(folder):
