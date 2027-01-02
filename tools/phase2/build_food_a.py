@@ -8,7 +8,7 @@ if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
 from tools.compositing.crop_manager import ROOT, TYPE
-from tools.compression import patch_rgb
+from tools.phase2 import surfaces
 from tools.output import output_dir, write_json
 from tools.pbr.food import synchronize
 from tools.phase2.build_meds import entry, original, preview, SYNC
@@ -111,7 +111,8 @@ def render(folder):
         base = preview(layout, raw, "_MainTex")
         check_png(folder / "originals" / (item["name"]+".rgb.png"), base)
         canvas, mask, prints = compose(base, s, fonts)
-        yield item, s, layout, raw, patch_rgb(layout, raw, canvas, mask), mask
+        data, mask, _ = surfaces.diffuse(layout, raw, s, canvas, mask, prints)
+        yield item, s, layout, raw, data, mask
         for prop, (_, secondary, sync) in sorted(maps.items()):
             layout, raw = original(folder, secondary)  # Verify even skipped maps.
             if sync:

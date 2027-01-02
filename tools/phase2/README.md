@@ -1,5 +1,18 @@
 # Tier 1 discovery
 
+## Offline replay for the five live corrections
+
+With the existing Phase 1 and Phase 2 caches, run `python -m tools.phase2.bugfix`
+to update AI-2, Vodka, Army Crackers, CMS and Analgin in the merged package.
+The command leaves the Phase 1 package alone. It preserves the original batch
+order and appends five shared PBR chains after the 135 baseline entries.
+Run `python -m tools.phase2.qa_phase2 --bugfix` to verify those corrections
+without rebuilding DDS files. The focused report is `qa_bugfix.json` alongside
+`qa_bugfix_alpha.png` and `qa_bugfix_pbr.png`. The full build and staging gate
+also replay these corrections.
+
+## Inventory
+
 Run `python -m tools.phase2.inventory_tier1` from the repository root with the existing UnityPy, Pillow, NumPy and Phase 1 dependencies. The default source is `D:\SPT`. An alternate installation can be passed with `--root`. The live integration test checks the default installation against this sprint's baseline.
 
 The inventory indexes extensionless UnityFS headers across Windows and loads the transitive Windows.json dependencies of the selected prefabs. Sharing counts are scoped to Tier 1. The CAB and path ID identify a Unity object. Previews merge objects with identical payloads, dimensions, format and color space. A tile uses the loot prefab's short name when available. The full bindings include borrowed materials in use animations.

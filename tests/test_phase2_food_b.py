@@ -24,9 +24,9 @@ def test_sprint_4b_complete_inventory_and_companions():
     assert {m["key"] for m in audit["secondary"]} == {
         k for owner in owners for group in inv["templates"][owner]["secondaryMaps"].values() for k in group}
     entries = read(ROOT / "manifest.localized.json")["textures"]
-    assert len(entries) == 135
-    assert sum(len(e["bindings"]) for e in entries) == 623
-    current = {e["name"]: e for e in entries[107:]}
+    assert len(entries) == 140
+    assert sum(len(e["bindings"]) for e in entries) == 661
+    current = {e["name"]: e for e in entries[107:135]}
     assert Counter(e["bindings"][0]["property"] for e in current.values()) == {
         "_MainTex": 17, "_SpecMap": 9, "_BumpMap": 2}
     assert batch.STICKER in current and batch.CONTAINER not in current

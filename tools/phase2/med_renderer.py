@@ -182,7 +182,10 @@ def repair(image, spec, rng):
                     mask[y:b, x:r] = marks
         if stock == "tube":
             # Striations run across the tube, not along the writing.
-            if spec["ccw"]:
+            if "sampleRows" in spec:
+                start, stop = spec["sampleRows"]
+                fill[:] = src[start:stop].mean(0)
+            elif spec["ccw"]:
                 fill[:] = np.mean(src[25:29], axis=0)
             else:
                 fill[:] = cv2.GaussianBlur(src[:, 9:13].mean(1), (1, 15), 3)[:, None, :]
@@ -210,7 +213,7 @@ def render(image, spec, fonts):
         if ink == "relief":
             field = cv2.GaussianBlur(alpha, (0, 0), .85)
             slope = cv2.Sobel(field, -1, 1, 0)+cv2.Sobel(field, -1, 0, 1)
-            pigment = plate + (6*alpha + 9*slope)[:, :, None]
+            pigment = plate + (12*alpha + 19*slope)[:, :, None]
             opacity = np.maximum(alpha, np.clip(abs(slope), 0, 1))
         else:
             pigment = INK[ink]+detail.clip(-42, 42)[:, :, None]*.52

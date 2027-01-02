@@ -9,6 +9,7 @@ from tools.compression import patch_rgb
 from tools.output import output_dir, write_json
 from tools.pbr.food import synchronize
 from tools.phase2 import build_food_a
+from tools.phase2 import surfaces
 from tools.phase2.build_meds import entry, original, preview
 from tools.phase2.illustrated import compose, faces
 from tools.verification.qa_gate import check_png, read, require
@@ -122,6 +123,11 @@ def render(folder):
         base = preview(layout, raw, "_MainTex")
         check_png(folder / "originals" / (item["name"]+".rgb.png"), base)
         canvas, mask, prints = compose(base, spec, fonts)
+        if item["name"] == surfaces.GLASS+"diff":
+            _, normal, _ = maps["_BumpMap"]
+            nl, nr = original(folder, normal)
+            zone, ink = surfaces.glass_print(spec, prints)
+            canvas, mask = surfaces.glass_diffuse(base, canvas, mask, zone, ink, nl.preview(nr))
         yield item, spec, layout, raw, patch_rgb(layout, raw, canvas, mask), mask
         for prop, (_, secondary, sync) in sorted(maps.items()):
             if sync:

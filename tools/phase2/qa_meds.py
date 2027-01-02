@@ -24,7 +24,8 @@ def inspect(folder, entries):
         data = payload(path, layout, actual["payloadSha256"])
         require(data == expected and raw != data, f"Incorrect medical mip chain: {name}")
         check_png(path.with_suffix(".mask.png"), mask)
-        levels = verify(layout, raw, data, mask, normal=prop == "_BumpMap")
+        levels = verify(layout, raw, data, mask, normal=prop == "_BumpMap",
+                        alpha_mask=mask if spec.get("syncAlpha") and prop == "_MainTex" else None)
         base, decoded = (build_meds.preview(layout, buf, prop) for buf in (raw, data))
         check_png(path.with_suffix(".rgb.png"), decoded)
         diff = np.any(np.asarray(base) != np.asarray(decoded), axis=2)

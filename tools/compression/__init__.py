@@ -1,4 +1,4 @@
-"""Patch BC color blocks without filtering or recompressing specular alpha."""
+"""Independent color and linear specular block patches."""
 
 from collections.abc import Iterator
 
@@ -43,6 +43,33 @@ def block_mask(mask: Mask) -> Mask:
     h, w = mask.shape
     padded = np.pad(mask, ((0, -h % 4), (0, -w % 4)))
     return padded.reshape(padded.shape[0] // 4, 4, -1, 4).any(axis=(1, 3)).ravel()
+
+
+def patch_alpha(layout: Layout, data: bytes, alpha: Image.Image, mask: Image.Image) -> bytes:
+    """Update only the first eight bytes of selected BC3 blocks, even on sRGB maps."""
+    from tools.pbr.normals import encode_axis
+    layout.validate(data)
+    if layout.format != "DXT5" or alpha.size != (layout.width, layout.height) or mask.size != alpha.size:
+        raise ValueError("Expected matching BC3 alpha and mask")
+    output = bytearray(data)
+    hit = np.asarray(mask, bool)[::-1]
+    plane = np.float32(layout.preview(data).getchannel("A"))[::-1].copy()
+    plane[hit] = np.asarray(alpha.convert("L"))[::-1][hit]
+    for level in layout.levels():
+        w, h = level.width, level.height
+        if plane.shape != (h, w):
+            plane = cv2.resize(plane, (w, h), interpolation=cv2.INTER_AREA)
+            hit = cv2.resize(np.float32(hit), (w, h), interpolation=cv2.INTER_AREA) > 0
+        selected = block_mask(hit)
+        if not selected.any():
+            continue
+        stored = Layout(w, h, "DXT5", 1, False).preview(data[level.span])
+        values = np.where(hit, np.rint(plane), np.asarray(stored)[::-1, :, 3])
+        padded = np.pad(values, ((0, -h % 4), (0, -w % 4)), mode="edge")
+        blocks = padded.reshape((h+3)//4, 4, -1, 4).swapaxes(1, 2).reshape(-1, 16)
+        dest = np.frombuffer(output, "<u8", level.size//8, level.offset).reshape(-1, 2)
+        dest[selected, 0] = encode_axis(blocks[selected], True)
+    return bytes(output)
 
 
 def refine_bc3(pixels, selected, dest):

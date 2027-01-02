@@ -20,12 +20,18 @@ from tools.typography.renderer import font_paths, recycle_badge, render
 from jsonschema import validate
 
 
-def verify(layout, original, patched, mask, *, normal=False):
+def verify(layout, original, patched, mask, *, normal=False, alpha_mask=None):
     """Independently project edited pixels to Unity block rows on every mip."""
     layout.validate(patched)
     if layout.mip_count != max(layout.width, layout.height).bit_length():
         raise ValueError("Expected a complete chain")
     y, x = np.nonzero(np.asarray(mask)[::-1])
+    if alpha_mask is not None:
+        if normal or layout.format != "DXT5" or alpha_mask.size != mask.size:
+            raise ValueError("Expected a BC3 diffuse alpha mask")
+        if (np.asarray(alpha_mask, bool) & ~np.asarray(mask, bool)).any():
+            raise ValueError("Alpha exceeds edit mask")
+        ay, ax = np.nonzero(np.asarray(alpha_mask)[::-1])
     stats = []
     stride = layout.block_bytes
     for mip, level in enumerate(layout.levels()):
@@ -35,10 +41,16 @@ def verify(layout, original, patched, mask, *, normal=False):
         hit[(y >> (mip+2)) * ((level.width+3)//4) + (x >> (mip+2))] = True
         if not np.array_equal(a[~hit], b[~hit]):
             raise ValueError(f"Untouched block drift at mip {mip}")
-        if stride == 16 and not normal and not np.array_equal(a[:, :8], b[:, :8]):
-            raise ValueError(f"BC3 alpha drift at mip {mip}")
+        checked = 0
+        if stride == 16 and not normal:
+            frozen = np.ones(len(a), bool)
+            if alpha_mask is not None:
+                frozen[(ay >> (mip+2)) * ((level.width+3)//4) + (ax >> (mip+2))] = False
+            if not np.array_equal(a[frozen, :8], b[frozen, :8]):
+                raise ValueError(f"BC3 alpha drift at mip {mip}")
+            checked = int(frozen.sum())
         stats.append({"mip": mip, "untouched_verified": int((~hit).sum()),
-                      "alpha_verified": len(a) if stride == 16 and not normal else 0,
+                      "alpha_verified": checked,
                       "changed": int((a != b).any(axis=1).sum())})
     return stats
 

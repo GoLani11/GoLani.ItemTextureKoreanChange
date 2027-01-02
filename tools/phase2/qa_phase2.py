@@ -14,7 +14,7 @@ from tools.output import output_dir, write_json
 from tools.phase1_build import verify
 from tools.extraction import Layout
 from tools.phase2.build_stims import MAPS, batch, original
-from tools.phase2 import qa_food_a, qa_meds
+from tools.phase2 import bugfix, build_meds, med_renderer, qa_food_a, qa_meds, surfaces
 from tools.phase2.sheets import font
 from tools.phase2.stim_renderer import compose, faces, permissions
 from tools.verification import qa_gate
@@ -86,6 +86,68 @@ def comparisons(folder, items):
         page.save(folder / f"qa_stims_compare_{index}.png", compress_level=3)
 
 
+def focused(folder, *, sheets=True):
+    """Replay only the five live reports. Keep this separate from the package gate."""
+    manifest = read(folder / "manifest.localized.json")
+    entries = {e["name"]: e for e in manifest["textures"] if e["name"] in bugfix.TARGETS}
+    results = {}
+    for item, layout, raw, expected, mask, alpha, depths, spec in bugfix.render(folder):
+        name = item["name"]
+        actual = entries[name]
+        require(actual == dict(item, payloadSha256=actual["payloadSha256"]), f"Binding drift: {name}")
+        path = folder / item["file"]
+        data = payload(path, layout, actual["payloadSha256"])
+        require(data == expected and data != raw, f"Incorrect chain: {name}")
+        normal = item["bindings"][0]["property"] == "_BumpMap"
+        require((alpha is not None) == (name in surfaces.ALPHA), f"Alpha permission: {name}")
+        if name != surfaces.PILLS+"diff":
+            check_png(path.with_suffix(".mask.png"), mask)
+            decoded = build_meds.preview(layout, data, item["bindings"][0]["property"])
+            check_png(path.with_suffix(".rgb.png"), decoded)
+        if alpha is not None:
+            check_png(path.with_suffix(".alpha.mask.png"), alpha)
+        levels = verify(layout, raw, data, mask, normal=normal, alpha_mask=alpha)
+        before, after = (layout.preview(buf) for buf in (raw, data))
+        changed = np.any(np.asarray(before) != np.asarray(after), axis=2)
+        frozen = ~np.asarray(mask).reshape(layout.height//4, 4, -1, 4).any((1, 3))
+        frozen = frozen.repeat(4, 0).repeat(4, 1)
+        require(changed.any() and not changed[frozen].any(), f"Protected pixel drift: {name}")
+        keep = 0
+        if "panels" in spec:
+            scale = layout.width / (1024 if name.startswith(surfaces.AI) else 2048)
+            for p in spec["panels"]:
+                panel = med_renderer.panel(Image.fromarray(changed), p, scale)
+                for box in p["protect"]:
+                    require(not panel.crop(tuple(round(v*scale) for v in box)).getbbox(),
+                            f"Protected artwork: {name} {box}")
+                    keep += 1
+        else:
+            scale = 2 if name.startswith(surfaces.GAL) else 1
+            for box in spec.get("protect", spec.get("keep_regions", [])):
+                require(not changed[surfaces.region(box, scale)].any(), f"Protected artwork: {name} {box}")
+                keep += 1
+        for m in depths:
+            require(abs(m["decoded"]/m["source"]-1) < .01, f"Relief depth: {name} {m}")
+        results[name] = dict(format=layout.format, payload_bytes=len(data), levels=levels,
+                             keep_regions=keep, protected_pixels=int(frozen.sum()),
+                             protected_differences=0, syncAlpha=alpha is not None, relief=depths)
+    require(results.keys() == set(bugfix.TARGETS), "Missing correction")
+    levels = [v for t in results.values() for v in t["levels"]]
+    totals = dict(textures=len(results), mips=len(levels),
+                  bindings=sum(len(e["bindings"]) for e in entries.values()),
+                  alpha_synced=sum(t["syncAlpha"] for t in results.values()))
+    for key in ("untouched_verified", "alpha_verified", "changed"):
+        totals[key] = sum(v[key] for v in levels)
+    for key in ("protected_pixels", "protected_differences", "keep_regions", "payload_bytes"):
+        totals[key] = sum(t[key] for t in results.values())
+    if sheets:
+        from tools.phase2.bugfix_sheets import comparisons
+        comparisons(folder, manifest)
+        write_json(folder / "qa_bugfix.json", dict(status="pass", totals=totals, textures=results))
+        print("PASS", totals)
+    return results
+
+
 def check(folder):
     phase1 = folder.parent / "phase1"
     inventory = read(folder / "tier1_inventory.json")
@@ -99,13 +161,20 @@ def check(folder):
     entries = merged["textures"]
     ids = {b["templateId"] for t in entries for b in t["bindings"]}
     # Both stew sizes have their own runtime ID, but form one requested product group.
-    require(merged["mode"] == "localized" and len(entries) == 135 and len(ids) == 85,
+    require(merged["mode"] == "localized" and len(entries) == 140 and len(ids) == 85,
             "Unexpected merged counts or mode")
-    require(entries[:17] == previous["textures"], "Phase 1 metadata drift")
+    require([t["name"] for t in entries[135:]] == list(bugfix.EXTRA), "Missing PBR extension")
+    for actual, old in zip(entries[:17], previous["textures"], strict=True):
+        if old["name"] in bugfix.ANALGIN:
+            require(actual["name"] == old["name"], "Analgin entry moved")
+        else:
+            require(actual == old, "Phase 1 metadata drift")
     files = {t["file"] for t in entries}
     require(len(files) == len(entries) and files == {p.relative_to(folder).as_posix()
             for p in (folder / "localized").rglob("*.dds")}, "Unexpected DDS set")
     for t in previous["textures"]:
+        if t["name"] == surfaces.PILLS+"gloss":
+            continue  # Replayed below against its Phase 1 source and approved lettering.
         require((phase1 / t["file"]).read_bytes() == (folder / t["file"]).read_bytes(),
                 f"Changed Phase 1 file: {t['name']}")
     fonts = faces(phase1)
@@ -125,7 +194,8 @@ def check(folder):
     textures = result["textures"]
     textures.update(qa_meds.inspect(folder, entries[36:67]))
     textures.update(qa_food_a.inspect(folder, entries[67:107]))
-    textures.update(qa_food_a.inspect(folder, entries[107:], illustrated=True))
+    textures.update(qa_food_a.inspect(folder, entries[107:135], illustrated=True))
+    textures.update(focused(folder, sheets=False))
     levels = [level for info in textures.values() for level in info["levels"]]
     require(len(textures) == len(entries) and len(levels) == sum(t["mipCount"] for t in entries),
             "Incomplete merged mip set")
@@ -153,4 +223,7 @@ def gate(folder):
 
 
 if __name__ == "__main__":
-    gate(output_dir("phase2"))
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--bugfix", action="store_true", help="Replay just the five live corrections")
+    (focused if parser.parse_args().bugfix else gate)(output_dir("phase2"))

@@ -53,8 +53,15 @@ def test_both_propital_prints_and_protected_regions():
 def test_injector_replay_and_phase1_identity():
     manifest = read(ROOT / "manifest.localized.json")
     previous = read(WORKSPACE / "phase1/manifest.localized.json")
-    assert manifest["textures"][:17] == previous["textures"]
-    assert len(manifest["textures"]) == 135
+    for actual, prior in zip(manifest["textures"][:17], previous["textures"], strict=True):
+        if prior["name"].startswith("item_analgin_"):
+            assert actual["name"] == prior["name"]
+            assert all(b in actual["bindings"] for b in prior["bindings"])
+            assert len(actual["bindings"]) == len(prior["bindings"])+2
+            assert (actual["payloadSha256"] == prior["payloadSha256"]) == prior["name"].endswith("_diff")
+        else:
+            assert actual == prior
+    assert len(manifest["textures"]) == 140
     fonts = faces(WORKSPACE / "phase1")
     for t, (entry, specs, audit) in zip(manifest["textures"][17:36], build_stims.batch(ROOT), strict=True):
         assert t == dict(entry, payloadSha256=t["payloadSha256"])

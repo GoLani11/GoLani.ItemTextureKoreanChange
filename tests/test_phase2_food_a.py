@@ -58,7 +58,8 @@ def test_runtime_chains_bindings_and_protected_art():
             data = payload(path, layout, item["payloadSha256"])
             assert data != raw
             with Image.open(path.with_suffix(".mask.png")) as mask:
-                stats = verify(layout, raw, data, mask, normal=prop == "_BumpMap")
+                stats = verify(layout, raw, data, mask, normal=prop == "_BumpMap",
+                               alpha_mask=mask if prop == "_MainTex" and spec.get("syncAlpha") else None)
             assert len(stats) == item["mipCount"]
             before, after = (layout.preview(buf) for buf in (raw, data))
             for rect in spec["protect"]:

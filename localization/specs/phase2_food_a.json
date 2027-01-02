@@ -63,6 +63,7 @@
     },
     {
       "source_texture": "item_galette_pack_LOD0_diff",
+      "syncAlpha": true,
       "templateId": "5448ff904bdc2d6f028b456e",
       "secondary": "clear",
       "views": [[0,130,512,420,-45],[0,0,512,117],[0,437,512,512]],

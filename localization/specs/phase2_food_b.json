@@ -1871,16 +1871,15 @@
           "pad": 4
         },
         {
-          "box": [119,126,341,254],
+          "box": [120,122,340,258],
           "text": "타르코프스카야|보드카",
           "ink": "#777678",
           "repair": 112,
           "face": "HYGungSo-Bold",
           "angle": 21,
           "pad": 2,
-          "fit": [178,65],
-          "distress": 3,
-          "grain": 8
+          "fit": [182,70],
+          "glass": true
         }
       ]
     },

@@ -4,6 +4,7 @@
   "textures": [
     {
       "source_texture": "item_medkit_LOD0_diff",
+      "syncAlpha": true,
       "secondary": "shared",
       "panels": [
         {
@@ -11,7 +12,7 @@
           "ccw": 180,
           "stock": "plastic",
           "repair": [
-            [76, 159, 340, 216],
+            [72, 159, 340, 216],
             [43, 249, 365, 292]
           ],
           "print": [
@@ -77,7 +78,7 @@
             [10, 2, 204, 24]
           ],
           "print": [
-            ["구토 억제제", 52, 5, 158, 20, "shadow"]
+            ["진통제", 61, 4, 151, 22, "shadow"]
           ],
           "protect": []
         },
@@ -102,8 +103,7 @@
             [12, 40, 83, 90]
           ],
           "print": [
-            ["항균제", 22, 46, 73, 62, "cyan"],
-            ["제 2호", 24, 72, 70, 85, "cyan"]
+            ["구토 억제제", 15, 44, 80, 68, "cyan"]
           ],
           "protect": []
         },
@@ -116,6 +116,18 @@
           ],
           "print": [
             ["진통제", 23, 26, 69, 41, "black"]
+          ],
+          "protect": []
+        },
+        {
+          "box": [812, 148, 856, 232],
+          "sampleRows": [1, 5],
+          "ccw": -90,
+          "stock": "tube",
+          "repair": [[5, 6, 81, 36]],
+          "print": [
+            ["방사선", 16, 7, 68, 20, "faint"],
+            ["방호제 1", 13, 22, 71, 35, "faint"]
           ],
           "protect": []
         }
@@ -460,6 +472,7 @@
     },
     {
       "source_texture": "item_meds_core_medical_surgical_kit_LOD0_diff",
+      "syncAlpha": true,
       "secondary": "shared",
       "panels": [
         {

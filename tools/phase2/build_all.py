@@ -12,6 +12,7 @@ if __package__ in (None, ""):
 from tools.output import output_dir, write_json
 from tools.phase2 import build_food_a, build_food_b, build_meds, build_stims, state_db
 from tools.phase2.qa_phase2 import gate
+from tools.phase2 import bugfix
 from tools.verification.qa_gate import read, require
 
 
@@ -83,6 +84,7 @@ def build(folder, *, record_qa=False):
         shutil.copyfile(phase1 / path, folder / path)
     manifest["textures"].extend(entries)
     write_json(folder / "manifest.localized.json", manifest)
+    bugfix.build(folder)
     report = gate(folder)
     if record_qa:
         record(folder)

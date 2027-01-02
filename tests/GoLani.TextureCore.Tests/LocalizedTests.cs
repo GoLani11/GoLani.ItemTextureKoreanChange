@@ -16,12 +16,12 @@ public class LocalizedTests
         if (!File.Exists(path)) return;
         var manifest = ManifestLoader.Load(path);
         Assert.Equal(RuntimeManifest.Localized, manifest.Mode);
-        Assert.Equal(135, manifest.Textures.Length);
-        Assert.Equal(623, manifest.Textures.Sum(t => t.Bindings.Length));
+        Assert.Equal(140, manifest.Textures.Length);
+        Assert.Equal(661, manifest.Textures.Sum(t => t.Bindings.Length));
         Assert.Equal(85, manifest.Textures.SelectMany(t => t.Bindings).Select(b => b.TemplateId).Distinct().Count());
         Assert.Equal(91, manifest.Textures.Count(t => t.Bindings[0].Property == "_MainTex"));
-        Assert.Equal(33, manifest.Textures.Count(t => t.Bindings[0].Property == "_SpecMap"));
-        Assert.Equal(11, manifest.Textures.Count(t => t.Bindings[0].Property == "_BumpMap"));
+        Assert.Equal(36, manifest.Textures.Count(t => t.Bindings[0].Property == "_SpecMap"));
+        Assert.Equal(13, manifest.Textures.Count(t => t.Bindings[0].Property == "_BumpMap"));
         var meds = manifest.Textures.Skip(36).Take(31).ToArray();
         Assert.Equal(18, meds.Count(t => t.Bindings[0].Property == "_MainTex"));
         Assert.Equal(8, meds.Count(t => t.Bindings[0].Property == "_SpecMap"));
@@ -38,6 +38,32 @@ public class LocalizedTests
             DdsReader.Read(Path.Combine(folder, entry.File)).Validate(entry);
             foreach (var binding in entry.Bindings)
                 Assert.Same(entry, matcher.Match(new(binding, entry.Name, entry.Width, entry.Height)));
+        }
+    }
+
+    [Fact]
+    public void LiveCorrectionsResolveOnTheOriginalRendererSlots()
+    {
+        var folder = Path.GetFullPath("../phase2", Root);
+        var manifest = ManifestLoader.Load(Path.Combine(folder, "manifest.localized.json"));
+        Assert.Equal(140, manifest.Textures.Length);
+        Assert.Equal(661, manifest.Textures.Sum(t => t.Bindings.Length));
+        var matcher = new BindingMatcher(manifest);
+        string[] names = [
+            "item_medkit_LOD0_diff", "item_medkit_LOD0_nrm", "item_medkit_LOD0_gloss",
+            "item_alcohol_vodka_LOD0_diff", "item_alcohol_vodka_LOD0_nrm", "item_food_vodka_G",
+            "item_galette_pack_LOD0_diff", "item_meds_core_medical_surgical_kit_LOD0_diff",
+            "item_meds_core_medical_surgical_kit_LOD0_gloss", "item_analgin_LOD0_diff", "item_analgin_LOD0_gloss"
+        ];
+        foreach (var name in names)
+        {
+            var entry = manifest.Textures.Single(t => t.Name == name);
+            DdsReader.Read(Path.Combine(folder, entry.File)).Validate(entry);
+            foreach (var binding in entry.Bindings)
+                Assert.Same(entry, matcher.Match(new(binding, name, entry.Width, entry.Height)));
+            if (name.StartsWith("item_analgin_"))
+                Assert.Equal(2, entry.Bindings.Count(b => b.TemplateId == "590c661e86f7741e566b646a"
+                    && b.Role == "UsePrefab"));
         }
     }
 

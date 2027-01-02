@@ -49,7 +49,8 @@ def test_every_stored_chain_and_protected_panel():
             data = payload(path, layout, t["payloadSha256"])
             assert data != raw
             with Image.open(path.with_suffix(".mask.png")) as mask:
-                stats = verify(layout, raw, data, mask, normal=prop == "_BumpMap")
+                stats = verify(layout, raw, data, mask, normal=prop == "_BumpMap",
+                               alpha_mask=mask if prop == "_MainTex" and spec.get("syncAlpha") else None)
             assert len(stats) == entry["mipCount"]
             before, after = (build_meds.preview(layout, buf, prop) for buf in (raw, data))
             scale = layout.width/item["width"]
